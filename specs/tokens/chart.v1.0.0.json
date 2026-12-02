@@ -1,0 +1,2405 @@
+{
+  "schema_version": 1,
+  "kind": "DELEGATED_TOKEN_DATA",
+  "contract": "FOUNDATIONS-CHART-001",
+  "version": "1.0.0",
+  "source_file_key": "M7R0yrVYgJYGKB7JvJMd1C",
+  "source_node_id": "2054:80",
+  "collections": [
+    {
+      "name": "primitives",
+      "modes": [
+        {
+          "name": "Value",
+          "modeId": "Value"
+        }
+      ],
+      "variables": [
+        {
+          "id": "chart:primitives:dataviz/blue",
+          "sourceFigmaId": "VariableID:2058:2",
+          "sourceFigmaKey": "c5abc0b352c4f7116299646588c3c1e9adb29946",
+          "name": "dataviz/blue",
+          "description": "Data Viz · Valor original de blue en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-blue)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.22745098173618317,
+              "g": 0.37254902720451355,
+              "b": 0.9490196108818054,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/orange",
+          "sourceFigmaId": "VariableID:2058:3",
+          "sourceFigmaKey": "3a8565010ae5ade4d2daad1e3904ffff727dea1b",
+          "name": "dataviz/orange",
+          "description": "Data Viz · Valor original de orange en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-orange)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9098039269447327,
+              "g": 0.4274509847164154,
+              "b": 0.13333334028720856,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/teal",
+          "sourceFigmaId": "VariableID:2058:4",
+          "sourceFigmaKey": "85727e36fdc3f0ca70daa2d396b31923a7d02345",
+          "name": "dataviz/teal",
+          "description": "Data Viz · Valor original de teal en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-teal)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.06666667014360428,
+              "g": 0.6470588445663452,
+              "b": 0.5882353186607361,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/amber",
+          "sourceFigmaId": "VariableID:2058:5",
+          "sourceFigmaKey": "34cf5ad56ba030fb5da1ad3951cc39a4851fc5d5",
+          "name": "dataviz/amber",
+          "description": "Data Viz · Valor original de amber en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-amber)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9098039269447327,
+              "g": 0.6392157077789307,
+              "b": 0.09019608050584793,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/pink",
+          "sourceFigmaId": "VariableID:2058:6",
+          "sourceFigmaKey": "6c977c76e93c53cc6510af6a5d362b610587a661",
+          "name": "dataviz/pink",
+          "description": "Data Viz · Valor original de pink en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-pink)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.8901960849761963,
+              "g": 0.38823530077934265,
+              "b": 0.6078431606292725,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/green",
+          "sourceFigmaId": "VariableID:2058:7",
+          "sourceFigmaKey": "2dd9e2ee60af3b678609bca5d3499ff5a6df6cd7",
+          "name": "dataviz/green",
+          "description": "Data Viz · Valor original de green en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-green)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.18039216101169586,
+              "g": 0.545098066329956,
+              "b": 0.24313725531101227,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/violet",
+          "sourceFigmaId": "VariableID:2058:8",
+          "sourceFigmaKey": "8519a87520dfe22b0c22f09e54f9553f49fd2b31",
+          "name": "dataviz/violet",
+          "description": "Data Viz · Valor original de violet en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-violet)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.48235294222831726,
+              "g": 0.3333333432674408,
+              "b": 0.8784313797950745,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/sky",
+          "sourceFigmaId": "VariableID:2058:9",
+          "sourceFigmaKey": "ad6261acab58129ccc33f2dffd8466c15e33960b",
+          "name": "dataviz/sky",
+          "description": "Data Viz · Valor original de sky en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-sky)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.16862745583057404,
+              "g": 0.6235294342041016,
+              "b": 0.8470588326454163,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/income",
+          "sourceFigmaId": "VariableID:2058:10",
+          "sourceFigmaKey": "59ff61093dacfa9910834f59c5ac5fa7a2283540",
+          "name": "dataviz/income",
+          "description": "Data Viz · Valor original de income en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-income)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.05098039284348488,
+              "g": 0.48627451062202454,
+              "b": 0.37254902720451355,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/expense",
+          "sourceFigmaId": "VariableID:2058:11",
+          "sourceFigmaKey": "b2c81caf45ad5219c7978ee8557bc2939d6f980c",
+          "name": "dataviz/expense",
+          "description": "Data Viz · Valor original de expense en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-expense)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9372549057006836,
+              "g": 0.4156862795352936,
+              "b": 0.2705882489681244,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/brown",
+          "sourceFigmaId": "VariableID:2088:2",
+          "sourceFigmaKey": "c17215889ecf5c941aacf4c439aab65589499562",
+          "name": "dataviz/brown",
+          "description": "Data Viz · Valor original de brown en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-brown)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.658823549747467,
+              "g": 0.3921568691730499,
+              "b": 0.1568627506494522,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/navy",
+          "sourceFigmaId": "VariableID:2088:3",
+          "sourceFigmaKey": "4dd790c6186315a1049481d3429716321c2c06b9",
+          "name": "dataviz/navy",
+          "description": "Data Viz · Valor original de navy en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-navy)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.07058823853731155,
+              "g": 0.3764705955982208,
+              "b": 0.6274510025978088,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/lime",
+          "sourceFigmaId": "VariableID:2088:4",
+          "sourceFigmaKey": "f3101356bdaa6b1e8d70b069c0e7a23605d1725b",
+          "name": "dataviz/lime",
+          "description": "Data Viz · Valor original de lime en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-lime)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.47843137383461,
+              "g": 0.6039215922355652,
+              "b": 0.054901961237192154,
+              "a": 1
+            }
+          }
+        },
+        {
+          "id": "chart:primitives:dataviz/wine",
+          "sourceFigmaId": "VariableID:2088:5",
+          "sourceFigmaKey": "7d31307a6871c29b5c6b5b8d5146c6370c8bec70",
+          "name": "dataviz/wine",
+          "description": "Data Viz · Valor original de wine en la paleta de gráficas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--primitive-dataviz-wine)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "r": 0.6196078658103943,
+              "g": 0.18431372940540314,
+              "b": 0.3607843220233917,
+              "a": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "semantic",
+      "modes": [
+        {
+          "name": "Value",
+          "modeId": "Value"
+        }
+      ],
+      "variables": [
+        {
+          "id": "chart:semantic:dataviz-series-1",
+          "sourceFigmaId": "VariableID:2058:12",
+          "sourceFigmaKey": "18e2364c96ab8e89a343fe8e970bf51f5fba52f7",
+          "name": "dataviz-series-1",
+          "description": "Charts · dataviz-series-1 consume dataviz/blue en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-1)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/blue"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-2",
+          "sourceFigmaId": "VariableID:2058:13",
+          "sourceFigmaKey": "c8aa3b4775e9a0ca79eed5d218beb103cbb3ba70",
+          "name": "dataviz-series-2",
+          "description": "Charts · dataviz-series-2 consume dataviz/orange en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-2)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/orange"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-3",
+          "sourceFigmaId": "VariableID:2058:14",
+          "sourceFigmaKey": "7a31e81ce93f250b9402e93408bd7eff0075b600",
+          "name": "dataviz-series-3",
+          "description": "Charts · dataviz-series-3 consume dataviz/teal en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-3)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/teal"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-4",
+          "sourceFigmaId": "VariableID:2058:15",
+          "sourceFigmaKey": "73522ace2ca5167609b5e3c0ad15265616a59d91",
+          "name": "dataviz-series-4",
+          "description": "Charts · dataviz-series-4 consume dataviz/amber en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-4)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/amber"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-5",
+          "sourceFigmaId": "VariableID:2058:16",
+          "sourceFigmaKey": "77025ffa7b5d4f8f43bebdc8a704ece8c8b012a9",
+          "name": "dataviz-series-5",
+          "description": "Charts · dataviz-series-5 consume dataviz/pink en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-5)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/pink"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-6",
+          "sourceFigmaId": "VariableID:2058:17",
+          "sourceFigmaKey": "6ca5d45f552fe149f347638ae2cb4381f8e85db2",
+          "name": "dataviz-series-6",
+          "description": "Charts · dataviz-series-6 consume dataviz/green en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-6)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/green"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-7",
+          "sourceFigmaId": "VariableID:2058:18",
+          "sourceFigmaKey": "c9446b6f3618744dc5a4eadddfe087512e3d2c46",
+          "name": "dataviz-series-7",
+          "description": "Charts · dataviz-series-7 consume dataviz/violet en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-7)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/violet"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-8",
+          "sourceFigmaId": "VariableID:2058:19",
+          "sourceFigmaKey": "ce7b298086d330ed17cae6878121f88174af2b74",
+          "name": "dataviz-series-8",
+          "description": "Charts · dataviz-series-8 consume dataviz/sky en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-8)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/sky"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-income",
+          "sourceFigmaId": "VariableID:2058:20",
+          "sourceFigmaKey": "de66bd84ceebdb0bf2fdac654c4cf404328ba7a1",
+          "name": "dataviz-income",
+          "description": "Charts · dataviz-income consume dataviz/income en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-income)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/income"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-expense",
+          "sourceFigmaId": "VariableID:2058:21",
+          "sourceFigmaKey": "5d4c5c9941c6b4c7b2ed336e0400410efd1176c6",
+          "name": "dataviz-expense",
+          "description": "Charts · dataviz-expense consume dataviz/expense en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-expense)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/expense"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-9",
+          "sourceFigmaId": "VariableID:2088:13",
+          "sourceFigmaKey": "425e6091dfd9e9a0cebfb6b08beac2ac094201c6",
+          "name": "dataviz-series-9",
+          "description": "Charts · dataviz-series-9 consume dataviz/brown en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-9)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/brown"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-10",
+          "sourceFigmaId": "VariableID:2088:14",
+          "sourceFigmaKey": "27a99d85e42ae2269c814dd5e486e87a699c50bf",
+          "name": "dataviz-series-10",
+          "description": "Charts · dataviz-series-10 consume dataviz/navy en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-10)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/navy"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-11",
+          "sourceFigmaId": "VariableID:2088:15",
+          "sourceFigmaKey": "ea3f0324309f91adea37dfd5230ff3ac085f949c",
+          "name": "dataviz-series-11",
+          "description": "Charts · dataviz-series-11 consume dataviz/lime en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-11)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/lime"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-12",
+          "sourceFigmaId": "VariableID:2088:16",
+          "sourceFigmaKey": "286dc86f22ce44c0ec00ce97f83aaa4aba4881c0",
+          "name": "dataviz-series-12",
+          "description": "Charts · dataviz-series-12 consume dataviz/wine en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-12)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:primitives:dataviz/wine"
+            }
+          }
+        },
+        {
+          "id": "chart:semantic:dataviz-series-other",
+          "sourceFigmaId": "VariableID:2088:17",
+          "sourceFigmaKey": "a89441853255db5727d6d28e8574e01fd060d8a9",
+          "name": "dataviz-series-other",
+          "description": "Charts · dataviz-series-other consume neutral/500 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--dataviz-series-other)"
+          },
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:147"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "component",
+      "modes": [
+        {
+          "name": "Contable",
+          "modeId": "Contable"
+        },
+        {
+          "name": "Administrativo",
+          "modeId": "Administrativo"
+        },
+        {
+          "name": "Servicios",
+          "modeId": "Servicios"
+        },
+        {
+          "name": "Personas",
+          "modeId": "Personas"
+        }
+      ],
+      "variables": [
+        {
+          "id": "chart:component:chart/color/series/1",
+          "sourceFigmaId": "VariableID:2058:22",
+          "sourceFigmaKey": "d46336d93132d981bb18432cfd380f7c6753dd58",
+          "name": "chart/color/series/1",
+          "description": "Charts · color/series/1 consume dataviz-series-1 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-1)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-1"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-1"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-1"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-1"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/2",
+          "sourceFigmaId": "VariableID:2058:23",
+          "sourceFigmaKey": "bc79e5c38c91e68a643ec231352f001777f1a764",
+          "name": "chart/color/series/2",
+          "description": "Charts · color/series/2 consume dataviz-series-2 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-2)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-2"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-2"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-2"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-2"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/3",
+          "sourceFigmaId": "VariableID:2058:24",
+          "sourceFigmaKey": "df574214047121033bc4e7367b9445b9698b8fde",
+          "name": "chart/color/series/3",
+          "description": "Charts · color/series/3 consume dataviz-series-3 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-3)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-3"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-3"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-3"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-3"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/4",
+          "sourceFigmaId": "VariableID:2058:25",
+          "sourceFigmaKey": "96eb81400d894da0d7dec4c5c47c4ba2474025dc",
+          "name": "chart/color/series/4",
+          "description": "Charts · color/series/4 consume dataviz-series-4 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-4)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-4"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-4"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-4"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-4"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/5",
+          "sourceFigmaId": "VariableID:2058:26",
+          "sourceFigmaKey": "76d82627a4efc3ea8a2cffe1a9104837a071f771",
+          "name": "chart/color/series/5",
+          "description": "Charts · color/series/5 consume dataviz-series-5 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-5)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-5"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-5"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-5"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-5"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/6",
+          "sourceFigmaId": "VariableID:2058:27",
+          "sourceFigmaKey": "89e2b3fc78a873969fc7fb1e4118ae54935ccb14",
+          "name": "chart/color/series/6",
+          "description": "Charts · color/series/6 consume dataviz-series-6 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-6)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-6"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-6"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-6"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-6"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/7",
+          "sourceFigmaId": "VariableID:2058:28",
+          "sourceFigmaKey": "06f277c82ef78f64747f521c1ae8aef055e579df",
+          "name": "chart/color/series/7",
+          "description": "Charts · color/series/7 consume dataviz-series-7 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-7)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-7"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-7"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-7"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-7"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/8",
+          "sourceFigmaId": "VariableID:2058:29",
+          "sourceFigmaKey": "e8a49edc861799410bea215bf7465ccb7d9a098f",
+          "name": "chart/color/series/8",
+          "description": "Charts · color/series/8 consume dataviz-series-8 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-8)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-8"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-8"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-8"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-8"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/income",
+          "sourceFigmaId": "VariableID:2058:30",
+          "sourceFigmaKey": "566e2f537733348e652fd9e2558256016151bca5",
+          "name": "chart/color/income",
+          "description": "Charts · color/income consume dataviz-income en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-income)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-income"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-income"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-income"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-income"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/expense",
+          "sourceFigmaId": "VariableID:2058:31",
+          "sourceFigmaKey": "ffdc6a6176ea5e0bc56db4bba214a32af5fcf917",
+          "name": "chart/color/expense",
+          "description": "Charts · color/expense consume dataviz-expense en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-expense)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-expense"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-expense"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-expense"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-expense"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/bg/surface",
+          "sourceFigmaId": "VariableID:2058:32",
+          "sourceFigmaKey": "0fecc91d59e3981f8cd2d984ce23b624d2395005",
+          "name": "chart/color/bg/surface",
+          "description": "Charts · color/bg/surface consume neutral-base en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-bg-surface)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/stroke/gap",
+          "sourceFigmaId": "VariableID:2058:34",
+          "sourceFigmaKey": "8c5c40cde2fd5701fc3b753791abcab969109b49",
+          "name": "chart/color/stroke/gap",
+          "description": "Charts · color/stroke/gap consume neutral-base en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-stroke-gap)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/stroke/grid",
+          "sourceFigmaId": "VariableID:2058:35",
+          "sourceFigmaKey": "f764da6c183038e5c5f87768918fbd3eae683392",
+          "name": "chart/color/stroke/grid",
+          "description": "Charts · color/stroke/grid consume neutral-muted en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-stroke-grid)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/stroke/axis",
+          "sourceFigmaId": "VariableID:2058:36",
+          "sourceFigmaKey": "ad06b4adc264d3d337515fa1674270194558ee5f",
+          "name": "chart/color/stroke/axis",
+          "description": "Charts · color/stroke/axis consume neutral-soft en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-stroke-axis)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:169"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:169"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:169"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:169"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/title",
+          "sourceFigmaId": "VariableID:2058:38",
+          "sourceFigmaKey": "a420abab789675411c93f183a34d2eb2a7f13735",
+          "name": "chart/color/text/title",
+          "description": "Charts · color/text/title consume neutral-maximum en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-title)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/subtitle",
+          "sourceFigmaId": "VariableID:2058:39",
+          "sourceFigmaKey": "36426cf61be18ef702d6a7de0c9dd3148b65dd32",
+          "name": "chart/color/text/subtitle",
+          "description": "Charts · color/text/subtitle consume neutral-strong en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-subtitle)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/tick",
+          "sourceFigmaId": "VariableID:2058:40",
+          "sourceFigmaKey": "ac685911ca6043690abfc6755973392e9392beaf",
+          "name": "chart/color/text/tick",
+          "description": "Charts · color/text/tick consume neutral-medium en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-tick)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/legend",
+          "sourceFigmaId": "VariableID:2058:41",
+          "sourceFigmaKey": "d4cee0293e52401254e55e625a56aa1536e2a7dc",
+          "name": "chart/color/text/legend",
+          "description": "Charts · color/text/legend consume neutral-strong en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-legend)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/value",
+          "sourceFigmaId": "VariableID:2058:42",
+          "sourceFigmaKey": "9807cba80d031bca08859624c7820c9b2f7aa360",
+          "name": "chart/color/text/value",
+          "description": "Charts · color/text/value consume neutral-maximum en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-value)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/text/empty",
+          "sourceFigmaId": "VariableID:2058:43",
+          "sourceFigmaKey": "6d89988d37ac53759c68e926003bdcae9d04c5b1",
+          "name": "chart/color/text/empty",
+          "description": "Charts · color/text/empty consume neutral-medium en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-text-empty)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/tooltip/bg",
+          "sourceFigmaId": "VariableID:2058:45",
+          "sourceFigmaKey": "8810ac6554bef2245a2b7b04b32ef4e6d88a2526",
+          "name": "chart/color/tooltip/bg",
+          "description": "Charts · color/tooltip/bg consume neutral-base en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-tooltip-bg)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/tooltip/stroke",
+          "sourceFigmaId": "VariableID:2058:46",
+          "sourceFigmaKey": "62dab2991037917b249315cd37499a37c5385bec",
+          "name": "chart/color/tooltip/stroke",
+          "description": "Charts · color/tooltip/stroke consume neutral-muted en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-tooltip-stroke)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/tooltip/text-label",
+          "sourceFigmaId": "VariableID:2058:47",
+          "sourceFigmaKey": "b705abb85f11d6b730ec092a45757087cdc6627c",
+          "name": "chart/color/tooltip/text-label",
+          "description": "Charts · color/tooltip/text-label consume neutral-strong en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-tooltip-text-label)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/tooltip/text-value",
+          "sourceFigmaId": "VariableID:2058:48",
+          "sourceFigmaKey": "2996a5989cb6570d89cd718b49d9bbcd3a685599",
+          "name": "chart/color/tooltip/text-value",
+          "description": "Charts · color/tooltip/text-value consume neutral-maximum en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-tooltip-text-value)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/effect/shadow",
+          "sourceFigmaId": "VariableID:2058:49",
+          "sourceFigmaKey": "d5c687f46117db4ea8f31c56197984b720e808b1",
+          "name": "chart/color/effect/shadow",
+          "description": "Charts · color/effect/shadow consume shadow-md en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-effect-shadow)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/none",
+          "sourceFigmaId": "VariableID:2058:50",
+          "sourceFigmaKey": "83780ea83783a007d1b793ba803a531820a77568",
+          "name": "chart/spacing/none",
+          "description": "Charts · spacing/none consume spacing-none en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-none)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/xs",
+          "sourceFigmaId": "VariableID:2058:51",
+          "sourceFigmaKey": "97d6d64b0dcd1aae93185fbc1b0d10184d14cb5e",
+          "name": "chart/spacing/xs",
+          "description": "Charts · spacing/xs consume spacing-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-xs)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/sm",
+          "sourceFigmaId": "VariableID:2058:52",
+          "sourceFigmaKey": "c670961b725752f665a98301386048f5b9a69de6",
+          "name": "chart/spacing/sm",
+          "description": "Charts · spacing/sm consume spacing-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-sm)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/md",
+          "sourceFigmaId": "VariableID:2058:53",
+          "sourceFigmaKey": "2339ae93a3eac1f40f8dafcce9f2b00cf4b1339d",
+          "name": "chart/spacing/md",
+          "description": "Charts · spacing/md consume spacing-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-md)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/lg",
+          "sourceFigmaId": "VariableID:2058:54",
+          "sourceFigmaKey": "b5238325c3039b6637ead2d757e99a510638844a",
+          "name": "chart/spacing/lg",
+          "description": "Charts · spacing/lg consume spacing-lg en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-lg)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/xl",
+          "sourceFigmaId": "VariableID:2058:55",
+          "sourceFigmaKey": "7094e3b7379f2a3cd25d12e0b182ff7856d7537e",
+          "name": "chart/spacing/xl",
+          "description": "Charts · spacing/xl consume spacing-xl en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-xl)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/radius/container",
+          "sourceFigmaId": "VariableID:2058:56",
+          "sourceFigmaKey": "af2061c48c1b14112b83b31e8cefe1e13ca8b556",
+          "name": "chart/radius/container",
+          "description": "Charts · radius/container consume radius-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-radius-container)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/radius/bar",
+          "sourceFigmaId": "VariableID:2058:57",
+          "sourceFigmaKey": "47af171a70ed7a3d8eaf234665980ddf80a75912",
+          "name": "chart/radius/bar",
+          "description": "Charts · radius/bar consume radius-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-radius-bar)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/radius/swatch",
+          "sourceFigmaId": "VariableID:2058:59",
+          "sourceFigmaKey": "75e24881e14f724e8ab6e0efe945ebf9748ce580",
+          "name": "chart/radius/swatch",
+          "description": "Charts · radius/swatch consume radius-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-radius-swatch)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:237"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:237"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:237"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:237"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/size/swatch",
+          "sourceFigmaId": "VariableID:2058:60",
+          "sourceFigmaKey": "ebdc78860635fb6223c245f6ce0d0f6e36167dfe",
+          "name": "chart/size/swatch",
+          "description": "Charts · size/swatch consume size-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-size-swatch)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/size/marker",
+          "sourceFigmaId": "VariableID:2058:61",
+          "sourceFigmaKey": "bbf5c3cbba7b19446fc45de1ea943b6778356707",
+          "name": "chart/size/marker",
+          "description": "Charts · size/marker consume size-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-size-marker)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:235"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/border/line-width",
+          "sourceFigmaId": "VariableID:2058:63",
+          "sourceFigmaKey": "f4fad17cfe571c3e1d20f461f558f0e5dfdb6d8d",
+          "name": "chart/border/line-width",
+          "description": "Charts · border/line-width consume stroke-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-border-line-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/border/grid-width",
+          "sourceFigmaId": "VariableID:2058:64",
+          "sourceFigmaKey": "c7614fb2347f5ba171df95596883ef35eaf2d991",
+          "name": "chart/border/grid-width",
+          "description": "Charts · border/grid-width consume stroke-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-border-grid-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/border/axis-width",
+          "sourceFigmaId": "VariableID:2058:65",
+          "sourceFigmaKey": "1dd1af0df130df9fa548aaf9e6b3ce859c2ece41",
+          "name": "chart/border/axis-width",
+          "description": "Charts · border/axis-width consume stroke-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-border-axis-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/border/marker-ring-width",
+          "sourceFigmaId": "VariableID:2058:66",
+          "sourceFigmaKey": "515dcd66da372a7ad410b90ca841e72a32c98179",
+          "name": "chart/border/marker-ring-width",
+          "description": "Charts · border/marker-ring-width consume stroke-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-border-marker-ring-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/border/tooltip-width",
+          "sourceFigmaId": "VariableID:2058:67",
+          "sourceFigmaKey": "51a68f82fe754a7478a9c42141f3ac6ee95a0a6b",
+          "name": "chart/border/tooltip-width",
+          "description": "Charts · border/tooltip-width consume stroke-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-border-tooltip-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/family",
+          "sourceFigmaId": "VariableID:2058:68",
+          "sourceFigmaKey": "7d415ce5c6c288e2b62c63af8e8f08d6e3331508",
+          "name": "chart/font/family",
+          "description": "Charts · font/family consume font-family-base en los cuatro temas.",
+          "resolvedType": "STRING",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-family)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/size-title",
+          "sourceFigmaId": "VariableID:2058:69",
+          "sourceFigmaKey": "2a1f8697c08e9e8d011f392b1fc1bb6b1856eb0e",
+          "name": "chart/font/size-title",
+          "description": "Charts · font/size-title consume font-size-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-size-title)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:201"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:201"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:201"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:201"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/line-height-title",
+          "sourceFigmaId": "VariableID:2058:70",
+          "sourceFigmaKey": "5fd81f2621ec374bf2de0ad5e27345d433db17c6",
+          "name": "chart/font/line-height-title",
+          "description": "Charts · font/line-height-title consume font-line-height-md en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-line-height-title)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/size-body",
+          "sourceFigmaId": "VariableID:2058:71",
+          "sourceFigmaKey": "fb5062e2a25d2136795502954958f4cf3b3b799b",
+          "name": "chart/font/size-body",
+          "description": "Charts · font/size-body consume font-size-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-size-body)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/line-height-body",
+          "sourceFigmaId": "VariableID:2058:72",
+          "sourceFigmaKey": "d3a1dd2f0243ee1f22de1c3cb0ac914519c48e04",
+          "name": "chart/font/line-height-body",
+          "description": "Charts · font/line-height-body consume font-line-height-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-line-height-body)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/size-tick",
+          "sourceFigmaId": "VariableID:2058:73",
+          "sourceFigmaKey": "f8e02aaa67fc5ceb071bfe13282c8f97bce90f82",
+          "name": "chart/font/size-tick",
+          "description": "Charts · font/size-tick consume font-size-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-size-tick)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/line-height-tick",
+          "sourceFigmaId": "VariableID:2058:74",
+          "sourceFigmaKey": "9ee122affd563b1ac6f3139621da46bcee2d9293",
+          "name": "chart/font/line-height-tick",
+          "description": "Charts · font/line-height-tick consume font-line-height-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-line-height-tick)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/regular",
+          "sourceFigmaId": "VariableID:2058:75",
+          "sourceFigmaKey": "b5c35a89a2b617237cff4be55f817ebacef75137",
+          "name": "chart/font/regular",
+          "description": "Charts · font/regular consume font-weight-regular en los cuatro temas.",
+          "resolvedType": "STRING",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-regular)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/semibold",
+          "sourceFigmaId": "VariableID:2058:76",
+          "sourceFigmaKey": "1874cfdb61738c2db31960df4d58717180c2a502",
+          "name": "chart/font/semibold",
+          "description": "Charts · font/semibold consume font-weight-semibold en los cuatro temas.",
+          "resolvedType": "STRING",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-semibold)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/font/tracking",
+          "sourceFigmaId": "VariableID:2058:77",
+          "sourceFigmaKey": "52cc1ddd25881c7c539a4ad72c2dab42f9c9638a",
+          "name": "chart/font/tracking",
+          "description": "Charts · font/tracking consume font-letter-spacing-normal en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-font-tracking)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/size/shadow-offset-y",
+          "sourceFigmaId": "VariableID:2058:79",
+          "sourceFigmaKey": "553640e6cef4bc08ff945c0db1bf350a340da170",
+          "name": "chart/size/shadow-offset-y",
+          "description": "Charts · size/shadow-offset-y consume spacing-xs en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-size-shadow-offset-y)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/size/shadow-blur",
+          "sourceFigmaId": "VariableID:2058:80",
+          "sourceFigmaKey": "4aba23fe9f4d3717bded736687f8288ae85e3ab7",
+          "name": "chart/size/shadow-blur",
+          "description": "Charts · size/shadow-blur consume spacing-sm en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-size-shadow-blur)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/size/shadow-spread",
+          "sourceFigmaId": "VariableID:2058:81",
+          "sourceFigmaKey": "c8d9d46c0d25c4109201c689a72dcfd6d7f56bc0",
+          "name": "chart/size/shadow-spread",
+          "description": "Charts · size/shadow-spread consume spacing-negative-2 en los cuatro temas.",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-size-shadow-spread)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/spacing/bar-gap",
+          "sourceFigmaId": "VariableID:2086:417",
+          "sourceFigmaKey": "6090f8982d7614962a99d3be48a06f6de79bb73b",
+          "name": "chart/spacing/bar-gap",
+          "description": "Separación de 2 px entre barras y segmentos (sin equivalente en spacing semántico; apunta a stroke-md).",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-spacing-bar-gap)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:226"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/9",
+          "sourceFigmaId": "VariableID:2088:25",
+          "sourceFigmaKey": "afaffbddbb386c76444f7f694bc662caca142b6b",
+          "name": "chart/color/series/9",
+          "description": "Charts · color/series/9 consume dataviz-series-9 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-9)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-9"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-9"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-9"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-9"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/10",
+          "sourceFigmaId": "VariableID:2088:26",
+          "sourceFigmaKey": "1327fc39e5eec5c6a9b37fd480fa0aeb62f6b83e",
+          "name": "chart/color/series/10",
+          "description": "Charts · color/series/10 consume dataviz-series-10 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-10)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-10"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-10"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-10"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-10"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/11",
+          "sourceFigmaId": "VariableID:2088:27",
+          "sourceFigmaKey": "76d439f08606b319ae825bcc2eb9a986ec8a15b5",
+          "name": "chart/color/series/11",
+          "description": "Charts · color/series/11 consume dataviz-series-11 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-11)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-11"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-11"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-11"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-11"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/12",
+          "sourceFigmaId": "VariableID:2088:28",
+          "sourceFigmaKey": "2c0e3911860fd708b26937074a6945715b84267c",
+          "name": "chart/color/series/12",
+          "description": "Charts · color/series/12 consume dataviz-series-12 en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-12)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-12"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-12"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-12"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-12"
+            }
+          }
+        },
+        {
+          "id": "chart:component:chart/color/series/other",
+          "sourceFigmaId": "VariableID:2088:29",
+          "sourceFigmaKey": "958e0e62f93db1534290cbac71cdf41e4fdb3cc8",
+          "name": "chart/color/series/other",
+          "description": "Charts · color/series/other consume dataviz-series-other en los cuatro temas.",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--chart-color-series-other)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-other"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-other"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-other"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chart:semantic:dataviz-series-other"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

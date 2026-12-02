@@ -1,0 +1,1647 @@
+---
+schema_version: 0.1.0
+generated_at: '2026-11-26T22:43:16.334Z'
+generator:
+  skill: figma-component-contract
+  skill_version: 0.1.0
+inspection:
+  status: COMPLETE
+  read_only: true
+  traversal:
+    discovered_nodes: 98
+    inspected_nodes: 98
+    pending_nodes: 0
+    invisible_nodes_inspected: 15
+    truncated: false
+    limit: 
+  scope: Dos maestros V1, Rail y Panel. En V2 se cotejó el default y el inventario
+    de IDs del set.
+  mcp_limitations:
+  - El motor de búsqueda y la accesibilidad en ejecución quedan fuera de la lectura
+    de Figma.
+component:
+  id: 711:328
+  key: 457eab257e7d5528f2ef63122a0a8e098134d506
+  name: View=Chats, Mode=Panel, Version=V1
+  type: COMPONENT
+  description: ''
+  parent:
+    id: 258:3326
+    name: Chat Sidebar
+    type: COMPONENT_SET
+  page:
+    id: 258:3325
+    name: Chat Sidebar
+  source:
+    url: https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=711-328
+    file_key: yZsIpXywybsPDytjolwcP4
+    node_id: 711:328
+comparison:
+  baseline: "../../../implementations/figma/chat-sidebar-v1-2026-11-24/readback.json"
+  rows_compared: 46
+  historical_bindings_compared: 53
+  previous_order:
+  - Cerrar historial de chats
+  - Title
+  - Buscar chats
+  current_order:
+  - Title
+  - Buscar chats
+  - Cerrar historial de chats
+  movements:
+  - id: 711:335
+    name: Title
+    type: TEXT
+    before_x: 40
+    after_x: 0
+    y: 6
+    width: 198
+    height: 20
+  - id: 711:336
+    name: Buscar chats
+    type: INSTANCE
+    before_x: 246
+    after_x: 206
+    y: 0
+    width: 32
+    height: 32
+  - id: 711:330
+    name: Cerrar historial de chats
+    type: INSTANCE
+    before_x: 0
+    after_x: 246
+    y: 0
+    width: 32
+    height: 32
+properties:
+  definitions:
+    Content#258:0:
+      type: SLOT
+      description: 'V1: acceso en Rail o historial en Panel. V2: navegación en Rail
+        o secciones en Panel. El plan queda fuera de Content.'
+      slotSettings:
+        stretchChildOnInsert: true
+        displayEmptyByDefault: false
+        minChildren: 
+        maxChildren: 
+        allowPreferredValuesOnly: false
+      preferredValues: []
+    History title#711:2:
+      type: TEXT
+      defaultValue: Historial de chats
+    View:
+      type: VARIANT
+      defaultValue: Chats
+      variantOptions:
+      - Chats
+      - Indicadores
+      - Papeles de trabajo
+      - Vinculaciones
+      - none
+    Mode:
+      type: VARIANT
+      defaultValue: Panel
+      variantOptions:
+      - Panel
+      - Rail
+    Version:
+      type: VARIANT
+      defaultValue: V2
+      variantOptions:
+      - V1
+      - V2
+  observed:
+    content_refs:
+    - slotContentId: Content#258:0
+    - slotContentId: Content#258:0
+    history_title:
+      characters: History title#711:2
+variants:
+  active_v1:
+  - 711:354
+  - 711:328
+  all_ids:
+  - 258:1820
+  - 258:2011
+  - 258:2183
+  - 258:2331
+  - 258:2500
+  - 283:8726
+  - 258:2720
+  - 258:2940
+  - 258:3160
+  - 711:354
+  - 711:328
+  default_variant: 258:1820
+  default_version: V2
+layout:
+  header:
+    id: 711:329
+    layout: HORIZONTAL
+    aligned: CENTER
+    sizing:
+    - FILL
+    - HUG
+    gap_px: 8
+    padding_px: 0
+  regions:
+  - id: 711:329
+    name: Header
+    sizing:
+    - FILL
+    - HUG
+  - id: 711:372
+    name: Content
+    sizing:
+    - FILL
+    - FILL
+  - id: 711:341
+    name: Chat Plan Usage
+    sizing:
+    - FILL
+    - HUG
+  rail_width: 64
+  panel_width: 310
+dependency_inventory:
+  components:
+    total_instances: 39
+    total: 16
+    local: 6
+    remote: 10
+    resolved: 16
+  variables:
+    total: 84
+    local: 84
+    remote: 0
+    resolved: 84
+  styles:
+    total: 0
+    local: 0
+    remote: 0
+    resolved: 0
+dependencies:
+- id: 257:587
+  name: Chat Sidebar Section
+  key: 47b699231b1d942730441d4ba6c00e07c23fc999
+  remote: false
+  instance_count: 2
+  used_by:
+  - 711:373
+  - 711:382
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:711:373.mainComponent
+- id: 128:134
+  name: Format=Outline, Weight=Light
+  key: 33bbf11fec95bfc540e85769b270534f2db07776
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:382;257:602;711:421;257:536;59:155
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:382;257:602;711:421;257:536;59:155.mainComponent
+- id: 206:1138
+  name: Format=Outline, Weight=Light
+  key: a7eab12525396b21f901983db82eecb38841c9ef
+  remote: true
+  instance_count: 2
+  used_by:
+  - I711:373;257:596;59:155
+  - I711:382;257:596;59:155
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:373;257:596;59:155.mainComponent
+- id: 246:2373
+  name: Format=Outline, Weight=Light
+  key: b0d66c2c04014490bfbefe7579e0c98cd16db0a2
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:382;257:602;711:421;257:529;59:155
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:382;257:602;711:421;257:529;59:155.mainComponent
+- id: 246:2406
+  name: Format=Outline, Weight=Light
+  key: 1f315f9a08488d0b413cf8cd97518fe8187d147d
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:355;257:468
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:355;257:468.mainComponent
+- id: 246:2409
+  name: Format=Outline, Weight=Light
+  key: 81c10c25593d451160897a03ccc39cd1fc7fad27
+  remote: true
+  instance_count: 4
+  used_by:
+  - I711:323;59:155
+  - I711:355;257:472
+  - I711:373;257:602;711:399;257:472
+  - I711:373;257:602;711:410;257:472
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:323;59:155.mainComponent
+- id: 246:4374
+  name: Format=Outline, Weight=Light
+  key: f590766fe326cbf502d6b3066f5a432e6db19294
+  remote: true
+  instance_count: 2
+  used_by:
+  - I711:373;257:602;711:399;257:468
+  - I711:373;257:602;711:410;257:468
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:373;257:602;711:399;257:468.mainComponent
+- id: '47:11'
+  name: Format=Outline, Weight=Light
+  key: b0c91d0b43c046b2a817ae2ed32c6e0f75e96f49
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:336;59:155
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:336;59:155.mainComponent
+- id: '49:43'
+  name: Format=Outline, Weight=Light
+  key: 4046be769b352c4e707a75fd12c03a00eb63f3f4
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:330;59:155
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:330;59:155.mainComponent
+- id: 54:79
+  name: Format=Outline, Weight=Light
+  key: bc84188a38d95b6865a7c6a57820ee2330e43f34
+  remote: true
+  instance_count: 3
+  used_by:
+  - I711:355;257:470
+  - I711:373;257:602;711:399;257:470
+  - I711:373;257:602;711:410;257:470
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:355;257:470.mainComponent
+- id: 246:2445
+  name: Format=Outline, Weight=Regular
+  key: 83ef141671189ffc05d5b1da03149fb76dc4377c
+  remote: true
+  instance_count: 1
+  used_by:
+  - I711:341;257:606
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:341;257:606.mainComponent
+- id: 257:615
+  name: Mode=Expanded
+  key: ca45f4c194b910202eace9fe120a2e10d9cbd781
+  remote: false
+  instance_count: 1
+  used_by:
+  - 711:341
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:711:341.mainComponent
+- id: 257:499
+  name: Selected=false, State=Default
+  key: 21482a589fc01b58d4914f7647241b09245f9455
+  remote: false
+  instance_count: 1
+  used_by:
+  - I711:382;257:602;711:421
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:382;257:602;711:421.mainComponent
+- id: 59:154
+  name: size=small, selected=false, state=default
+  key: dc737950315cf97fb164c5fa223105f9b9ae31a9
+  remote: false
+  instance_count: 7
+  used_by:
+  - 711:323
+  - 711:336
+  - 711:330
+  - I711:373;257:596
+  - I711:382;257:596
+  - I711:382;257:602;711:421;257:529
+  - I711:382;257:602;711:421;257:536
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:711:323.mainComponent
+- id: 257:466
+  name: State=Default
+  key: 84454a3b683efe1a399ecb061cd113ec16d4ab05
+  remote: false
+  instance_count: 3
+  used_by:
+  - 711:355
+  - I711:373;257:602;711:399
+  - I711:373;257:602;711:410
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:711:355.mainComponent
+- id: '32:41'
+  name: type=notification, size=small, color=default
+  key: 012c408fce0c65c1432f38da2d881e12e0fdf857
+  remote: false
+  instance_count: 8
+  used_by:
+  - I711:323;59:158
+  - I711:336;59:158
+  - I711:330;59:158
+  - I711:382;257:602;711:421;628:9010
+  - I711:373;257:596;59:158
+  - I711:382;257:596;59:158
+  - I711:382;257:602;711:421;257:529;59:158
+  - I711:382;257:602;711:421;257:536;59:158
+  resolution:
+    status: RESOLVED
+    evidence:
+    - instance:I711:323;59:158.mainComponent
+variable_dependencies:
+- id: VariableID:257:388
+  key: 5e653f0eab4aca6dbeabf01048e27a61693dc42e
+  name: chat-history-item/color/text/body
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  - node:I711:382;257:602;711:421;257:500;711:443.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:500;711:443.bind
+- id: VariableID:257:389
+  key: f160f4ff35c9c5612b63e60a93e464785364cecf
+  name: chat-history-item/color/text/support
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  - node:I711:382;257:602;711:421;257:502.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:390
+  key: b87324570f8ffc1de2130e30e5feac3a146f4a80
+  name: chat-history-item/font/body-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:500;711:443.bind
+- id: VariableID:257:391
+  key: 7dafae52ed7fd9e12f389374945774430fd9fd3b
+  name: chat-history-item/font/family
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:392
+  key: 60c9cac85dc20bd31e1c18c9be48174b2ecd228a
+  name: chat-history-item/font/line-height
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:393
+  key: f6d34960e8d6fe7e31174bab918506c820ead6a3
+  name: chat-history-item/font/medium
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:394
+  key: 1486c03d09365623ab0dda46c605a57f62bc51de
+  name: chat-history-item/font/meta-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:395
+  key: ef1e9a5585a82d88ce3c00cd645460a88ab4a641
+  name: chat-history-item/font/regular
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:500;711:443.bind
+- id: VariableID:257:396
+  key: f3373b9f3bba4c13ec9fcd872fa841254fe464d8
+  name: chat-history-item/font/tracking
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:502.bind
+  - node:I711:382;257:602;711:421;257:500;711:443.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:502.bind
+- id: VariableID:257:397
+  key: 110828eaa25205fbd3d9431d5b5a70366ec7a9ad
+  name: chat-history-item/radius/control
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421.bind
+- id: VariableID:257:399
+  key: a574c9327f2887ef83bf2ec2ed742a497d4f6340
+  name: chat-history-item/size/row
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421.bind
+- id: VariableID:257:400
+  key: 2a1ceaff586d60cbc518df67920df835bdb4e7b3
+  name: chat-history-item/spacing/lg
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421.bind
+  - node:I711:382;257:602;711:421;257:503.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421.bind
+- id: VariableID:257:401
+  key: b06dedbd9f5a6fd32e75470ed6d5a031b8f8badc
+  name: chat-history-item/spacing/none
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421;257:500.bind
+  - node:I711:382;257:602;711:421;257:503.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421;257:500.bind
+- id: VariableID:257:402
+  key: 9cb0a1e5efdff80ae9890d5dcdeff3990fdb2b6b
+  name: chat-history-item/spacing/sm
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:382;257:602;711:421.bind
+  - node:I711:382;257:602;711:421;257:503.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:382;257:602;711:421.bind
+- id: VariableID:257:412
+  key: 91b23428671f380dca687a05757010c1277dabce
+  name: chat-plan-usage/color/bg/progress
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:341;257:613.bind
+  - node:I711:341;257:613.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:613.bind
+- id: VariableID:257:414
+  key: 1f52524d8fea4728718653dc8d7a93f8ac86802c
+  name: chat-plan-usage/color/bg/surface
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:341.bind
+  - node:711:341.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:257:415
+  key: 64911dab5bce4156a9e97e838eaf939fcce82e67
+  name: chat-plan-usage/color/bg/track
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:341;257:612.bind
+  - node:I711:341;257:612.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:612.bind
+- id: VariableID:257:416
+  key: e45be8850d21a0d28a6d5b4dcebc435bb52b4e4f
+  name: chat-plan-usage/color/text/accent
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:341;257:607.bind
+  - node:I711:341;257:607.fills
+  - node:I711:341;257:606;8899:30657.bind
+  - node:I711:341;257:606;8899:30657.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:607.bind
+- id: VariableID:257:417
+  key: 44a72a4979aa9952a26110dc9b9ba2cb0c24f352
+  name: chat-plan-usage/color/text/body
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:614.fills
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:610.fills
+  - node:I711:341;257:611.bind
+  - node:I711:341;257:611.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:418
+  key: d5a06a4a79789bac722bfe361ebde9efd0134094
+  name: chat-plan-usage/font/bold
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:341;257:607.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:607.bind
+- id: VariableID:257:419
+  key: 930c8fd57aefe090f2c240e84cb19c0a8bc0a864
+  name: chat-plan-usage/font/family
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:607.bind
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:611.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:420
+  key: dd14f6fb3cc813665b47b6697dbaa5a9eeae52e5
+  name: chat-plan-usage/font/line-height
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:607.bind
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:611.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:421
+  key: ef48e160d678af0ad9b6dfabcafd94e058e68446
+  name: chat-plan-usage/font/medium
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:611.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:422
+  key: e72cb7431fda300d85547ed329663582e515cee8
+  name: chat-plan-usage/font/meta-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:611.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:423
+  key: 98b9ccb37c91b3de33109cac36c3fee34d7d73f4
+  name: chat-plan-usage/font/title-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:607.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:607.bind
+- id: VariableID:257:424
+  key: 5e9b090310ce772457699a37066e370e5c91b74a
+  name: chat-plan-usage/font/tracking
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:614.bind
+  - node:I711:341;257:607.bind
+  - node:I711:341;257:610.bind
+  - node:I711:341;257:611.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:614.bind
+- id: VariableID:257:425
+  key: a26c9ce508454295a8e5bdf0e7a2ef1364176c0b
+  name: chat-plan-usage/radius/full
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:612.bind
+  - node:I711:341;257:613.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:612.bind
+- id: VariableID:257:426
+  key: e333ed4c159351ded29cc657c2cfbbbd028fc113
+  name: chat-plan-usage/radius/panel
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:341.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:257:430
+  key: c80850d016855f18e97bb54746458cc75a2036bd
+  name: chat-plan-usage/spacing/lg
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:341.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:257:431
+  key: 21ae34a0611ff2f616d1ba76f3b1d6b51366834d
+  name: chat-plan-usage/spacing/none
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:605.bind
+  - node:I711:341;257:608.bind
+  - node:I711:341;257:609.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:605.bind
+- id: VariableID:257:432
+  key: 6159b8e8070705df1ad9d6003d39e29a8ea8ea66
+  name: chat-plan-usage/spacing/sm
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:341;257:605.bind
+  - node:I711:341;257:608.bind
+  - node:I711:341;257:609.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:341;257:605.bind
+- id: VariableID:257:404
+  key: a6403a8b23808914da2f29b6e49457b7da9f2c25
+  name: chat-sidebar-section/color/text/support
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:373;257:589.fills
+  - node:I711:382;257:589.bind
+  - node:I711:382;257:589.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:257:405
+  key: a85b580d45e2273278138941e00c72e928e79770
+  name: chat-sidebar-section/font/body-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:382;257:589.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:257:406
+  key: b9aba8a7583f9a4d30dda3678891955fbac9273c
+  name: chat-sidebar-section/font/family
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:382;257:589.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:257:407
+  key: 7f9382a3020b4cf01e73bee08282af63a7f55d45
+  name: chat-sidebar-section/font/line-height
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:382;257:589.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:257:408
+  key: 2bfe100b014c42cfb79c17f387521a3a104739a8
+  name: chat-sidebar-section/font/regular
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:382;257:589.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:257:409
+  key: a29167093cd9cb835595a625f2cfc3ed883be97c
+  name: chat-sidebar-section/font/tracking
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:373;257:589.bind
+  - node:I711:382;257:589.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:589.bind
+- id: VariableID:266:7
+  key: b5a1ac9a9b642e7f4226e47bcf2cda2db044bf83
+  name: chat-sidebar-section/spacing/lg
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:373.bind
+  - node:711:382.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:373.bind
+- id: VariableID:710:19
+  key: caa8c4b23bcbd3242975b8736d2fd3525326824e
+  name: chat-sidebar/v1/color/bg/disclosure
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:323.bind
+  - node:711:323.fills
+  - node:711:330.bind
+  - node:711:330.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:323.bind
+- id: VariableID:710:17
+  key: 951b9159e4e42d367203daabbb569959ada32e0e
+  name: chat-sidebar/v1/color/bg/surface
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:354.bind
+  - node:711:354.fills
+  - node:711:328.bind
+  - node:711:328.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:710:18
+  key: 735ee8c1d6b92c42d6bf80745fc1fa4bd0765bdb
+  name: chat-sidebar/v1/color/stroke/edge
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:354.bind
+  - node:711:354.strokes
+  - node:711:328.bind
+  - node:711:328.strokes
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:710:20
+  key: 93d30656c6a3104c8fc88c7d201c30d2b7840934
+  name: chat-sidebar/v1/color/text/title
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:335.bind
+  - node:711:335.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:710:21
+  key: b2dba2bfb5e4c1d7071229b573a4b7af5c08e92d
+  name: chat-sidebar/v1/font/family
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:711:335.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:710:24
+  key: ef9410f5dac40c2c39ac2a2838217998667513f3
+  name: chat-sidebar/v1/font/line-height
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:335.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:710:23
+  key: c8e3e1d22a7813cb2bd4110e9cf307919d812676
+  name: chat-sidebar/v1/font/size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:335.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:710:25
+  key: f245570f653ef4d8542f568eeabbc83af2d81b66
+  name: chat-sidebar/v1/font/tracking
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:335.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:710:22
+  key: 33138d24910a806d6af28fcb7d1839d5662dd0de
+  name: chat-sidebar/v1/font/weight
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:711:335.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:335.bind
+- id: VariableID:713:6
+  key: 977fc0f5d70ce78b4c546c7b90274d91d37fccc7
+  name: chat-sidebar/v1/shadow/blur
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:341.bind
+  - node:711:341.effects
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:713:4
+  key: c091b94372e03289e13a863472b26ab4c95ed52c
+  name: chat-sidebar/v1/shadow/color
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:711:341.bind
+  - node:711:341.effects
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:713:7
+  key: 91c2e1a8859a22a199e4d72bdcd80a10c33ab42a
+  name: chat-sidebar/v1/shadow/spread
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:341.bind
+  - node:711:341.effects
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:713:5
+  key: e17c2f71c3e9e4005b04b1660041c49fa8d80ed1
+  name: chat-sidebar/v1/shadow/y
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:341.bind
+  - node:711:341.effects
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:341.bind
+- id: VariableID:710:10
+  key: 78c5864b18baee6b4c02ae43cefc86e3d4eb74b9
+  name: chat-sidebar/v1/size/panel-max
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:328.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:328.bind
+- id: VariableID:710:9
+  key: ad9a0ac45be21981e8a8b651c46c8ffa32931721
+  name: chat-sidebar/v1/size/panel-min
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:328.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:328.bind
+- id: VariableID:710:8
+  key: 5503c122d6c2e7683cd3fbb67ea3670f746919cb
+  name: chat-sidebar/v1/size/rail
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:354.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:710:13
+  key: 4b6ea965849b72481c00238f264d0e61c94a6736
+  name: chat-sidebar/v1/spacing/group
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:362.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:362.bind
+- id: VariableID:710:14
+  key: a9536879e0b2d5b9db603e8c80bd1182204deea9
+  name: chat-sidebar/v1/spacing/header
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:329.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:329.bind
+- id: VariableID:710:11
+  key: 4da761bb5d1f00f1129e00ca9843e9ef32b0a027
+  name: chat-sidebar/v1/spacing/inset
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:354.bind
+  - node:711:328.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:713:2
+  key: b2555dc5da8a66449f523ef58e6534f94abeb554
+  name: chat-sidebar/v1/spacing/items
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:373;257:602.bind
+  - node:I711:382;257:602.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:602.bind
+- id: VariableID:710:15
+  key: 1912018cfd40613295cce27160f027acd7c05b70
+  name: chat-sidebar/v1/spacing/none
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:371.bind
+  - node:711:329.bind
+  - node:711:372.bind
+  - node:711:341.bind
+  - node:711:341.effects
+  - node:711:362.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:371.bind
+- id: VariableID:710:12
+  key: 43c38245d859a989cfe457969484581ee168c273
+  name: chat-sidebar/v1/spacing/region
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:354.bind
+  - node:711:371.bind
+  - node:711:328.bind
+  - node:711:372.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:713:3
+  key: ede2306dc8fc44d510d71c5f2e0cc7d2f443ae0a
+  name: chat-sidebar/v1/spacing/section-label
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:373;257:588.bind
+  - node:I711:382;257:588.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:373;257:588.bind
+- id: VariableID:710:16
+  key: 91fc6d92d499489fa69746df7832539aa7bce6fc
+  name: chat-sidebar/v1/stroke/edge
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:354.bind
+  - node:711:328.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:354.bind
+- id: VariableID:257:370
+  key: 2b01c85eaca83323a6233364492206ac048c1aa3
+  name: chat-tool-item/color/text/body
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:355;257:469.fills
+  - node:I711:355;257:470;8899:79551.bind
+  - node:I711:355;257:470;8899:79551.fills
+  - node:I711:355;257:472;8899:5104.bind
+  - node:I711:355;257:472;8899:5104.fills
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.fills
+  - node:I711:373;257:602;711:399;257:470;8899:79551.bind
+  - node:I711:373;257:602;711:399;257:470;8899:79551.fills
+  - node:I711:373;257:602;711:410;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.fills
+  - node:I711:373;257:602;711:410;257:470;8899:79551.bind
+  - node:I711:373;257:602;711:410;257:470;8899:79551.fills
+  - node:I711:373;257:602;711:399;257:468;8899:58200.bind
+  - node:I711:373;257:602;711:399;257:468;8899:58200.fills
+  - node:I711:373;257:602;711:399;257:472;8899:5104.bind
+  - node:I711:373;257:602;711:399;257:472;8899:5104.fills
+  - node:I711:373;257:602;711:410;257:468;8899:58200.bind
+  - node:I711:373;257:602;711:410;257:468;8899:58200.fills
+  - node:I711:373;257:602;711:410;257:472;8899:5104.bind
+  - node:I711:373;257:602;711:410;257:472;8899:5104.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:372
+  key: f6253d33595dc9e3b1e54de47eba4966ed1a2a16
+  name: chat-tool-item/font/body-size
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:373
+  key: 8584e67a6ef1bb89328194490a44fa4227906f1c
+  name: chat-tool-item/font/family
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:374
+  key: 74d2d7addf392d355f6304f1be2e20ad1a2819d0
+  name: chat-tool-item/font/line-height
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:375
+  key: 93e6a57919109eabcef916a40f32f967ba5eb4dd
+  name: chat-tool-item/font/regular
+  remote: false
+  type: STRING
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:376
+  key: 304a59ac50871e166187d76e7ecfdb032d588c6f
+  name: chat-tool-item/font/tracking
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:355;257:469.bind
+  - node:I711:373;257:602;711:399;257:469.bind
+  - node:I711:373;257:602;711:410;257:469.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:469.bind
+- id: VariableID:257:377
+  key: 7ba4544ac8034840c4d9974be8865b2ae37f5e6d
+  name: chat-tool-item/radius/control
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:355.bind
+  - node:I711:373;257:602;711:399.bind
+  - node:I711:373;257:602;711:410.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:355.bind
+- id: VariableID:257:379
+  key: 2b3b62ed05da42d62846011b33c9a2de43e57113
+  name: chat-tool-item/size/row
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:355.bind
+  - node:I711:373;257:602;711:399.bind
+  - node:I711:373;257:602;711:410.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:355.bind
+- id: VariableID:257:380
+  key: 5ea8b0cb3e6e012b6f59779c1326e1f3417c8bfb
+  name: chat-tool-item/spacing/lg
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:355.bind
+  - node:I711:373;257:602;711:399.bind
+  - node:I711:373;257:602;711:410.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:355.bind
+- id: VariableID:257:381
+  key: 447ecf66cbd96de2ce7b76853d679c1e0fd4c9ce
+  name: chat-tool-item/spacing/none
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:355;257:467.bind
+  - node:I711:355;257:471.bind
+  - node:I711:373;257:602;711:399;257:467.bind
+  - node:I711:373;257:602;711:399;257:471.bind
+  - node:I711:373;257:602;711:410;257:467.bind
+  - node:I711:373;257:602;711:410;257:471.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:467.bind
+- id: VariableID:257:382
+  key: 4fc461c8c5ffe58b9d4d2d676e5d47a85b2af0cf
+  name: chat-tool-item/spacing/sm
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:355.bind
+  - node:I711:355;257:471.bind
+  - node:I711:373;257:602;711:399.bind
+  - node:I711:373;257:602;711:410.bind
+  - node:I711:373;257:602;711:399;257:471.bind
+  - node:I711:373;257:602;711:410;257:471.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:355.bind
+- id: VariableID:257:383
+  key: 73c85ed941220ae0575aae031d4d267adb92a467
+  name: chat-tool-item/spacing/xs
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:355;257:467.bind
+  - node:I711:373;257:602;711:399;257:467.bind
+  - node:I711:373;257:602;711:410;257:467.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:355;257:467.bind
+- id: VariableID:8:526
+  key: 6d51a786ced54bd5f40e8c7c843b66c97ad67b88
+  name: dot/border/width-regular
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:323;59:158.bind
+  - node:I711:336;59:158.bind
+  - node:I711:330;59:158.bind
+  - node:I711:382;257:602;711:421;628:9010.bind
+  - node:I711:373;257:596;59:158.bind
+  - node:I711:382;257:596;59:158.bind
+  - node:I711:382;257:602;711:421;257:529;59:158.bind
+  - node:I711:382;257:602;711:421;257:536;59:158.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:158.bind
+- id: VariableID:8:517
+  key: ede8ed2401fbbab7da146008d66dbc24da7dff75
+  name: dot/color/bg/alert
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:323;59:158.bind
+  - node:I711:323;59:158.fills
+  - node:I711:336;59:158.bind
+  - node:I711:336;59:158.fills
+  - node:I711:330;59:158.bind
+  - node:I711:330;59:158.fills
+  - node:I711:382;257:602;711:421;628:9010.bind
+  - node:I711:382;257:602;711:421;628:9010.fills
+  - node:I711:373;257:596;59:158.bind
+  - node:I711:373;257:596;59:158.fills
+  - node:I711:382;257:596;59:158.bind
+  - node:I711:382;257:596;59:158.fills
+  - node:I711:382;257:602;711:421;257:529;59:158.bind
+  - node:I711:382;257:602;711:421;257:529;59:158.fills
+  - node:I711:382;257:602;711:421;257:536;59:158.bind
+  - node:I711:382;257:602;711:421;257:536;59:158.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:158.bind
+- id: VariableID:8:519
+  key: cd348fbb6f86d553ea8272e9d90f24f1a15342cc
+  name: dot/color/stroke/separator
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:323;59:158.bind
+  - node:I711:323;59:158.strokes
+  - node:I711:336;59:158.bind
+  - node:I711:336;59:158.strokes
+  - node:I711:330;59:158.bind
+  - node:I711:330;59:158.strokes
+  - node:I711:382;257:602;711:421;628:9010.bind
+  - node:I711:382;257:602;711:421;628:9010.strokes
+  - node:I711:373;257:596;59:158.bind
+  - node:I711:373;257:596;59:158.strokes
+  - node:I711:382;257:596;59:158.bind
+  - node:I711:382;257:596;59:158.strokes
+  - node:I711:382;257:602;711:421;257:529;59:158.bind
+  - node:I711:382;257:602;711:421;257:529;59:158.strokes
+  - node:I711:382;257:602;711:421;257:536;59:158.bind
+  - node:I711:382;257:602;711:421;257:536;59:158.strokes
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:158.bind
+- id: VariableID:8:525
+  key: 608d21024aaf2c30d0d8d5a2c147101fceae04e6
+  name: dot/radius/container
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:323;59:158.bind
+  - node:I711:336;59:158.bind
+  - node:I711:330;59:158.bind
+  - node:I711:382;257:602;711:421;628:9010.bind
+  - node:I711:373;257:596;59:158.bind
+  - node:I711:382;257:596;59:158.bind
+  - node:I711:382;257:602;711:421;257:529;59:158.bind
+  - node:I711:382;257:602;711:421;257:536;59:158.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:158.bind
+- id: VariableID:8:521
+  key: 65613dcd6af87ec53420d1b13cb900c365faf56a
+  name: dot/size/presence-small
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:323;59:158.bind
+  - node:I711:336;59:158.bind
+  - node:I711:330;59:158.bind
+  - node:I711:382;257:602;711:421;628:9010.bind
+  - node:I711:373;257:596;59:158.bind
+  - node:I711:382;257:596;59:158.bind
+  - node:I711:382;257:602;711:421;257:529;59:158.bind
+  - node:I711:382;257:602;711:421;257:536;59:158.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:158.bind
+- id: VariableID:8:830
+  key: 1e162331a6e3d863b0c1b893ba8f228b2350e268
+  name: icon-button/color/icon/ghost-default
+  remote: false
+  type: COLOR
+  collection: component
+  used_by:
+  - node:I711:323;59:155;8899:5104.bind
+  - node:I711:323;59:155;8899:5104.fills
+  - node:I711:336;59:155;8899:47225.bind
+  - node:I711:336;59:155;8899:47225.fills
+  - node:I711:330;59:155;8899:54529.bind
+  - node:I711:330;59:155;8899:54529.fills
+  - node:I711:373;257:596;59:155;8899:53779.bind
+  - node:I711:373;257:596;59:155;8899:53779.fills
+  - node:I711:382;257:596;59:155;8899:53779.bind
+  - node:I711:382;257:596;59:155;8899:53779.fills
+  - node:I711:382;257:602;711:421;257:529;59:155;8899:60567.bind
+  - node:I711:382;257:602;711:421;257:529;59:155;8899:60567.fills
+  - node:I711:382;257:602;711:421;257:536;59:155;8899:45308.bind
+  - node:I711:382;257:602;711:421;257:536;59:155;8899:45308.fills
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:155;8899:5104.bind
+- id: VariableID:8:805
+  key: 42818b03912706d790c0c3127646a175734768e3
+  name: icon-button/radius/control
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:323.bind
+  - node:711:336.bind
+  - node:711:330.bind
+  - node:I711:373;257:596.bind
+  - node:I711:382;257:596.bind
+  - node:I711:382;257:602;711:421;257:529.bind
+  - node:I711:382;257:602;711:421;257:536.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:323.bind
+- id: VariableID:8:812
+  key: 93d114158fb9b3a3e3898388d82d3bd6151d98ed
+  name: icon-button/size/control-small
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:323.bind
+  - node:711:336.bind
+  - node:711:330.bind
+  - node:I711:373;257:596.bind
+  - node:I711:382;257:596.bind
+  - node:I711:382;257:602;711:421;257:529.bind
+  - node:I711:382;257:602;711:421;257:536.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:323.bind
+- id: VariableID:8:813
+  key: 2a7e0459354eee223ccdb7ccafd7981a19f40b2e
+  name: icon-button/size/icon-small
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:I711:323;59:155.bind
+  - node:I711:336;59:155.bind
+  - node:I711:330;59:155.bind
+  - node:I711:373;257:596;59:155.bind
+  - node:I711:382;257:596;59:155.bind
+  - node:I711:382;257:602;711:421;257:529;59:155.bind
+  - node:I711:382;257:602;711:421;257:536;59:155.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:I711:323;59:155.bind
+- id: VariableID:8:804
+  key: b64e427958f2a3de5648d9234f46a8203200ea14
+  name: icon-button/spacing/none
+  remote: false
+  type: FLOAT
+  collection: component
+  used_by:
+  - node:711:323.bind
+  - node:I711:323;59:157.bind
+  - node:711:336.bind
+  - node:711:330.bind
+  - node:I711:336;59:157.bind
+  - node:I711:330;59:157.bind
+  - node:I711:373;257:596.bind
+  - node:I711:382;257:596.bind
+  - node:I711:373;257:596;59:157.bind
+  - node:I711:382;257:596;59:157.bind
+  - node:I711:382;257:602;711:421;257:529.bind
+  - node:I711:382;257:602;711:421;257:536.bind
+  - node:I711:382;257:602;711:421;257:529;59:157.bind
+  - node:I711:382;257:602;711:421;257:536;59:157.bind
+  resolution:
+    status: RESOLVED
+    evidence:
+    - node:711:323.bind
+style_dependencies: []
+interactions:
+  status: FIGMA_DEFINED
+  rules:
+  - id: 711:323
+    name: Abrir historial de chats
+    trigger: ON_CLICK
+    action: CHANGE_TO
+    destination: 711:328
+  - id: 711:330
+    name: Cerrar historial de chats
+    trigger: ON_CLICK
+    action: CHANGE_TO
+    destination: 711:354
+  - id: 711:336
+    name: Buscar chats
+    trigger: MOUSE_ENTER
+    action: CHANGE_TO
+    destination: 59:165
+accessibility:
+  status: REQUIRES_DEFINITION
+  observed:
+  - Controles de 32 × 32 px en el encabezado.
+  undefined:
+  - Orden de tabulación y funcionamiento en un consumidor.
+implementation_notes:
+- React conserva el orden Cerrar → título → Buscar en ChatSidebarV1. La revisión documenta
+  Oficial.
+evidence:
+  figma_direct:
+  - node:711:329.children
+  - node:711:335.x
+  - node:711:336.x
+  - node:711:330.x
+  derived:
+  - Comparación de 46 filas de referencia y 53 IDs de binding.
+  requires_definition:
+  - Integración de producto y pruebas de teclado en un consumidor.
+  confidence:
+    level: HIGH
+    reason: Subárboles V1 completos y capturas visuales de ambos maestros.

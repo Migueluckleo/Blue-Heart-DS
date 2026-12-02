@@ -99,3 +99,6 @@ export { ChatSidebar, ChatToolItem, ChatHistoryItem, ChatSidebarSection, ChatPla
 export type { ChatSidebarProps, ChatToolItemProps, ChatHistoryItemProps, ChatSidebarSectionProps, ChatPlanUsageProps } from './components/chat-sidebar';
 export { ChatRailItem } from './components/chat-rail-item';
 export type { ChatRailItemProps } from './components/chat-rail-item';
+
+export { Chart } from './components/chart';
+export type { ChartColor, ChartProps, ChartRow, ChartSeries, ChartSlice, ChartType } from './components/chart';

@@ -133,3 +133,7 @@ Header y App Shell, las cinco Cards de Playground, sus widgets y la composición
 ## Inline Notification · CTA centrado · 2026-11-26
 
 Las cinco variantes y React colocan el Secondary small entre Content y Dismiss. Show CTA sigue apagado de inicio. [Lectura Figma](../implementations/figma/inline-notification-centered-cta-2026-11-26/readback.json) · [QA](../qa/implementations/inline-notification.centered-cta.v1.0.0.review.md).
+
+## Charts · CHART-001 · 2026-11-26
+
+[Charts en Oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=873-11) con ocho variantes, cinco auxiliares, 89 tokens y [spec nativo](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=883-39). [Export web Chart](../implementations/web/src/components/chart.tsx) usa Recharts 3.11.1 y sus variables. [Lectura de Figma](../implementations/figma/charts-2026-11-26/readback.json) · [Demo HTML](../output/qa/charts-2026-11-26/charts-demo.html).

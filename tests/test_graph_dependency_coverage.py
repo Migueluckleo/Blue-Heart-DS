@@ -140,5 +140,28 @@ class GraphDependencyCoverageTests(unittest.TestCase):
             self.assertEqual(len(supplement['edges']), 2)
 
 
+class DelegatedStepperTokensTests(unittest.TestCase):
+    def test_stepper_flat_inventory_is_extracted_at_canonical_pointers(self):
+        source = 'specs/data/stepper.tokens.v1.0.0.json'
+        canonical = engine.read(engine.ROOT / source)['variables']
+        self.assertEqual(len(canonical), 7)
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory)
+            engine.dump(run / 'detection.json', {
+                'files': {'document': [str(engine.ROOT / source)]},
+            })
+            with patch.object(engine, 'RUN', run), \
+                    patch('ds_incremental.supplement_seed', return_value=([source], [], [], [])), \
+                    patch.object(engine, 'dependency_references', return_value={}):
+                engine.supplement()
+            nodes = engine.read(run / 'structural-supplement.json')['nodes']
+        tokens = [node for node in nodes if node['file_type'] == 'concept']
+        self.assertEqual(
+            [(node['label'], node['source_location'], node['valuesByMode']) for node in tokens],
+            [(var['name'], f'JSON:/variables/{i}', var['valuesByMode'])
+             for i, var in enumerate(canonical)],
+        )
+
+
 if __name__ == '__main__':
     unittest.main()

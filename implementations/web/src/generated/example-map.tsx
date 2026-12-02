@@ -2,6 +2,7 @@
 import * as Examples from '../examples';
 import * as Example_app_shell from '../examples/app-shell';
 import * as Example_characters from '../examples/characters';
+import * as Example_chart from '../examples/chart';
 import * as Example_chat from '../examples/chat';
 import * as Example_chat_document_viewer from '../examples/chat-document-viewer';
 import * as Example_chat_history_item from '../examples/chat-history-item';
@@ -24,6 +25,7 @@ export const examples: Record<string, ComponentType> = {
   "breadcrumb-item": Examples.BreadcrumbItemExample,
   "buttons": Examples.ButtonsExample,
   "characters": Example_characters.CharactersExample,
+  "chart": Example_chart.ChartExample,
   "chat": Example_chat.ChatExample,
   "chat-document-viewer": Example_chat_document_viewer.ChatDocumentViewerExample,
   "chat-history-item": Example_chat_history_item.ChatHistoryItemExample,

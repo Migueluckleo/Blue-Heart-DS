@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "run": "2026-12-02-stepper-consumption-coverage",
+  "status": "COMPLETE_LOCAL",
+  "started": 1796224638.1779342,
+  "invocations": 1,
+  "retry_attempts": 0,
+  "previous_attempts": [],
+  "phases": [
+    {
+      "name": "documents",
+      "seconds": 3.33,
+      "status": "PASS",
+      "result": {
+        "status": "PASS",
+        "files": 1588,
+        "findings": 0,
+        "timings": {
+          "inventory": 1.376,
+          "metadata": 0.15,
+          "status": 0.852,
+          "validation": 0.849
+        }
+      }
+    },
+    {
+      "name": "graph_plan",
+      "seconds": 1.318,
+      "status": "PASS",
+      "result": {
+        "status": "PREPARED",
+        "run": "2026-12-02-stepper-consumption-coverage",
+        "semantic_files": 0,
+        "chunks": 0,
+        "next": "Extraer cada chunk según la skill Graphify y después ejecutar scripts/ds graph close --run 2026-12-02-stepper-consumption-coverage"
+      }
+    },
+    {
+      "name": "graph",
+      "seconds": 164.012,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "run": "2026-12-02-stepper-consumption-coverage",
+        "files": 1588,
+        "nodes": 7590,
+        "edges": 15285,
+        "config_sha256": "3a77187a301eb1d8d161132e9e859c67dd29055cac8a5b4d88522b71611a3107",
+        "output_sha256": {
+          "graph.json": "a38afeddca3d1921caecc02f8974e9dda4d55c0e9235e4e63eb272d30127a789",
+          "graph.html": "f8da91fbc8a715ae3a5850629b9afa4e5c64a18f921dc39dee6d04fe82fe7793",
+          "GRAPH_REPORT.md": "48210eb1f668fdeeb975705751d3af9388043c0600ddbdef9feb9230871d0961",
+          "manifest.json": "8a51d930ed3adb39ff9451be0ef4964d63f9fe0a41d1854a55c45fcce095fade",
+          ".graphify_health.json": "e7c94bfcbcb348b8a6ce372e3ffa74a86d2c732d8ff3f53fb24666c67b844316",
+          ".graphify_labels.json": "8101504344e486fd76e9961c79a8174dbfbaec4447584ec09ff181e4d05418a1",
+          ".graphify_labels.json.sig": "99bf1c14d883590668d6d2db19c3fd93ccea913a6a123abbfe98e5888569766d",
+          "cost.json": "4b89e3f9c47e5ade200e50f9e80b311e831666c7b1703203801bbd98dcd47c81"
+        },
+        "source_link_limitations": 0,
+        "declared_dependencies": {
+          "status": "PASS",
+          "declared": 209,
+          "verified": 209,
+          "missing": []
+        },
+        "semantic_usage": "UNAVAILABLE; not zero",
+        "scope": "Local corpus freshness, deterministic documentation checks, no Figma QA or design approval",
+        "extraction_tool_sha256": "e863641bebff2bcca802ff3a18569e0a48cc62748cb48a9d666d9d78a63fe726",
+        "extraction_sha256": {
+          "ast.json": "349830f6eb4db412cf4df34cea6427804c4d18fb5d35c44aa89ae88b6e47db27",
+          "structural-supplement.json": "42db736273939724528f4a134b500e4534cc4609609f31a6ded81fada04cf00f",
+          "source-plan.json": "de0f85e7ce6680d086c9e2eef230b09ae91ee70649942e7ac8231c8d4c15ba3b"
+        }
+      }
+    },
+    {
+      "name": "consumption",
+      "seconds": 8.849,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "index_bytes": 521725,
+        "documents": 201,
+        "relations": 624
+      }
+    },
+    {
+      "name": "catalog",
+      "seconds": 2.631,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "files": 1544,
+        "components": 54,
+        "ds_digest": "c5f458715495ba6d69282142d763f959da3c2c4417f433d18c59c4fa0a16474a",
+        "bundle_bytes": 6826363
+      }
+    },
+    {
+      "name": "skills_sync_export",
+      "seconds": 0.008,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA",
+        "operation": "UNCHANGED"
+      }
+    },
+    {
+      "name": "skills_integrity",
+      "seconds": 0.006,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA"
+      }
+    },
+    {
+      "name": "source_integrity",
+      "seconds": 0.691,
+      "status": "PASS",
+      "result": {
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "graph_integrity",
+      "seconds": 1.417,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "errors": [],
+        "files": 1588,
+        "nodes": 7590,
+        "edges": 15285,
+        "declared_dependencies": {
+          "status": "PASS",
+          "declared": 209,
+          "verified": 209,
+          "missing": []
+        },
+        "scope": "Graph freshness/integrity, not Figma validation"
+      }
+    }
+  ],
+  "usage_start": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "usage_end": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "agent_tokens": "UNAVAILABLE",
+  "agent_tool_calls": "UNAVAILABLE",
+  "command_phase_calls": 9,
+  "publication": "NOT_RUN",
+  "installation": "NOT_REQUESTED; portable packages verified",
+  "publication_holds": [],
+  "reuse": {
+    "ds_core.corpus": {
+      "executed": 1,
+      "reused": 7
+    },
+    "yaml_files": {
+      "executed": 0,
+      "reused": 2185,
+      "persisted_reused": 348
+    },
+    "ds_core.generate_status": {
+      "executed": 2,
+      "reused": 1
+    },
+    "ds_core.documentation_check": {
+      "executed": 2,
+      "reused": 0
+    },
+    "ds_skills.source_inputs": {
+      "executed": 1,
+      "reused": 13
+    },
+    "ds_consumption.validate_sources": {
+      "executed": 1,
+      "reused": 3
+    }
+  },
+  "hash_reads": 4744,
+  "source_fingerprint": "05124d8384254093e6a5579b036fff98955bcf0324775ca860037222c4772eba",
+  "elapsed_seconds": 183.607,
+  "concurrent_attempts": 0
+}

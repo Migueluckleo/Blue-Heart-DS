@@ -1,0 +1,182 @@
+.bh-chart {
+  box-sizing: border-box;
+  display: grid;
+  gap: calc(var(--chart-spacing-lg) * 1px);
+  inline-size: 100%;
+  min-inline-size: 0;
+  margin: 0;
+  padding: calc(var(--chart-spacing-xl) * 1px);
+  border-radius: calc(var(--chart-radius-container) * 1px);
+  background: var(--chart-color-bg-surface);
+  color: var(--chart-color-text-title);
+  font-family: var(--chart-font-family), sans-serif;
+  font-weight: var(--chart-font-regular);
+  letter-spacing: calc(var(--chart-font-tracking) * 1px);
+}
+.bh-chart-header {
+  display: grid;
+  gap: calc(var(--chart-spacing-xs) * 1px);
+  overflow-wrap: anywhere;
+}
+.bh-chart-title, .bh-chart-total strong {
+  font-size: calc(var(--chart-font-size-title) * 1px);
+  line-height: calc(var(--chart-font-line-height-title) * 1px);
+  font-weight: var(--chart-font-semibold);
+}
+.bh-chart-subtitle {
+  color: var(--chart-color-text-subtitle);
+  font-size: calc(var(--chart-font-size-body) * 1px);
+  line-height: calc(var(--chart-font-line-height-body) * 1px);
+}
+.bh-chart-summary {
+  clip-path: inset(50%);
+  position: absolute;
+  block-size: 1px;
+  inline-size: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.bh-chart-legend, .bh-chart-tooltip ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.bh-chart-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: calc(var(--chart-spacing-md) * 1px);
+  row-gap: calc(var(--chart-spacing-xs) * 1px);
+  color: var(--chart-color-text-legend);
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+  line-height: calc(var(--chart-font-line-height-tick) * 1px);
+}
+.bh-chart-legend li {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--chart-spacing-sm) * 1px);
+}
+.bh-chart-marker {
+  display: inline-block;
+  flex: none;
+  inline-size: calc(var(--chart-size-swatch) * 1px);
+  block-size: calc(var(--chart-size-swatch) * 1px);
+  border-radius: calc(var(--chart-radius-swatch) * 1px);
+}
+.bh-chart-marker[data-marker='line'] {
+  inline-size: calc(var(--chart-spacing-lg) * 1px);
+  block-size: calc(var(--chart-border-line-width) * 1px);
+}
+.bh-chart-plot {
+  position: relative;
+  min-inline-size: 0;
+  block-size: 256px;
+}
+.bh-chart[data-type='bar-horizontal'] .bh-chart-plot {
+  block-size: max(128px, calc(var(--bh-chart-rank-rows) * 28px - 12px));
+}
+.bh-chart-donut {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(104px, max-content);
+  align-items: center;
+  gap: calc(var(--chart-spacing-lg) * 1px);
+}
+.bh-chart-donut .bh-chart-plot { block-size: 200px; }
+.bh-chart-donut .bh-chart-legend { flex-direction: column; align-items: flex-start; }
+.bh-chart-donut:not(:has(.bh-chart-legend)) { grid-template-columns: minmax(0, 1fr); }
+.bh-chart-total {
+  display: grid;
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.bh-chart-total span {
+  color: var(--chart-color-text-subtitle);
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+}
+.bh-chart-tooltip {
+  display: grid;
+  gap: calc(var(--chart-spacing-sm) * 1px);
+  padding: calc(var(--chart-spacing-md) * 1px);
+  border: calc(var(--chart-border-tooltip-width) * 1px) solid var(--chart-color-tooltip-stroke);
+  border-radius: calc(var(--chart-radius-container) * 1px);
+  box-shadow: 0 calc(var(--chart-size-shadow-offset-y) * 1px) calc(var(--chart-size-shadow-blur) * 1px)
+    calc(var(--chart-size-shadow-spread) * 1px) var(--chart-color-effect-shadow);
+  background: var(--chart-color-tooltip-bg);
+  color: var(--chart-color-tooltip-text-label);
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+  line-height: calc(var(--chart-font-line-height-tick) * 1px);
+}
+.bh-chart-tooltip ul { display: grid; gap: calc(var(--chart-spacing-xs) * 1px); }
+.bh-chart-tooltip li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: calc(var(--chart-spacing-sm) * 1px);
+}
+.bh-chart-tooltip strong {
+  color: var(--chart-color-tooltip-text-value);
+  font-size: calc(var(--chart-font-size-body) * 1px);
+  line-height: calc(var(--chart-font-line-height-body) * 1px);
+  font-weight: var(--chart-font-semibold);
+}
+.bh-chart-rank-label {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--chart-color-text-tick);
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+  line-height: calc(var(--chart-font-line-height-tick) * 1px);
+}
+.bh-chart-value-label {
+  fill: var(--chart-color-text-value);
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+  font-weight: var(--chart-font-semibold);
+}
+.bh-chart-empty {
+  display: grid;
+  align-content: center;
+  gap: calc(var(--chart-spacing-xs) * 1px);
+  min-block-size: 256px;
+  padding-inline: calc(var(--chart-spacing-md) * 1px);
+  background: repeating-linear-gradient(to bottom, transparent, transparent calc(25% - 1px),
+    var(--chart-color-stroke-grid) calc(25% - 1px), var(--chart-color-stroke-grid) 25%);
+  color: var(--chart-color-text-empty);
+  text-align: center;
+  font-size: calc(var(--chart-font-size-body) * 1px);
+}
+.bh-chart-empty strong {
+  color: var(--chart-color-text-title);
+  font-weight: var(--chart-font-semibold);
+}
+.bh-chart-data {
+  min-inline-size: 0;
+  font-size: calc(var(--chart-font-size-tick) * 1px);
+}
+.bh-chart-data summary { width: fit-content; cursor: pointer; }
+.bh-chart-data-viewport { overflow: auto; margin-block-start: calc(var(--chart-spacing-sm) * 1px); }
+.bh-chart-data table { inline-size: 100%; border-collapse: collapse; }
+.bh-chart-data :is(th, td) {
+  padding: calc(var(--chart-spacing-xs) * 1px) calc(var(--chart-spacing-sm) * 1px);
+  border-block-end: 1px solid var(--chart-color-stroke-grid);
+  text-align: start;
+}
+.bh-chart :is(summary, [tabindex]):focus-visible {
+  outline: calc(var(--chart-border-line-width) * 1px) solid var(--chart-color-series-1);
+  outline-offset: 2px;
+}
+.bh-chart { container-type: inline-size; }
+@container (width < 365px) {
+  .bh-chart-donut { grid-template-columns: minmax(0, 1fr); }
+  .bh-chart-donut .bh-chart-legend { flex-direction: row; }
+}
+.bh-chart-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: calc(var(--chart-spacing-xl) * 1px);
+  align-items: start;
+}

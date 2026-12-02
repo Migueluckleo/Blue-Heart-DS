@@ -200,3 +200,11 @@ La aclaración del mismo día incluye Cards primary con radio de 16 px, sombra v
 ## Inline Notification · CTA centrado · 2026-11-26
 
 [Layout vigente](../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md) ordena Content, CTA y Dismiss en una fila centrada. Show CTA conserva el default false y la receta Secondary small.
+
+## Charts · CHART-001 · 2026-11-26
+
+[Charts 1.0.0](../specs/components/chart.contract.v1.0.0.md) y [FOUNDATIONS-CHART-001](../specs/foundations/chart.contract.v1.0.0.md) quedan DELEGATED_FOR_BUILD por alcance de la solicitud y DEC-AI-TECHNICAL-CLOSURE-001. Los datos delegados fijan ocho variantes, cinco auxiliares y 89 variables en las tres colecciones existentes.
+
+### Chat Sidebar V1 · Orden del encabezado · 2026-11-26
+
+La [enmienda V1/V2](../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md#orden-del-encabezado-del-panel-v1-en-figma--26-de-noviembre-de-2026) registra el orden observado **título → Buscar → Cerrar** en Panel. El [JSON delegado](../specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json) especifica el orden para Figma mediante `figma_header_order`. La versión de la familia sigue siendo 1.0.0.

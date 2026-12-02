@@ -207,7 +207,12 @@ def supplement():
                 elif isinstance(x,str):yield x,pointer
             for value,pointer in strings(obj):
                 if value in paths: edge(node['id'],artifact_id(value),p,'JSON:'+pointer)
-            if p in ('sources/inventories/tokens.inventory.json', 'sources/inventories/ai-design-system.fuentes-hover.v0.1.0.json') or p.startswith(('specs/tokens/','drafts/foundations/')):
+            # Stepper delegates its flat token inventory from specs/data, outside the token directories.
+            if p in (
+                'sources/inventories/tokens.inventory.json',
+                'sources/inventories/ai-design-system.fuentes-hover.v0.1.0.json',
+                'specs/data/stepper.tokens.v1.0.0.json',
+            ) or p.startswith(('specs/tokens/', 'drafts/foundations/')):
                 byid={}; variables=[]
                 collections=obj.get('collections',[])
                 if not collections and isinstance(obj.get('variables'),list):

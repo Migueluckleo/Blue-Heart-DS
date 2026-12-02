@@ -13,7 +13,7 @@ user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: REQUIRED
 source_data_ref: specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json
-source_data_digest_sha256: 6e32a0873288cddac3d361fdffaa9dffd94edb1a6cf1f503850122a14a68f0e8
+source_data_digest_sha256: d94507b662f9233cfd1ca54bd53e25c56cd8abccb51e80723b8f73736d50cfe6
 data_refs: [specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json, specs/tokens/chat-sidebar.v1-rail-panel.v1.0.0.json]
 dependencies: [CHAT-SIDEBAR-001, CHAT-TOOL-ITEM-001, CHAT-HISTORY-ITEM-001, CHAT-SIDEBAR-SECTION-001, CHAT-PLAN-USAGE-001, ICON-BUTTON-001]
 ---
@@ -27,7 +27,7 @@ La propiedad `Version` se incorpora al [set Chat Sidebar](https://www.figma.com/
 | Modo V1 | Dimensiones | Anatomía |
 | --- | --- | --- |
 | Rail | 64 px · Fill en alto | Acceso único a historial en Icon Button Ghost small con icono Chats. Borde izquierdo. |
-| Panel | 310 px de referencia · Fill entre 264 y 310 px | Encabezado con cierre, título y búsqueda, Content desplazable con atajos e historial, y Chat Plan Usage Expanded al pie. Borde derecho. |
+| Panel | 310 px de referencia · Fill entre 264 y 310 px | Encabezado con título y acciones de búsqueda y cierre, Content desplazable con atajos e historial, y Chat Plan Usage Expanded al pie. Borde derecho. |
 
 Coloca V1 en el lateral derecho del anfitrión. Usa un solo modo a la vez: abrir en Rail cambia a Panel, y el control de cierre vuelve a Rail. En Figma ambas acciones usan Change to. Buscar, crear un chat, desplegar carpetas y seleccionar conversaciones dependen del anfitrión. En web el catálogo demuestra callbacks locales y traslada el foco al disparador de la vista resultante. Los controles conservan el foco de marca del átomo.
 
@@ -36,6 +36,10 @@ Coloca V1 en el lateral derecho del anfitrión. Usa un solo modo a la vez: abrir
 El Slot nativo `Content#258:0` de la familia está presente en los once maestros. En V1 el Rail contiene el acceso único y el Panel contiene el atajo y las secciones de historial. Ambos Slots usan Fill × Fill, gap 32 y padding 0. La composición de ejemplo es editable desde instancia; los grupos reutilizan Chat Sidebar Section e Items. El encabezado y el plan viven fuera de Content para que permanezcan visibles al desplazarse. El título de Panel es editable mediante `History title`, con default «Historial de chats». Cambiar de Mode cambia la región de referencia. No se recomienda reaprovechar el contenido de una región para la otra por el significado distinto de sus controles.
 
 V1 usa Icon Button Ghost small para abrir, cerrar y buscar, con iconos Phosphor Chats, X y MagnifyingGlass. V2 usa Chat Rail Item en su navegación multi-vista y conserva el Dot medium opcional. En V1 el disparador de la referencia no incluye Dot.
+
+## Orden del encabezado del Panel V1 en Figma · 26 de noviembre de 2026
+
+El Header `711:329` dispone **título → Buscar chats → Cerrar historial de chats**. Title `711:335` se alinea al inicio y ocupa el ancho disponible. Buscar `711:336` y Cerrar `711:330` ocupan 32 × 32 px cada uno, con 8 px de separación. Cerrar queda en el extremo derecho y conserva Change to hacia Rail `711:354`. Este orden corresponde al maestro Figma. React conserva el orden anterior **Cerrar → título → Buscar** en la implementación registrada. [Comparación y evidencia](../../sources/figma-snapshots/chat-sidebar-v1-2026-11-26/component-contract.md).
 
 ## Tokens y geometría
 

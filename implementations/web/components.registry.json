@@ -167,6 +167,25 @@
     "qa": "qa/implementations/characters.v1.0.0.review.md"
   },
   {
+    "id": "CHART-001",
+    "slug": "chart",
+    "name": "Charts",
+    "module": "chart",
+    "exports": [
+      "Chart"
+    ],
+    "category": "visualización de datos",
+    "notes": "Ocho variantes con Recharts 3.11.1, paleta de series persistente, tooltip y tabla de datos. Datos ficticios, MXN y formato es-MX.",
+    "base": "specs/components/chart.contract.v1.0.0.md",
+    "amendments": [],
+    "slots": {
+      "status": "NOT_APPLICABLE",
+      "reason": "Anatomía fija. El anfitrión aporta las colecciones tipadas de categorías, series y valores."
+    },
+    "qa": "qa/implementations/chart.v1.0.0.review.md",
+    "example_source": "separate"
+  },
+  {
     "id": "CHAT-001",
     "slug": "chat",
     "name": "Chat",

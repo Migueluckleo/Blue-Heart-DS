@@ -170,3 +170,11 @@ El usuario entregó [Anticipa · selección](https://www.figma.com/design/9joCtn
 ## Tablas, paginación y Floating Actions · Uso contextual · 2026-11-25
 
 SRC-TABLES-CONTEXTUAL-USAGE-2026-11-25 · «Bien hazlo MD» aprueba el PDF actual de 29 páginas. [Decisión y hashes](../sources/inventories/tables-contextual-usage.approval.2026-11-25.json).
+
+## Charts · fuente Figma · 2026-11-26
+
+`SRC-CHARTS-WORKAREA-2026-11-26` identifica la página [Charts del Área de trabajo](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=2054-80). La [captura de variables](../sources/figma-snapshots/charts-2026-11-26/source-variables.json) conserva la paleta, nombres, IDs y cadena de dependencias. La solicitud delega su alta en la biblioteca Oficial y su implementación web con [Recharts](https://recharts.github.io/).
+
+### Chat Sidebar V1 · Lectura de Oficial · 2026-11-26
+
+`SRC-CHAT-SIDEBAR-V1-HEADER-2026-11-26` identifica la comparación en [Panel V1](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=711-328) con el readback histórico del 24 de noviembre. [Captura nueva de ambos maestros](../sources/figma-snapshots/chat-sidebar-v1-2026-11-26/readback.json).

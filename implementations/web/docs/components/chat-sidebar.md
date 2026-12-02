@@ -179,7 +179,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 - [chat-sidebar.contract.v1.0.0.md](../../../../specs/components/chat-sidebar.contract.v1.0.0.md) · SHA-256 `04b36d5084784ff73b59a3ff202c936fa6326844796b2caba32cd1f807da0150`.
 - [chat-sidebar.rail-item.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.rail-item.amendment.v1.0.0.md) · SHA-256 `fb639d9127733ebbcf686bb744f5d1a2d3b6235cac8e4f6d71192e191fc3e00f`.
-- [chat-sidebar.v1-rail-panel.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md) · SHA-256 `9fe8dd44e7e79ed581adbbd4e5e58a6acfa57b13fabbf0b5d5e792788508b839`.
+- [chat-sidebar.v1-rail-panel.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md) · SHA-256 `ed566781350973b80fa2fce5820e2f1b6c856829fa38cd513b8b033eb28e8940`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

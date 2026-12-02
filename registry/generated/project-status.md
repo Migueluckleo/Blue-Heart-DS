@@ -14,6 +14,7 @@ Los estados de QA son evidencia declarada por documento, sin nueva lectura Figma
 | BREADCRUMB-ITEM-001 | [1.0.0](../../specs/components/breadcrumb-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | BUTTON-001 | [1.0.0](../../specs/components/buttons.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 6 | 1 registros por alcance |
 | CHARACTERS-001 | [1.0.0](../../specs/components/characters.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
+| CHART-001 | [1.0.0](../../specs/components/chart.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHAT-001 | [1.0.0](../../specs/components/chat.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHAT-DOCUMENT-VIEWER-001 | [1.0.0](../../specs/components/chat-document-viewer.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 3 registros por alcance |
 | CHAT-HISTORY-ITEM-001 | [1.0.0](../../specs/components/chat-history-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
@@ -34,6 +35,7 @@ Los estados de QA son evidencia declarada por documento, sin nueva lectura Figma
 | FLOATING-ACTIONS-001 | [1.0.0](../../specs/components/floating-actions.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
 | FOUNDATIONS-BLUEHEART-VARIABLES-001 | [0.1.2](../../specs/foundations/blueheart-variables.contract.v0.1.2.md) | DELEGATED_FOR_BUILD | 1 | 3 registros por alcance |
 | FOUNDATIONS-BODY-001 | [1.0.0](../../specs/foundations/body.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 1 registros por alcance |
+| FOUNDATIONS-CHART-001 | [1.0.0](../../specs/foundations/chart.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | FOUNDATIONS-PRODUCT-CONSUMPTION-001 | [1.0.0](../../specs/foundations/product-consumption.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | FOUNDATIONS-TOKEN-VISIBILITY-001 | [1.0.0](../../specs/foundations/token-visibility.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | HEADER-001 | [1.0.0](../../specs/components/header.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
@@ -182,6 +184,19 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Página declarada: Characters en [specs/components/characters.contract.v1.0.0.md](../../specs/components/characters.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
 - Slots: NOT_APPLICABLE en [specs/components/characters.contract.v1.0.0.md](../../specs/components/characters.contract.v1.0.0.md).
+- Revisión de implementación declarada: UNKNOWN.
+- Preparación no declarada: UNKNOWN; no se deduce del estado documental.
+- Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
+
+## CHART-001
+
+Base: [specs/components/chart.contract.v1.0.0.md](../../specs/components/chart.contract.v1.0.0.md).
+Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
+
+- Auditoría humana: NOT_REQUIRED en [specs/components/chart.contract.v1.0.0.md](../../specs/components/chart.contract.v1.0.0.md).
+- Página declarada: Charts en [specs/components/chart.contract.v1.0.0.md](../../specs/components/chart.contract.v1.0.0.md).
+- Preparación: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/components/chart.contract.v1.0.0.md](../../specs/components/chart.contract.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -484,6 +499,20 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Revisión de implementación declarada: UNKNOWN.
 - Implementación: [implementations/figma/body-tokens-2026-11-17/readback.json](../../implementations/figma/body-tokens-2026-11-17/readback.json) — {"publication": "NOT_RUN"}.
 - QA por alcance: [qa/implementations/body.v1.0.0.review.md](../../qa/implementations/body.v1.0.0.review.md).
+- Preparación no declarada: UNKNOWN; no se deduce del estado documental.
+- Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
+
+## FOUNDATIONS-CHART-001
+
+Base: [specs/foundations/chart.contract.v1.0.0.md](../../specs/foundations/chart.contract.v1.0.0.md).
+Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
+
+- Auditoría humana: NOT_REQUIRED en [specs/foundations/chart.contract.v1.0.0.md](../../specs/foundations/chart.contract.v1.0.0.md).
+- Página declarada: UNKNOWN.
+- Preparación: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/foundations/chart.contract.v1.0.0.md](../../specs/foundations/chart.contract.v1.0.0.md).
+- Revisión de implementación declarada: UNKNOWN.
+- Autoridad/registro: [registry/DEC-AI-TECHNICAL-CLOSURE-001.md](../../registry/DEC-AI-TECHNICAL-CLOSURE-001.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 

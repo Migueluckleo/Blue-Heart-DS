@@ -173,3 +173,11 @@ El mismo [QA](../qa/implementations/composition-spacing.v1.0.0.review.md#aclarac
 ## Inline Notification · CTA centrado · 2026-11-26
 
 [QA Figma/web PASS](../qa/implementations/inline-notification.centered-cta.v1.0.0.review.md). Cinco tipos, visibilidad sin espacio reservado, orden Content → CTA → Dismiss y prueba a 320 px. CTA responde a teclado y conserva su acción independiente.
+
+## Charts · CHART-001 · 2026-11-26
+
+[QA Figma y web](../qa/implementations/chart.v1.0.0.review.md) PASS. Comparación de componentes y dependencias locales, alias por los cuatro modos, ocho variantes, edición en instancia, geometría a 320 px en Chrome, interacción y archivo HTML autónomo.
+
+### Chat Sidebar V1 · Lectura documental · 2026-11-26
+
+Lectura de los dos maestros V1 y cotejo de 46 capas de referencia. Se verificó el orden de Header `711:329` en Figma y se registró la diferencia con React. [Ficha y evidencias de QA](../sources/figma-snapshots/chat-sidebar-v1-2026-11-26/component-contract.md).
