@@ -178,8 +178,8 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [chat-sidebar.contract.v1.0.0.md](../../../../specs/components/chat-sidebar.contract.v1.0.0.md) · SHA-256 `04b36d5084784ff73b59a3ff202c936fa6326844796b2caba32cd1f807da0150`.
-- [chat-sidebar.rail-item.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.rail-item.amendment.v1.0.0.md) · SHA-256 `fb639d9127733ebbcf686bb744f5d1a2d3b6235cac8e4f6d71192e191fc3e00f`.
-- [chat-sidebar.v1-rail-panel.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md) · SHA-256 `ed566781350973b80fa2fce5820e2f1b6c856829fa38cd513b8b033eb28e8940`.
+- [chat-sidebar.rail-item.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.rail-item.amendment.v1.0.0.md) · SHA-256 `acf87e008e2dbfc8ba420d3e4e7208d2359a0df7865e1fcac186517a7a799b6e`.
+- [chat-sidebar.v1-rail-panel.amendment.v1.0.0.md](../../../../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md) · SHA-256 `54e0d3559ce554defe5594c228a4f29beee8d22321bfe6f2e295e447dc636426`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

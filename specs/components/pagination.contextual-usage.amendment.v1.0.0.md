@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: PAGINATION-001
 amendment_id: PAGINATION-CONTEXTUAL-USAGE-001
 name: Pagination · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-25
@@ -16,6 +16,7 @@ approval_ref: sources/inventories/tables-contextual-usage.approval.2026-11-25.js
 supersedes_scope: Para la composición Default documentada exige contador a la derecha; conserva opciones left/right y default implícito del código como evidencia, sin cambiar API o Figma
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: PAGINATION-001
 ---
 
 # Pagination · Guía contextual

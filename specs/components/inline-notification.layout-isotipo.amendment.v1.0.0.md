@@ -2,7 +2,7 @@
 contract_schema: sdd-project/0.2
 contract_id: INLINE-NOTIFICATION-001-LAYOUT-ISOTIPO
 name: Inline Notification · CTA derecho e Isotipo
-type: component
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 amends: INLINE-NOTIFICATION-001-CTA
@@ -15,6 +15,10 @@ source_data_ref: specs/data/inline-notification.layout-isotipo.v1.0.0.json
 source_data_digest_sha256: b69d6a1acdc27743fc9c352c9f96daaa6ab0a492a91a9364f51c355a460ddb7f
 data_refs: [specs/data/inline-notification.layout-isotipo.v1.0.0.json, specs/tokens/inline-notification.indicator.v1.0.0.json, specs/data/logos.v1.0.0.json, specs/data/inline-notification.indicator.assets.v1.0.0.json]
 dependencies: [INLINE-NOTIFICATION-001, INLINE-NOTIFICATION-001-CTA, BUTTON-001, ICON-BUTTON-001, LOGOS-001]
+amendment_id: INLINE-NOTIFICATION-001-LAYOUT-ISOTIPO
+base_contract_id: INLINE-NOTIFICATION-001
+applies_to: ["INLINE-NOTIFICATION-001"]
+extends_amendment: INLINE-NOTIFICATION-001-CTA
 ---
 
 # Inline Notification · CTA a la derecha e Isotipo

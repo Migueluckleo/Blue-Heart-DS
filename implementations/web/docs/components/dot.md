@@ -6,19 +6,47 @@ Familia `DOT-001` · API local 0.1.0 · categoría estado.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/dot.contract.v1.0.0.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/dot.contextual-usage.amendment.v1.0.0.md#guía-semántica-normativa).
 
-Indica presencia, actividad, inactividad o una notificación sin captar foco. En un canal de ayuda, usa el punto de presencia junto al nombre y estado de una persona. Para pendientes, usa Count con un número breve o Count expand con el texto de límite que decida el anfitrión. Si el estado requiere explicación o resolución, usa texto o una notificación con contexto. Si la persona debe actuar, conserva esa acción en el control anfitrión.
+### Elegir la familia y el significado
 
-| Situación | Haz | Evita |
-|---|---|---|
-| Presencia | Acompaña el punto junto a «Atención disponible» con un nombre o texto accesible. | Confiar en la diferencia cromática entre active e inactive. |
-| Contador | Muestra «7» en el acceso a pendientes y comunica «7 pendientes» con el nombre del anfitrión. | Hacer del Dot un segundo control tabulable. |
-| Exceso | Usa Count expand con «99+» si el consumidor aplica ese límite. | Esperar que un texto editable de Figma calcule el umbral. |
+**DOT-INTENT-01.** Dot complementa una identidad, sección, control o resumen con presencia, novedades o una cantidad breve. No es acción ni recibe foco. El anfitrión conserva nombre, operación y alcance. Para estado consultable con texto usa Badge; para criterio o selección usa el control pertinente; para espera usa Loader; para sección hermana usa Tabs. Un círculo, color o número no determina familia.
 
-Presencia y notificación usan 16, 12 u 8 px. Count, Count multi y Count expand se ofrecen en large o medium. Count multi y Count expand usan 8 px a cada lado. Los contadores admiten default, brand, neutral y white. El fondo y el separador distinguen la forma. El texto del contador pertenece a la variante. White usa texto y borde oscuros. Count y Max count son independientes. El anfitrión decide cuando ocultar cero y, si cambia el estado, aporta anuncio cuando corresponda.
+| Tipo | Cuándo usar | Haz | Evita |
+|---|---|---|---|
+| active | Persona o canal disponible en un contexto definido. | Junto a identidad y «Atención disponible». | Interpretarlo como operación exitosa, permiso o autorización. |
+| busy | Persona o canal ocupado. | Texto como «Ana está ocupada». | Usarlo como Loader o total de pendientes. |
+| inactive | Persona o canal no disponible. | Explica el estado en ese contexto. | Deducir bloqueo, error o cierre de sesión. |
+| notification | Hay novedades en un acceso o sección. | Define qué lo enciende y qué lo limpia. | Confundirlo con error, urgencia crítica o cantidad exacta. |
+| count / count-multi | Cantidad con objeto y alcance. | «12 comprobantes seleccionados». | Un número sin unidad o un control adicional. |
+| count-expand | Texto del límite definido por el anfitrión. | «99+», si ese es el umbral real de producto. | Esperar conversión automática de 100 o un umbral universal. |
 
-Contraste editorial sobre indicadores compactos y etiquetas visibles. [Atlassian Badge](https://atlassian.design/components/badge/usage) · [Carbon Tag](https://www.carbondesignsystem.com/building-blocks/core/components/tag/guidelines)
+**DOT-CONTEXT-01.** Busy y notification pueden compartir color alert. Acompañar presencia con texto o nombre accesible; no depender del color ni redibujar un semáforo. No hay temporizador, consulta de disponibilidad ni política de lectura incorporados.
+
+### Conteos, cero, límites y accesibilidad
+
+**DOT-COUNT-01.** Antes de componer, declarar qué se cuenta, colección/alcance, fuente del dato, formato y actualización. Cantidad visible, contenido abierto/afectado y nombre accesible coinciden. No mezclar total, filtrado, histórico o selección. Count y Max count son strings independientes; no consultan datos, localizan números ni calculan límites.
+
+**DOT-COUNT-02.** Para novedades, ocultar la señal cuando no quedan pendientes. Conservar cero si es un dato significativo del anfitrión, por ejemplo una sección habilitada con estado vacío. Dato desconocido, carga o consulta fallida no equivalen a cero. Definir explícitamente cualquier límite; «99+» es ejemplo del anfitrión, no regla universal.
+
+**DOT-ACCESS-01.** Dot web es aria-hidden y no interactivo. Comunicar significado o cantidad desde el nombre/texto accesible del anfitrión; no añadir una segunda parada Tab. «Abrir notificaciones, 12 sin leer» identifica acción y objeto. En Tab, conservar Label visible y usar el nombre accesible del conjunto cuando corresponda. Los anuncios de actualización, si se necesitan, pertenecen al anfitrión.
+
+### Todas las variables existentes
+
+| Dimensión | Uso y restricciones |
+|---|---|
+| Señales sin número | active/busy/inactive/notification, solo color=default, large 16 px / medium 12 px / small 8 px. |
+| Contadores | count/count-multi/count-expand, large alto 20 px o medium alto 16 px; no existe contador small. |
+| Texto | Count large Manrope Bold 12/16; medium 10/16. No encoger tipografía para acomodar dígitos. |
+| Ancho | Un dígito conserva la forma compacta. Count-multi y count-expand usan 8 px por lado y ancho ajustado al texto. No igualar ancho de 12 y 2,600. |
+| Color de contador | default conserva rol alert sin implicar error; brand sigue tema; neutral corresponde, entre otros casos, al resumen de selección; white conserva texto y contorno oscuros. |
+| Contorno | Conserva separador de 1 px exterior y radio completo. No sustituir por círculo privado ni escalar con transform. |
+| Temas | Contable, Administrativo, Servicios y Personas usan sus aliases. Cambiar tema no cambia significado ni urgencia. |
+| Estados | No hay hover, pressed, focus, disabled, selected ni loading propios de Dot. |
+
+**DOT-MAPPING-01.** Figma expone count-multi; React mantiene `type="count"` y detecta dos o más dígitos decimales, incluso con separadores como `2,600`. No pasar `type="count-multi"` a React. `type="count-expand"` muestra `maxCount`, independiente de `count`. Datos base y enmienda suman 36 variantes: 12 señales y 24 contadores. Texto, color visible y número de muestra no crean variantes adicionales.
+
+**DOT-COMPOSITION-01.** Preservar tamaño y receta exigidos por el anfitrión. No inferir que Dot large mide lo mismo en presencia y conteo ni que coincide con un Button large. En Icon Button: large=count/large, medium=count/medium, small=notification/small sin números; danger no admite Dot. Inverse de Ghost no cambia Dot a white. Floating Actions usa large/neutral en su patrón de selección; el umbral de dos registros no es una regla universal de Dot.
 
 ## Uso sin backend
 
@@ -92,10 +120,12 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [dot.contract.v1.0.0.md](../../../../specs/components/dot.contract.v1.0.0.md) · SHA-256 `3853e73fc9ed37b68a1e1e56296c66316ba725b04b17625b5c77c55665477ef6`.
-- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `b297a1444e4ffcb17456d8ebcbba6bcb58b8349dad25038010b852b724ab39c0`.
-- [dot.count-multi.amendment.v1.0.0.md](../../../../specs/components/dot.count-multi.amendment.v1.0.0.md) · SHA-256 `c416a78162b29cd70b74e5535f67580923e76b4842738eac464dca4b26d14465`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [dot.contract.v1.0.0.md](../../../../specs/components/dot.contract.v1.0.0.md) · SHA-256 `2e01e6bcd3e74bf268465fd7518d879127bf5ef5c285a5922fc39fc5bb0c3903`.
+- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
+- [dot.count-multi.amendment.v1.0.0.md](../../../../specs/components/dot.count-multi.amendment.v1.0.0.md) · SHA-256 `a18114caf1db1c995341c20ede4477256a942f5dc72e0e79ecdcf4ba25e4ae62`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
+- [dot.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/dot.contextual-usage.amendment.v1.0.0.md) · SHA-256 `0ba35e6aae79c3df61fc4bb780825593788625781cc7645e38a60eb63246aecd`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

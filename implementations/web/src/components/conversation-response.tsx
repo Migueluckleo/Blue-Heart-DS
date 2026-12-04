@@ -46,7 +46,7 @@ export const ConversationResponseCopyIcon = forwardRef<SVGSVGElement, Conversati
 export function ConversationResponsePreview({title}: ConversationResponsePreviewProps) {
   return <div className="bh-response-preview flex items-start" data-blueheart="conversation-response-preview">
     <TableIcon className="bh-response-table-icon shrink-0" weight="light" aria-hidden="true"/>
-    <div className="bh-response-stack flex min-w-0 flex-1 flex-col items-start">
+    <div className="bh-response-preview-details bh-response-stack flex min-w-0 flex-1 items-start">
       <p className="bh-response-preview-title">{title}</p>
       <Badge type="subtle" size="medium" label="Tabla"/>
     </div>

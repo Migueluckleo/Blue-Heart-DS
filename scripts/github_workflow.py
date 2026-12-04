@@ -17,7 +17,7 @@ REPO = 'Migueluckleo/Blue-Heart-DS'
 API = 'https://api.github.com/repos/' + REPO
 RAW = 'https://raw.githubusercontent.com/' + REPO
 SKILLS = ('contpaqi-po-prototypes', 'contpaqi-figma-screens')
-SHARED = ('scripts/github_workflow.py', 'scripts/consumer_graph.py')
+SHARED = ('scripts/github_workflow.py', 'scripts/consumer_graph.py', 'scripts/document_metadata.py')
 CONSUMPTION = 'specs/foundations/product-consumption.contract.v1.0.0.md'
 SHA = re.compile(r'[a-f0-9]{40}\Z')
 
@@ -150,6 +150,12 @@ def source(runtime, path, get=None):
     data = dest.read_bytes() if dest.is_file() else client.raw(path)
     if sha(data) != expected:
         raise ValueError('Source integrity failure: ' + path)
+    if path.startswith('specs/') and path.endswith('.md'):
+        from consumer_graph import explicit_status
+        from document_metadata import normalize_document
+        document = normalize_document({'status': explicit_status(data.decode('utf-8'))})
+        if document['status'] == 'CONFLICT':
+            raise ValueError('Conflicting source metadata: ' + path)
     if not dest.exists():
         write(base, path, data)
         receipt = {'url': client.url(path), 'sha256': expected, 'bytes': len(data)}

@@ -6,6 +6,7 @@ type: tokens
 status: DELEGATED_FOR_BUILD
 version: 0.1.2
 last_updated: 2026-11-11
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/tokens/blueheart-variables.v0.1.2.json
@@ -15,9 +16,12 @@ data_refs:
   - specs/tokens/visibility.body-only.correction.json
   - specs/tokens/blueheart-variables.v0.1.2.json
   - sources/figma-snapshots/variables-2026-11-11/capture-manifest.json
+  - specs/tokens/component-layer.correction.json
 ---
 
 # Variables BlueHeart en tres colecciones
+
+P-SLOTS `NOT_APPLICABLE`. El inventario define variables y colecciones.
 
 La organización vigente incorpora la corrección de colecciones y la nomenclatura de talla confirmada por el usuario. En el maestro quedan exactamente tres colecciones locales, con nombres `primitives`, `semantic` y `component`. Los 19 grupos usan nombres de variable con barra dentro de `primitives`, por ejemplo `orange/100` y `font-family/inter`. Conserva el orden de modos observado, los nombres y la estructura fuente de `semantic` y `component`.
 
@@ -97,6 +101,6 @@ La [corrección de bindings de componente](../tokens/component-layer.correction.
 
 La [enmienda Header/App Shell del 24 de noviembre](../components/header-app-shell.spacing.amendment.v1.0.0.md) incorpora dos tokens de componente para exterior 32 y ausencia de separación 0. Su [JSON delegado](../tokens/header-app-shell.spacing.v1.0.0.json) se consume junto con las demás fuentes activas. El inventario original conserva sus bytes, IDs y valores; el corte efectivo pasa de 1,536 a 1,538 variables y mantiene 61 Body visibles.
 
-## Superficie de Header · 2026-11-26
+## Superficie de Header · 2026-12-02
 
-La [enmienda de datos](../tokens/header-app-shell.spacing.v1.0.0.json) conserva identidad y sintaxis del token `header/color/bg/default` y resuelve a `neutral-subtle` en los cuatro modos para delimitar el padding interior. El inventario base conserva su registro fuente. [Layout vigente de Header y App Shell](../components/header-app-shell.spacing.amendment.v1.0.0.md).
+El [inventario base](../tokens/blueheart-variables.v0.1.2.json) rige `header/color/bg/default` en los cuatro modos. Resuelve a `neutral-base` → `neutral/100` (blanco `#FFFFFF`). La corrección retiró el override de color añadido el 26 de noviembre. [Layout vigente de Header y App Shell](../components/header-app-shell.spacing.amendment.v1.0.0.md).

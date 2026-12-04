@@ -1,16 +1,34 @@
 # Contratos y enmiendas
 
-Registro inicial vacío. Registrar alcance, fuente, versión y evidencia según [P05](../protocols/05-SELF-DOCUMENTATION-AND-TRACEABILITY.md).
+Registro de alcance, fuente, versión y evidencia según [P05](../protocols/05-SELF-DOCUMENTATION-AND-TRACEABILITY.md).
 
 ## FOUNDATIONS-BLUEHEART-VARIABLES-001
 
 [Contrato v0.1.2](../specs/foundations/blueheart-variables.contract.v0.1.2.md) · DELEGATED_FOR_BUILD · [QA de implementación](../qa/implementations/blueheart-variables.v0.1.2.review.md). Los candidatos previos y sus datos se conservan en `output/variables-proposal/`.
 
+## Contratos base de controles y navegación
+
+[Tooltip v1.0.0](../specs/components/tooltip.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/tooltip.v1.0.0.json) fija 24 combinaciones, textos, geometría y bindings. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/tooltip.v1.0.0.review.md).
+
+[Search v1.0.0](../specs/components/search.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/search.v1.0.0.json) fija 15 variantes, props de valor y placeholder, y bindings. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/search-breadcrumb-item.v1.0.0.review.md).
+
+[Breadcrumb v1.0.0](../specs/components/breadcrumb.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/breadcrumb.v1.0.0.json) fija cinco composiciones, cantidades de eslabones y Back. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/search-breadcrumb-item.v1.0.0.review.md).
+
+[Breadcrumb item v1.0.0](../specs/components/breadcrumb-item.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/breadcrumb-item.v1.0.0.json) fija 13 variantes, roles de eslabón y bindings. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/search-breadcrumb-item.v1.0.0.review.md).
+
+[File Upload v1.0.0](../specs/components/file-upload.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/file-upload.v1.0.0.json) fija seis variantes, visibilidades, reacciones y dependencias Button y Linear Progress. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/file-upload-checkbox.v1.0.0.review.md).
+
+[Menu item v1.0.0](../specs/components/menu-item.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/menu-item.v1.0.0.json) fija 22 combinaciones, iconos, Tooltip y reacciones. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/sidebar-chain.v1.0.0.review.md).
+
+[Top bar v1.0.0](../specs/components/top-bar.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/top-bar.v1.0.0.json) fija un maestro, Menu item anidado y configuración del Slot Menu items. P-SLOTS `REQUIRED`. [QA de implementación base](../qa/implementations/sidebar-chain.v1.0.0.review.md).
+
 ## BUTTON-001 y LOADER-001
 
 [Buttons v1.0.0](../specs/components/buttons.contract.v1.0.0.md) y [Loader v1.0.0](../specs/components/loader.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. Proyección de la raíz vigente y QA de [Figma y web](../qa/implementations/buttons-loader.v1.0.0.review.md).
 
-Las guías de [Buttons](../specs/components/buttons.usage.amendment.v1.0.1.md) y [Loader](../specs/components/loader.usage.amendment.v1.0.1.md) amplían semántica y casos v1.0.1. La implementación queda en v1.0.0.
+La [guía Buttons v1.0.1](../specs/components/buttons.usage.amendment.v1.0.1.md) queda SUPERSEDED por la [guía contextual aprobada v1.0.2](../specs/components/buttons.contextual-usage.amendment.v1.0.2.md). La [guía Loader v1.0.1](../specs/components/loader.usage.amendment.v1.0.1.md) continúa DELEGATED_FOR_BUILD. Los contratos base conservan la versión 1.0.0.
+
+[Sidebar v1.0.0](../specs/components/sidebar.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/sidebar.v1.0.0.json) fija dos variantes, cuatro Slots y controles de expansión. P-SLOTS `REQUIRED`. [QA de implementación base](../qa/implementations/sidebar-chain.v1.0.0.review.md).
 
 [Sidebar v1.0.1](../specs/components/sidebar.secondary-control.amendment.v1.0.1.md) · DELEGATED_FOR_BUILD. Delega Secondary para Expand y Collapse en Figma y web. El Ghost de la raíz queda registrado como antecedente.
 
@@ -39,6 +57,9 @@ Las guías de [Buttons](../specs/components/buttons.usage.amendment.v1.0.1.md) y
 [Table cell](../specs/components/table-cell.contract.v1.0.0.md) y [Table](../specs/components/table.contract.v1.0.0.md) · DELEGATED_FOR_BUILD con QA documental. Cubre Table, 30 variantes de Cell, Capture y los auxiliares. Table reutiliza Pagination y depende de Avatar a través de Cell.
 
 [Stepper](../specs/components/stepper.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. Conserva dos orientaciones, tres estados, tres posiciones, un conector privado y aliases de los cuatro temas.
+
+[Linear Progress v1.0.0](../specs/components/linear-progress.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/linear-progress.v1.0.0.json) fija 84 variantes de los sets principal y auxiliar, proporciones y reacciones. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/linear-progress.v1.0.0.review.md).
+
 ## Logos · LOGOS-001
 
 [Contrato v1.0.0](../specs/components/logos.contract.v1.0.0.md) · DELEGATED_FOR_BUILD · [QA documental PASS](../qa/contracts/logos.v1.0.0.review.md). Alcance Figma en AI Blueheart DS, página Logos. Web NOT_APPLICABLE por la solicitud explícita. La matriz registra 6 sets y 72 variantes, incluidas Beni y Navi con y sin firma CONTPAQi.
@@ -109,7 +130,7 @@ La [enmienda CHAT-DOCUMENT-VIEWER-001-ACTIONS](../specs/components/chat-document
 
 ## Buttons · Uso contextual y patrones · 2026-11-19
 
-[Guía contextual v1.0.2](../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) y [patrones de acciones v1.0.0](../specs/patterns/buttons.actions.amendment.v1.0.0.md) · APPROVED por revisión explícita del PDF de 16 páginas, incluida Focus solo en navegación de teclado. La guía sustituye únicamente la semántica y Description de uso v1.0.1. Conserva base, recetas, API y defaults. [Evidencia de aprobación](../sources/inventories/buttons-contextual-usage.approval.2026-11-19.json).
+[Guía contextual v1.0.2](../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) y [patrones de acciones v1.0.0](../specs/patterns/buttons.actions.amendment.v1.0.0.md) · aprobación histórica por revisión explícita del PDF de 16 páginas; ambos documentos están ahora SUPERSEDED por sus sucesoras de Text Inverse, incluida Focus solo en navegación de teclado. La guía sustituye únicamente la semántica y Description de uso v1.0.1. Conserva base, recetas, API y defaults. [Evidencia de aprobación](../sources/inventories/buttons-contextual-usage.approval.2026-11-19.json).
 
 ## Inputs y Dropdowns · Uso contextual · 2026-11-19
 
@@ -117,9 +138,17 @@ La [enmienda CHAT-DOCUMENT-VIEWER-001-ACTIONS](../specs/components/chat-document
 
 ## Checkboxes, Radio Buttons y Toggles · Uso contextual · 2026-11-19
 
+[Radio v1.0.0](../specs/components/radio.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/radio.v1.0.0.json) fija 10 variantes, geometría, etiquetas y reacciones. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/dot-toggle-radio.v1.0.0.review.md).
+
+[Radio group v1.0.0](../specs/components/radio-group.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/radio-group.v1.0.0.json) fija cuatro variantes y reglas del Slot Options. P-SLOTS `REQUIRED`. [QA de implementación base](../qa/implementations/radio-group.v1.0.0.review.md).
+
+[Toggle v1.0.0](../specs/components/toggle.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/toggle.v1.0.0.json) fija ocho variantes, etiqueta, selección y reacciones. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/dot-toggle-radio.v1.0.0.review.md).
+
 [Checkbox v1.0.1](../specs/components/checkbox.contextual-usage.amendment.v1.0.1.md), [Radio v1.0.1](../specs/components/radio.contextual-usage.amendment.v1.0.1.md), [Radio group v1.0.1](../specs/components/radio-group.contextual-usage.amendment.v1.0.1.md), [Toggle v1.0.1](../specs/components/toggle.contextual-usage.amendment.v1.0.1.md) y [cinco patrones de decisión](../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · APPROVED por revisión explícita del PDF de 20 páginas. Conserva 30/10/4/8 variantes, tamaños únicos, API y datos; la diferencia web de alineación Radio multilínea permanece observada y no cambia la receta. [Aprobación y hashes](../sources/inventories/selection-controls-contextual-usage.approval.2026-11-19.json).
 
 ## Badges y Chips · Uso contextual · 2026-11-19
+
+[Badge v1.0.0](../specs/components/badge.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/badge.v1.0.0.json) fija 18 variantes, dos iconos opcionales y bindings. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/badge.v1.0.0.review.md).
 
 [Badge v1.0.1](../specs/components/badge.contextual-usage.amendment.v1.0.1.md), [Chip v1.0.1](../specs/components/chip.contextual-usage.amendment.v1.0.1.md) y [cinco patrones de estado/filtros](../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) · APPROVED por revisión explícita del PDF de 21 páginas. Conserva 18/40 variantes, tipos, tamaños, modos, datos y API. Distingue Badge no interactivo, Focus/selección/presión de Chip, Counter cero y remoción con foco del anfitrión. Warning conserva su excepción local de contraste. [Aprobación y digests](../sources/inventories/badges-chips-contextual-usage.approval.2026-11-19.json).
 
@@ -157,11 +186,11 @@ La [política vigente](../specs/foundations/token-visibility.contract.v1.0.0.md)
 
 ## Conversation Response · Preview en fila · 2026-11-24
 
-[CONVERSATION-RESPONSE-001-PREVIEW-LAYOUT](../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md) · v1.0.0 · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md). [Datos de layout](../specs/data/conversation-response.preview-layout.v1.0.0.json) SHA-256 380474480ca64ef1e329121841de5e349dd829154e625a2992f93aa332e4af80. Sustituye solo la composición del auxiliar: Title FILL/HUG y Badge HUG/HUG en fila, sin nueva familia ni cambios de tokens. Figma observado conforme a esa estructura; web STALE_FOR_PREVIEW_LAYOUT por flex-col existente. La solicitud es documental; no se implementa ni se declara nuevo QA web.
+[CONVERSATION-RESPONSE-001-PREVIEW-LAYOUT](../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md) · v1.0.0 · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md). [Datos de layout](../specs/data/conversation-response.preview-layout.v1.0.0.json) SHA-256 380474480ca64ef1e329121841de5e349dd829154e625a2992f93aa332e4af80. Sustituye solo la composición del auxiliar: Title FILL/HUG y Badge HUG/HUG en fila, sin nueva familia ni cambios de tokens. Figma observado conforme a esa estructura. Web sincronizado el 2026-12-04 con [QA de la fila Preview](../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md).
 
 ## Chat History Item · Indicador opcional · 2026-11-24
 
-[CHAT-HISTORY-ITEM-001-NOTIFICATION](../specs/components/chat-history-item.notification.amendment.v1.0.0.md) · v1.0.0 · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/chat-history-item.notification.v1.0.0.review.md). [Datos delegados](../specs/data/chat-history-item.notification.v1.0.0.json) SHA-256 4dd414b3c9f634929eaffdb5a1b9367124ad95575c1fe0e850f992b53ee72fe9. Sustituye solo la superficie nueva show notification y su Dot en cuatro variantes; seis props y Slots/identidad conservados. Documentación Figma comprobada por lectura; web STALE_FOR_NOTIFICATION, descriptions de variantes antiguas pendientes, sin nueva implementación ni cambios de versión.
+[CHAT-HISTORY-ITEM-001-NOTIFICATION](../specs/components/chat-history-item.notification.amendment.v1.0.0.md) · v1.0.0 · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/chat-history-item.notification.v1.0.0.review.md). [Datos delegados](../specs/data/chat-history-item.notification.v1.0.0.json) SHA-256 4dd414b3c9f634929eaffdb5a1b9367124ad95575c1fe0e850f992b53ee72fe9. Sustituye solo la superficie nueva show notification y su Dot en cuatro variantes; seis props y Slots/identidad conservados. Documentación Figma comprobada por lectura. React expone showNotification y Dot según el [QA web del cambio](../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md). Las descriptions de variantes Figma permanecen pendientes de armonización.
 
 ## Header y App Shell · Layout y tokens propios · 2026-11-24
 
@@ -184,6 +213,8 @@ La [política vigente](../specs/foundations/token-visibility.contract.v1.0.0.md)
 [HEADER-001-LOGO-SIZING](../specs/components/header.logo-sizing.amendment.v1.0.0.md) v1.0.0 DELEGATED_FOR_BUILD. Regla de 40, 44 o 48 px de altura con ancho proporcional y una sola región de marca. [Matriz](../specs/data/header.logo-sizing.v1.0.0.json) · [QA documental](../qa/contracts/header.logo-sizing.v1.0.0.review.md).
 
 ## Floating Actions y Dot · Alcance de selección · 2026-11-25
+
+[Dot v1.0.0](../specs/components/dot.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/dot.v1.0.0.json) fija 28 variantes base, tamaños, presencia y contadores. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/dot-toggle-radio.v1.0.0.review.md).
 
 [FLOATING-ACTIONS-001-SELECTION-SCOPE](../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md) y [DOT-001-COUNT-MULTI](../specs/components/dot.count-multi.amendment.v1.0.0.md), v1.0.0 DELEGATED_FOR_BUILD. El menú elige la página actual o todo el histórico seleccionado. Dot admite ocho combinaciones de ancho expandido y conserva las de presencia. [Datos](../specs/data/floating-actions.selection-scope.v1.0.0.json) · [QA documental](../qa/contracts/floating-actions.selection-scope.v1.0.0.review.md).
 
@@ -208,3 +239,37 @@ La aclaración del mismo día incluye Cards primary con radio de 16 px, sombra v
 ### Chat Sidebar V1 · Orden del encabezado · 2026-11-26
 
 La [enmienda V1/V2](../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md#orden-del-encabezado-del-panel-v1-en-figma--26-de-noviembre-de-2026) registra el orden observado **título → Buscar → Cerrar** en Panel. El [JSON delegado](../specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json) especifica el orden para Figma mediante `figma_header_order`. La versión de la familia sigue siendo 1.0.0.
+
+## Icon Button Ghost Inverse · ICON-BUTTON-GHOST-INVERSE-001 · 2026-12-04
+
+[Icon Button v1.0.0](../specs/components/icon-button.contract.v1.0.0.md) · DELEGATED_FOR_BUILD. El [JSON delegado](../specs/data/icon-button.v1.0.0.json) fija 90 variantes base, iconos, badges y reacciones. P-SLOTS `NOT_APPLICABLE`. [QA de implementación base](../qa/implementations/sidebar-chain.v1.0.0.review.md).
+
+[Enmienda vigente](../specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md) · v1.0.0 · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/icon-button.ghost-inverse.v1.0.0.review.md). Agrega el eje de superficie en Ghost con 30 combinaciones inverse. Delega sus [nueve colores internos](../specs/tokens/icon-button.ghost-inverse.v1.0.0.json) y los [bindings por variante](../specs/data/icon-button.ghost-inverse.v1.0.0.json).
+
+## Button Text Inverse · BUTTON-TEXT-INVERSE-001 · 2026-12-04
+
+[Enmienda v1.0.0](../specs/components/button.text-inverse.amendment.v1.0.0.md) · DELEGATED_FOR_BUILD tras [QA documental PASS](../qa/contracts/button.text-inverse.v1.0.0.review.md). El set Text incorpora una superficie oscura en sus tres tamaños y seis estados. Delega [siete roles de color](../specs/tokens/button.text-inverse.v1.0.0.json) y [18 recetas](../specs/data/button.text-inverse.v1.0.0.json).
+
+## Dot e Icon Button · Uso contextual · 2026-12-04
+
+[Dot](../specs/components/dot.contextual-usage.amendment.v1.0.0.md), [Icon Button](../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) y [seis patrones](../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · APPROVED v1.0.0. Señal/acción, conteos con alcance, teclado, selección y Ghost inverse por superficie inmediata; no cambia API/datos/tokens.
+
+## Buttons Text Inverse · Uso contextual · 2026-12-04
+
+[Guía v1.0.3](../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) y [patrones v1.0.1](../specs/patterns/buttons.actions.amendment.v1.0.1.md) APPROVED. Sustituyen su alcance contextual previo; seis patrones, superficie inmediata y 108 combinaciones existentes.
+
+## Normalización de enmiendas · Lote 1 · 2026-12-04
+
+Por solicitud explícita `solicitud-codex-normalizacion-enmiendas.md`, D5: la [guía contextual Buttons v1.0.2](../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) pasa a SUPERSEDED, con `superseded_by: BUTTON-CONTEXTUAL-USAGE-INVERSE-001` ([v1.0.3](../specs/components/buttons.contextual-usage.amendment.v1.0.3.md)); los [patrones de acciones v1.0.0](../specs/patterns/buttons.actions.amendment.v1.0.0.md) pasan a SUPERSEDED, con `superseded_by: BUTTON-ACTION-PATTERNS-INVERSE-001` ([v1.0.1](../specs/patterns/buttons.actions.amendment.v1.0.1.md)). Se conservan los archivos y sus cuerpos como historial. Este lote no migra identidades ni reglas de diseño. Evidencia: `output/amendment-migration/phase1/`. Publicación e instalación: NOT_RUN por restricción explícita.
+
+## Enmiendas · Convención unificada · 2026-12-04
+
+Las 53 enmiendas de `specs/` usan `type: amendment`, identidad efectiva `amendment_id`, contrato primario `base_contract_id` y cobertura completa `applies_to`. La cadena layout/isotipo de Inline Notification conserva `extends_amendment: INLINE-NOTIFICATION-001-CTA`; Characters no declara extensión. Los aliases `contract_id`, `amends` y `base_contract` permanecen. Se conservan los cuerpos y estados, incluidas las tres históricas SUPERSEDED tras el lote separado de Buttons.
+
+[Convención](../references/AMENDMENT-METADATA-CONVENTION.md) · [Plantilla](../templates/amendment.template.md) · [Matriz y comprobantes](../output/amendment-migration/). Dot/Icon Button mantiene la base declarada Icon Button por la enmienda explícita a D2.
+
+Las cinco bases ya citadas en la decisión incorporan `specs/tokens/component-layer.correction.json` a `data_refs`, sin cambiar sus JSON base, el correctivo ni sus hashes. La normalización no añade reglas visuales, variantes, API ni implementaciones.
+
+## Snackbar · SNACKBAR-001 v1.0.0
+
+DELEGATED_FOR_BUILD · Slots NOT_APPLICABLE, anatomía fija con controles tipados. [Contrato](../specs/components/snackbar.contract.v1.0.0.md) · [Datos](../specs/data/snackbar.v1.0.0.json) · [Tokens](../specs/tokens/snackbar.v1.0.0.json) · [QA documental](../qa/contracts/snackbar.v1.0.0.review.md).

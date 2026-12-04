@@ -3,7 +3,7 @@
   "kind": "DELEGATED_TOKEN_DATA",
   "contract": "HEADER-APP-SHELL-SPACING-001",
   "version": "1.0.0",
-  "source": "Solicitud 2026-11-24 de tokens propios y corrección explícita 2026-11-26 de padding Header y separación App Shell.",
+  "source": "Solicitud de tokens propios de 2026-11-24 y corrección explícita del padding propio de Header de 2026-12-02.",
   "collections": [
     {
       "name": "component",
@@ -30,7 +30,7 @@
           "id": "layout-spacing:component:header-container-padding",
           "name": "header/spacing/container-padding",
           "resolvedType": "FLOAT",
-          "description": "Header · Padding interior de la superficie del Header. Consume spacing-xl (24 px) en los cuatro temas. Token interno oculto de los selectores.",
+          "description": "Header · Padding propio superior y laterales de 32 px en los cuatro temas. Consume spacing-2xl. Token interno oculto de los selectores.",
           "scopes": [],
           "codeSyntax": {
             "WEB": "var(--header-spacing-container-padding)"
@@ -38,19 +38,19 @@
           "valuesByMode": {
             "Contable": {
               "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:230"
+              "id": "VariableID:6:231"
             },
             "Administrativo": {
               "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:230"
+              "id": "VariableID:6:231"
             },
             "Servicios": {
               "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:230"
+              "id": "VariableID:6:231"
             },
             "Personas": {
               "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:230"
+              "id": "VariableID:6:231"
             }
           }
         },
@@ -79,34 +79,6 @@
             "Personas": {
               "type": "VARIABLE_ALIAS",
               "id": "VariableID:6:191"
-            }
-          }
-        },
-        {
-          "id": "VariableID:499:8",
-          "name": "header/color/bg/default",
-          "resolvedType": "COLOR",
-          "description": "Header · Superficie neutra sutil que delimita su padding interior. Consume neutral-subtle en los cuatro temas.",
-          "scopes": [],
-          "codeSyntax": {
-            "WEB": "var(--header-color-bg-default)"
-          },
-          "valuesByMode": {
-            "Contable": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:167"
-            },
-            "Administrativo": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:167"
-            },
-            "Servicios": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:167"
-            },
-            "Personas": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:6:167"
             }
           }
         }

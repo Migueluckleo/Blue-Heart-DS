@@ -1,5 +1,5 @@
 export { Button, buttonSizes, buttonVariants } from './components/button';
-export type { ButtonCommonProps, ButtonIcon, ButtonProps, ButtonSize, ButtonState, ButtonVariant } from './components/button';
+export type { ButtonCommonProps, ButtonIcon, ButtonProps, ButtonSize, ButtonState, ButtonSurface, ButtonVariant } from './components/button';
 export { Loader, loaderColors, loaderSizes } from './components/loader';
 export type { LoaderColor, LoaderProps, LoaderSize } from './components/loader';
 export { Dot } from './components/dot';
@@ -29,7 +29,7 @@ export type { MenuItemAction, MenuItemPresentation, MenuItemProps } from './comp
 export { TopBar } from './components/top-bar';
 export type { TopBarItem, TopBarProps } from './components/top-bar';
 export { IconButton } from './components/icon-button';
-export type { IconButtonProps, IconButtonSize, IconButtonState, IconButtonVariant } from './components/icon-button';
+export type { IconButtonProps, IconButtonSize, IconButtonState, IconButtonSurface, IconButtonVariant } from './components/icon-button';
 export { Sidebar } from './components/sidebar';
 export type { SidebarProps } from './components/sidebar';
 export { Badge } from './components/badge';
@@ -102,3 +102,6 @@ export type { ChatRailItemProps } from './components/chat-rail-item';
 
 export { Chart } from './components/chart';
 export type { ChartColor, ChartProps, ChartRow, ChartSeries, ChartSlice, ChartType } from './components/chart';
+
+export { Snackbar } from './components/snackbar';
+export type { SnackbarDismissReason, SnackbarLayout, SnackbarNotification, SnackbarProps } from './components/snackbar';

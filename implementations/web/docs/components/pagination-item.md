@@ -99,8 +99,8 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [pagination-item.contract.v1.0.0.md](../../../../specs/components/pagination-item.contract.v1.0.0.md) · SHA-256 `3a8eff67b8f00d435faae568c0181afb267691611b845515ad19d4cf56913e85`.
-- [pagination-item.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/pagination-item.contextual-usage.amendment.v1.0.0.md) · SHA-256 `68dba12802fd371d31ff6dbb247229bc33a25d76bc3570b6c8f82fdcbd171d86`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [pagination-item.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/pagination-item.contextual-usage.amendment.v1.0.0.md) · SHA-256 `2e68e82b9831691e410dae3c8d93f1eba9f3702091cf951078d08ed1e2d40cc6`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

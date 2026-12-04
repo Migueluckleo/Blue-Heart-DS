@@ -240,3 +240,7 @@ La fase está terminada cuando el candidato y su reporte son accesibles, sus afi
 ## Guía semántica de la familia
 
 Redacta la [guía de uso](../references/USAGE-GUIDE.md) en la spec y registra procedencia por afirmación. Formula cuándo usar, cuándo evitar, alternativas, jerarquía, variantes, estados, anatomía, roles, composición/Slots, contenido, accesibilidad y ejemplos Haz/Evita. Prepara el texto exacto de `Description` por componente principal o component set con propósito, jerarquía y elección de variantes. Una incertidumbre material queda `UNRESOLVED` con una pregunta concreta al usuario y su impacto en el alcance. Una captura o variante observada no decide por sí sola la intención de uso.
+
+## Convención de cabeceras de enmienda
+
+Aplicar la [convención compartida de identidades y relaciones](../references/AMENDMENT-METADATA-CONVENTION.md) y la [plantilla de enmienda](../templates/amendment.template.md). La base ya declarada prevalece sobre el nombre del archivo; las discrepancias explícitas bloquean el archivo afectado. Conservar los aliases históricos durante la migración. Esta convención no promueve estados ni cambia reglas de diseño.

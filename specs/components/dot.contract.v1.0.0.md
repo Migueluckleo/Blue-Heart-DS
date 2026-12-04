@@ -24,6 +24,8 @@ La base registra 28 combinaciones observadas. La [enmienda de conteos](dot.count
 
 El alcance de esta ficha es el componente individual. Las variantes y propiedades acotadas de texto/visibilidad no requieren Slots arbitrarios. El QA verifica solo el comportamiento sustentado, con controles Figma y web separados. Los referentes orientan casos de uso, sin ampliar la API observada.
 
+La [guía contextual aprobada](dot.contextual-usage.amendment.v1.0.0.md) y los [patrones de señales y acciones](../patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) amplían la elección y composición sin cambiar los datos o la API.
+
 ## Guía semántica normativa
 
 Indica presencia, actividad, inactividad o una notificación sin captar foco. En un canal de ayuda, usa el punto de presencia junto al nombre y estado de una persona. Para pendientes, usa Count con un número breve o Count expand con el texto de límite que decida el anfitrión. Si el estado requiere explicación o resolución, usa texto o una notificación con contexto. Si la persona debe actuar, conserva esa acción en el control anfitrión.

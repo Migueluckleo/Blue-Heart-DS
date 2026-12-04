@@ -82,6 +82,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [chat-rail-item.contract.v1.0.0.md](../../../../specs/components/chat-rail-item.contract.v1.0.0.md) · SHA-256 `60ff3acf2726e9a308f530a649fdd7ef56b303259c51d6d31c5fa4a93b177b4e`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

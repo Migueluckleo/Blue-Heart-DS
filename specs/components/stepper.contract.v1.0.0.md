@@ -12,7 +12,7 @@ human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: NOT_APPLICABLE
 source_data_ref: specs/data/stepper.v1.0.0.json
 source_data_digest_sha256: 3e721dcc5d934b44f911560b3987b7901559f452a2d31d80765a8919a1c4c148
-data_refs: [specs/data/stepper.v1.0.0.json, specs/data/stepper.tokens.v1.0.0.json]
+data_refs: [specs/data/stepper.v1.0.0.json, specs/data/stepper.tokens.v1.0.0.json, specs/tokens/component-layer.correction.json]
 dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001]
 ---
 

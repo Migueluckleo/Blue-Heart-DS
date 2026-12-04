@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: PAGINATION-ITEM-001
 amendment_id: PAGINATION-ITEM-CONTEXTUAL-USAGE-001
 name: Pagination item · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-25
@@ -15,6 +15,7 @@ approval_ref: sources/inventories/tables-contextual-usage.approval.2026-11-25.js
 supersedes_scope: Añade contexto y teclado; conserva nueve variantes, geometría y API
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: PAGINATION-ITEM-001
 ---
 
 # Pagination item · Guía contextual

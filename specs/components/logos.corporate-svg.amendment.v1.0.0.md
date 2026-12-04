@@ -17,6 +17,8 @@ source_data_ref: specs/data/logos.v1.0.0.json
 source_data_digest_sha256: ce473f8da38409b61cf6a137a2ba8c7eac14a25f101a78558497f59cb6162563
 data_refs: [specs/data/logos.v1.0.0.json]
 dependencies: [LOGOS-001]
+amendment_id: LOGOS-001-CORPORATE-SVG
+base_contract_id: LOGOS-001
 ---
 
 # Logos · Ampliación corporativa

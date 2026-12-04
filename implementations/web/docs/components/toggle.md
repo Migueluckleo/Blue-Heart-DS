@@ -133,9 +133,9 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [toggle.contract.v1.0.0.md](../../../../specs/components/toggle.contract.v1.0.0.md) · SHA-256 `18fd1f9c1e182511bfd22d431d360e809cd095879d2d31d8ad4bb01799e5f29c`.
-- [toggle.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/toggle.contextual-usage.amendment.v1.0.1.md) · SHA-256 `d5d96b3869896ca0a62a36996ca6333cafb9293af859c9196c25309f9595e11e`.
-- [selection-controls.decisions.amendment.v1.0.0.md](../../../../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · SHA-256 `475cbf939a69291170f79eece14cf88848d0fd4bec4268de9c7f5b9a6486dcbc`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `0981d971c7e675b226c79a31f7f64b4ed434c7133d5af86ad347a1f11177bda9`.
+- [toggle.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/toggle.contextual-usage.amendment.v1.0.1.md) · SHA-256 `7be7436d7e4dbe51b251b8721663343477f4b1b6d4fe7277734a4eabfd09bbf7`.
+- [selection-controls.decisions.amendment.v1.0.0.md](../../../../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · SHA-256 `0c46c291e023e88dc791d1d828748e03477d32f345096a3e08e3f00b4e22b23c`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

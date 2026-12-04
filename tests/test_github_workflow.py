@@ -84,15 +84,34 @@ class WorkflowTests(unittest.TestCase):
 
     def test_graph_query_reads_selected_github_sources_once_per_job(self):
         runtime, _ = self.start()
-        result = Reader(runtime).query({'schema_version': 1, 'component': 'BUTTON-001', 'intent': 'dependencies'})
+        snapshot = runtime / 'assets/design-system'
+        cached = {p.relative_to(snapshot).as_posix() for p in snapshot.rglob('*') if p.is_file()}
+        # Exercise cache reuse with the full dependency set as the catalogue grows.
+        request = {'schema_version': 1, 'component': 'BUTTON-001', 'intent': 'dependencies', 'max_documents': 128}
+        result = Reader(runtime).query(request)
         self.assertEqual(result['status'], 'PASS', result)
         self.assertGreater(result['metrics']['nodes_visited'], 0)
-        files = [p for p in (runtime / 'assets/design-system').rglob('*') if p.is_file()]
-        self.assertLess(len(files), 40)
+        files = {p.relative_to(snapshot).as_posix() for p in snapshot.rglob('*') if p.is_file()}
+        self.assertEqual(files, cached | {doc['path'] for doc in result['documents']})
         self.assertTrue(all(d['sha256'] for d in result['documents']))
         calls = len(self.origin.calls)
-        self.assertEqual(Reader(runtime).query({'schema_version': 1, 'component': 'BUTTON-001', 'intent': 'dependencies'})['status'], 'PASS')
+        self.assertEqual(Reader(runtime).query(request)['status'], 'PASS')
         self.assertEqual(len(self.origin.calls), calls)
+
+    def test_ghost_inverse_token_query_skips_the_component_matrix(self):
+        request = {'schema_version': 1, 'component': 'ICON-BUTTON-001', 'intent': 'tokens'}
+        token = 'icon-button/color/stroke/inverse-focus'
+        for name in github.SKILLS:
+            with self.subTest(workflow=name):
+                runtime, _ = self.start(name, name)
+                reader = Reader(runtime)
+                result = reader.query({**request, 'token': token})
+                self.assertEqual(result['status'], 'PASS', result.get('reason'))
+                self.assertEqual([row['value']['name'] for row in result['tokens']], [token])
+                self.assertEqual(len(result['tokens'][0]['value']['valuesByMode']), 4)
+                self.assertFalse(any(path.endswith('/specs/data/icon-button.v1.0.0.json')
+                                     for path in self.origin.calls))
+                self.assertEqual(reader.query(request)['status'], 'PASS')
 
     def test_remote_workflow_update_does_not_change_launcher_package(self):
         state = inputs(ROOT)

@@ -1316,7 +1316,8 @@
     justify-content: space-between;
     inline-size: max-content;
     min-inline-size: max(100%, calc(var(--header-size-min-width) * 1px));
-    padding: calc(var(--header-spacing-container-padding) * 1px);
+    padding-block: calc(var(--header-spacing-container-padding) * 1px) calc(var(--header-spacing-none) * 1px);
+    padding-inline: calc(var(--header-spacing-container-padding) * 1px);
     background: var(--header-color-bg-default);
     color: var(--header-color-text-primary-default);
   }
@@ -2280,11 +2281,16 @@
   }
 
   .bh-response-preview-title {
+    flex: 1;
+    min-inline-size: 0;
     margin: 0;
     font-size: calc(var(--conversation-response-font-size-preview-title) * 1px);
     line-height: calc(var(--conversation-response-font-line-height-preview-title) * 1px);
     font-weight: var(--conversation-response-font-bold);
+    overflow-wrap: anywhere;
   }
+
+  .bh-response-preview-details > .bh-badge { flex: none; }
 
   .bh-response-table-icon {
     inline-size: calc(var(--conversation-response-size-preview-icon) * 1px);
@@ -2677,6 +2683,7 @@
   }
 
   .bh-chat-history-item {
+    position: relative;
     min-block-size: calc(var(--chat-history-item-size-row) * 1px);
     padding-inline-end: calc(var(--chat-history-item-spacing-sm) * 1px);
     border-radius: calc(var(--chat-history-item-radius-control) * 1px);
@@ -2706,6 +2713,14 @@
     flex: none;
     color: var(--chat-history-item-color-text-support);
     font-size: calc(var(--chat-history-item-font-meta-size) * 1px);
+  }
+
+  .bh-chat-history-notification {
+    position: absolute;
+    inset-block-start: 4px;
+    inset-inline-end: 4px;
+    display: flex;
+    pointer-events: none;
   }
 
   .bh-chat-history-actions { display: none; }
@@ -3073,5 +3088,76 @@
     border: 0;
     text-decoration: underline;
     cursor: pointer;
+  }
+}
+
+@layer components {
+  .bh-snackbar-position {
+    --bh-snackbar-inset: calc(var(--snackbar-spacing-viewport-inset) * 1px);
+    position: fixed;
+    z-index: 10;
+    inset-inline: min(var(--bh-snackbar-inset), 50%);
+    inset-block-end: var(--bh-snackbar-inset);
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+  }
+  .bh-snackbar {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--snackbar-spacing-md) * 1px);
+    inline-size: max-content;
+    min-inline-size: min(100%, calc(var(--snackbar-size-min-width) * 1px));
+    max-inline-size: min(100%, calc(var(--snackbar-size-max-width) * 1px));
+    padding: calc(var(--snackbar-spacing-sm) * 1px) calc(var(--snackbar-spacing-sm) * 1px)
+      calc(var(--snackbar-spacing-sm) * 1px) calc(var(--snackbar-spacing-lg) * 1px);
+    border-radius: calc(var(--snackbar-radius-container) * 1px);
+    background: var(--snackbar-color-bg-inverse);
+    color: var(--snackbar-color-text-inverse);
+    box-shadow: calc(var(--snackbar-spacing-none) * 1px) calc(var(--snackbar-size-shadow-offset-y) * 1px)
+      calc(var(--snackbar-size-shadow-blur) * 1px) calc(var(--snackbar-size-shadow-spread) * 1px)
+      var(--snackbar-color-effect-shadow);
+    pointer-events: auto;
+  }
+  .bh-snackbar[data-layout="stacked"] {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: calc(var(--snackbar-spacing-xs) * 1px);
+    padding-block-start: calc(var(--snackbar-spacing-md) * 1px);
+  }
+  .bh-snackbar-content {
+    display: flex;
+    gap: calc(var(--snackbar-spacing-md) * 1px);
+    align-items: center;
+    min-inline-size: 0;
+    flex: auto;
+  }
+  .bh-snackbar[data-layout="stacked"] .bh-snackbar-content {
+    align-self: stretch;
+    align-items: flex-start;
+  }
+  .bh-snackbar-message {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    font-family: var(--snackbar-font-family);
+    font-size: calc(var(--snackbar-font-size) * 1px);
+    line-height: calc(var(--snackbar-font-line-height) * 1px);
+    font-weight: var(--snackbar-font-regular);
+    letter-spacing: calc(var(--snackbar-font-tracking) * 1px);
+  }
+  .bh-snackbar-icon {
+    flex: none;
+    inline-size: calc(var(--snackbar-size-icon) * 1px);
+    block-size: calc(var(--snackbar-size-icon) * 1px);
+    color: var(--snackbar-color-icon-inverse);
+  }
+  .bh-snackbar-actions {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: calc(var(--snackbar-spacing-xs) * 1px);
   }
 }

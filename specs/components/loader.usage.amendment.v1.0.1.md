@@ -2,16 +2,20 @@
 contract_schema: sdd-project/0.2
 contract_id: LOADER-001
 amendment_id: LOADER-USAGE-001
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: DELEGATED_FOR_BUILD
 base_contract: specs/components/loader.contract.v1.0.0.md
 applies_to: [LOADER-001]
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: LOADER-001
 ---
 
 # Loader · Guía de uso v1.0.1
+
+P-SLOTS `NOT_APPLICABLE`. Hereda la anatomía fija de Loader.
 
 Esta enmienda amplía la guía de [Loader v1.0.0](loader.contract.v1.0.0.md#guía-semántica-normativa). Conserva los seis tamaños, cuatro roles, fases y tiempos de la implementación.
 

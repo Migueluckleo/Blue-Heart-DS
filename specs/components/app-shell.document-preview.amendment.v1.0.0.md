@@ -12,6 +12,9 @@ human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: REQUIRED
 data_refs: [specs/tokens/chat-document-viewer.v1.0.0.json]
 dependencies: [APP-SHELL-001, CHAT-001, CHAT-DOCUMENT-VIEWER-001, CHAT-SIDEBAR-001]
+amendment_id: APP-SHELL-DOCUMENT-PREVIEW-001
+base_contract_id: APP-SHELL-001
+applies_to: ["APP-SHELL-001"]
 ---
 
 # App Shell · Conversación con preview de documento

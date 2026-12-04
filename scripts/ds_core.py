@@ -11,6 +11,7 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import unquote
 from ds_session import cached, ACTIVE as ACTIVE_SESSION
+from document_metadata import normalize_document
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config/ds-project.json"
@@ -205,7 +206,7 @@ def contract_records(parsed, root=ROOT):
                 or ".source.component-contract." in path
                 or not isinstance(value, dict)):
             continue
-        identity = value.get("contract_id") or value.get("amendment_id")
+        identity = normalize_document(value, path, parsed)["document_id"]
         if not identity:
             continue
         records.append({
@@ -284,7 +285,7 @@ def generate_status(parsed, paths, config, root=ROOT):
             if record["kind"] != "amendment":
                 continue
             meta = record["metadata"]
-            targets = as_list(meta.get("applies_to"))
+            targets = normalize_document(meta, record["path"], parsed)["applies_to"]
             if record["id"] == identity:
                 targets.append(identity)
             if meta.get("base_contract") in {r["path"] for r in base_records}:

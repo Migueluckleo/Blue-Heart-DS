@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """P07: una familia activa necesita export, API y ejemplo documentado y ejecutable."""
-import argparse, base64, hashlib, json, re, subprocess, os
+import argparse, base64, hashlib, json, re, subprocess, os, sys
 from pathlib import Path
 import tokens, typography
 from check_component_tokens import check_component_tokens
 ROOT, WEB=tokens.ROOT,tokens.WEB
+sys.path.insert(0, str(ROOT/"scripts"))
+from document_metadata import normalize_document
+from ds_core import yaml_documents
 
 def rebase_guide_links(text, source, destination):
     """Preserve canonical destinations when a usage guide is copied to API docs."""
@@ -20,6 +23,9 @@ def rebase_guide_links(text, source, destination):
 
 def build():
     rows=json.loads((WEB/'components.registry.json').read_text())
+    metadata=yaml_documents(sorted(p.relative_to(ROOT).as_posix() for p in (ROOT/'specs').rglob('*.md')),ROOT)
+    for path,row in metadata.items():
+        if isinstance(row.get('value'),dict):normalize_document(row['value'],path,metadata)
     status=json.loads(subprocess.check_output([str(ROOT/'scripts/ds'),'status','--json'],cwd=ROOT,text=True))
     active={f['id']:f for f in status['families'] if f['base']
             and f['base']['metadata'].get('consumption_targets') != ['figma']
@@ -48,6 +54,15 @@ def build():
     output.update(typography.build(token_outputs=output))
     from button_loader import build_recipes
     output.update(build_recipes())
+    if 'SNACKBAR-001' in active:
+        snackbar = json.loads((ROOT/'specs/data/snackbar.v1.0.0.json').read_text())
+        behavior = {
+            'durationMs': snackbar['interaction']['durationMs'],
+            'withActionDurationMs': snackbar['interaction']['withActionDurationMs'],
+            'dismissKey': snackbar['interaction']['dismissKey'],
+            'dismissLabel': snackbar['props']['showDismiss']['label'],
+        }
+        output['src/generated/snackbar-behavior.json'] = json.dumps(behavior, ensure_ascii=False, indent=2) + '\n'
     if 'CHARACTERS-001' in active:
         import characters
         output.update(characters.build(ROOT))
@@ -70,6 +85,20 @@ def build():
                     focus=css(focus,'strokes') if focus else None,focusWidth=css(focus,'strokeTopWeight') if focus else None,
                     focusRadius=css(focus,'topLeftRadius') if focus else None)
         assert len(recipes)==90
+        inverse=json.loads((ROOT/'specs/data/icon-button.ghost-inverse.v1.0.0.json').read_text())
+        inverse_keys=set()
+        for row in inverse['variants']:
+            key='/'.join(('ghost',row['size'],str(row['selected']).lower(),row['state']))
+            inverse_key=f'{key}/inverse'
+            assert inverse_key not in inverse_keys, f'Variante Ghost Inverse duplicada: {inverse_key}'
+            inverse_keys.add(inverse_key)
+            base=recipes[key]
+            assert bool(base['focus'])==bool(row['paints']['focus']), f'Anatomía de foco distinta: {inverse_key}'
+            recipes[inverse_key]={**base,**{
+                role: '--'+name.replace('/','-') if name else None
+                for role,name in row['paints'].items()
+            },'stroke':None,'strokeWidth':None}
+        assert len(inverse_keys)==30
         output['src/generated/icon-button-recipes.json']=json.dumps(recipes,ensure_ascii=False,indent=2)+'\n'
     menu_contract=ROOT/'specs/data/menu-item.v1.0.0.json'
     if menu_contract.is_file() and 'MENU-ITEM-001' in active:

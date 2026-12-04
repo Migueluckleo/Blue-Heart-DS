@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: INPUT-001
 amendment_id: INPUT-DROPDOWN-FORM-PATTERNS-001
 name: Inputs y Dropdowns · Patrones de captura y selección
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-19
@@ -15,6 +15,7 @@ slot_applicability: NOT_APPLICABLE
 approval_ref: sources/inventories/inputs-dropdowns-contextual-usage.approval.2026-11-19.json
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: INPUT-001
 ---
 
 # Inputs y Dropdowns · Patrones de captura y selección

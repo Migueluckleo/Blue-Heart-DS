@@ -2,7 +2,7 @@
 contract_schema: sdd-project/0.2
 contract_id: FOUNDATIONS-BODY-ICONS-ON-WHITE-001
 name: Body · Warning y Caution para iconos sobre blanco
-type: tokens
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 amends: FOUNDATIONS-BODY-001
@@ -14,6 +14,9 @@ source_data_ref: specs/tokens/body.icons-on-white.v1.0.0.json
 source_data_digest_sha256: 903a25bc62f7491290e5a22be0365ba97136d27355600a805c958b992d8ecaa4
 data_refs: [specs/tokens/body.icons-on-white.v1.0.0.json, specs/tokens/caution.v1.0.0.json, specs/tokens/visibility.body-only.correction.json]
 dependencies: [FOUNDATIONS-BODY-001, FOUNDATIONS-CAUTION-001, FOUNDATIONS-TOKEN-VISIBILITY-001, FOUNDATIONS-BLUEHEART-VARIABLES-001]
+amendment_id: FOUNDATIONS-BODY-ICONS-ON-WHITE-001
+base_contract_id: FOUNDATIONS-BODY-001
+applies_to: ["FOUNDATIONS-BODY-001"]
 ---
 
 # Body · Iconos Warning y Caution sobre blanco

@@ -14,6 +14,7 @@ from ds_session import cached, coordinated
 from pathlib import Path, PurePosixPath
 
 from ds_core import ROOT, ACTIVE, read_json, markdown_links, local_target, yaml_documents, generate_status
+from document_metadata import normalize_document
 
 SEMVER = re.compile(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)\Z")
 SECRET = re.compile(r"(?:^|/)(?:\.env(?:\..*)?|id_rsa|id_ed25519|credentials(?:\..*)?|secrets?(?:\..*)?)$", re.I)
@@ -140,7 +141,7 @@ def component_index(root, paths, project):
         if row["base"] != base["path"]:
             raise ValueError("Stale web contract mapping: " + row["id"])
         amendments = sorted(set(row["amendments"]) | {a["path"] for a in family["amendments"]
-                                                      if a["metadata"].get("status") in ACTIVE})
+                                                      if normalize_document(a["metadata"], a["path"], parsed)["status"] in ACTIVE})
         refs = [row["base"], *amendments]
         if any(p not in paths for p in refs):
             raise ValueError("Component contract absent from selection: " + row["id"])
@@ -185,7 +186,7 @@ def source_inputs(root=ROOT):
                 raise ValueError("Generated snapshot in template: " + rel)
             entries[rel] = digest(path.read_bytes())
         templates[name] = dict(sorted(entries.items()))
-    tool_files = ["schemas/consumption-query.v1.schema.json", "scripts/consumer_graph.py", "scripts/resolve_ds.py", "scripts/ds_skills.py", "scripts/ds_core.py", "scripts/ds_yaml.rb", "config/ds-skills.json", "config/ds-project.json"]
+    tool_files = ["schemas/consumption-query.v1.schema.json", "scripts/consumer_graph.py", "scripts/resolve_ds.py", "scripts/ds_skills.py", "scripts/ds_core.py", "scripts/document_metadata.py", "scripts/ds_yaml.rb", "config/ds-skills.json", "config/ds-project.json"]
     fingerprint = {"files": files, "templates": templates, "components": components, "excluded_links": omissions,
                    "tooling": {p: digest(safe(root, p).read_bytes()) for p in tool_files}}
     return {"root": root, "config": config, "files": files, "templates": templates,
@@ -236,6 +237,7 @@ def package_files(state, version, name):
     if state["config"].get("delivery") == "github-live-v1":
         result["scripts/resolve_ds.py"] = safe(root, "scripts/resolve_ds.py")
         result["scripts/consumer_graph.py"] = safe(root, "scripts/consumer_graph.py")
+        result["scripts/document_metadata.py"] = safe(root, "scripts/document_metadata.py")
         result["references/consumption-query.v1.schema.json"] = safe(root, "schemas/consumption-query.v1.schema.json")
         result["assets/engine.json"] = encoded({"engine_protocol": 1, "version": version,
             "skill_name": name, "companion_skill": next(n for n in state["config"]["skills"] if n != name),

@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "kind": "DELEGATED_COMPONENT_DATA",
+  "contract": "ICON-BUTTON-GHOST-INVERSE-001",
+  "version": "1.0.0",
+  "source": {
+    "fileKey": "M7R0yrVYgJYGKB7JvJMd1C",
+    "nodeId": "59:78",
+    "evidence": "sources/figma-snapshots/icon-button-ghost-inverse-2026-12-04/source.json"
+  },
+  "figma": {
+    "fileKey": "yZsIpXywybsPDytjolwcP4",
+    "componentSetId": "59:78",
+    "componentSetKey": "55a3e355c04dccd3071ff230fa0ba7d7d9ef0055",
+    "pageId": "59:2",
+    "defaultVariantId": "59:3",
+    "description": "ICON-BUTTON-001 · Usa ghost para controles iconográficos discretos y alternancias. Conserva foco visible y nombre accesible. Evita deducir la acción de un caret sin contexto. Ejemplo: Expandir navegación. Ficha local: Icon Button / ICON-BUTTON-001. surface=inverse: solo sobre superficies oscuras (p. ej. cerrar en Snackbar); usa icon-button/color/*/inverse-*. En superficies claras usa surface=default.",
+    "properties": {
+      "Icon#59:0": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "59:7",
+        "preferredValues": []
+      },
+      "Show badge#59:7": {
+        "type": "BOOLEAN",
+        "defaultValue": false
+      },
+      "size": {
+        "type": "VARIANT",
+        "defaultValue": "large",
+        "variantOptions": [
+          "large",
+          "medium",
+          "small"
+        ]
+      },
+      "selected": {
+        "type": "VARIANT",
+        "defaultValue": "false",
+        "variantOptions": [
+          "false",
+          "true"
+        ]
+      },
+      "state": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "default",
+          "hover",
+          "pressed",
+          "focus",
+          "disabled"
+        ]
+      },
+      "surface": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "inverse",
+          "default"
+        ]
+      }
+    }
+  },
+  "base": "specs/data/icon-button.v1.0.0.json",
+  "tokens": "specs/tokens/icon-button.ghost-inverse.v1.0.0.json",
+  "variants": [
+    {
+      "sourceNodeId": "2084:92",
+      "figmaNodeId": "1033:101",
+      "size": "large",
+      "selected": false,
+      "state": "default",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:97",
+      "figmaNodeId": "1033:106",
+      "size": "large",
+      "selected": false,
+      "state": "hover",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-hover",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:102",
+      "figmaNodeId": "1033:111",
+      "size": "large",
+      "selected": false,
+      "state": "pressed",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-pressed",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:107",
+      "figmaNodeId": "1033:116",
+      "size": "large",
+      "selected": false,
+      "state": "focus",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:113",
+      "figmaNodeId": "1033:122",
+      "size": "large",
+      "selected": false,
+      "state": "disabled",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:118",
+      "figmaNodeId": "1033:127",
+      "size": "medium",
+      "selected": false,
+      "state": "default",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:123",
+      "figmaNodeId": "1033:132",
+      "size": "small",
+      "selected": false,
+      "state": "default",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": {
+        "trigger": "ON_HOVER",
+        "destinationNodeId": "1033:142"
+      }
+    },
+    {
+      "sourceNodeId": "2084:128",
+      "figmaNodeId": "1033:137",
+      "size": "medium",
+      "selected": false,
+      "state": "hover",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-hover",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:133",
+      "figmaNodeId": "1033:142",
+      "size": "small",
+      "selected": false,
+      "state": "hover",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-hover",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:138",
+      "figmaNodeId": "1033:147",
+      "size": "medium",
+      "selected": false,
+      "state": "pressed",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-pressed",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:143",
+      "figmaNodeId": "1033:152",
+      "size": "small",
+      "selected": false,
+      "state": "pressed",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-pressed",
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:148",
+      "figmaNodeId": "1033:157",
+      "size": "medium",
+      "selected": false,
+      "state": "focus",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:154",
+      "figmaNodeId": "1033:163",
+      "size": "small",
+      "selected": false,
+      "state": "focus",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-ghost-default",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:160",
+      "figmaNodeId": "1033:169",
+      "size": "medium",
+      "selected": false,
+      "state": "disabled",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:165",
+      "figmaNodeId": "1033:174",
+      "size": "small",
+      "selected": false,
+      "state": "disabled",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": null,
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:170",
+      "figmaNodeId": "1033:179",
+      "size": "large",
+      "selected": true,
+      "state": "default",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:175",
+      "figmaNodeId": "1033:184",
+      "size": "medium",
+      "selected": true,
+      "state": "default",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:180",
+      "figmaNodeId": "1033:189",
+      "size": "small",
+      "selected": true,
+      "state": "default",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:185",
+      "figmaNodeId": "1033:194",
+      "size": "large",
+      "selected": true,
+      "state": "hover",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected-hover",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:190",
+      "figmaNodeId": "1033:199",
+      "size": "medium",
+      "selected": true,
+      "state": "hover",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected-hover",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:195",
+      "figmaNodeId": "1033:204",
+      "size": "small",
+      "selected": true,
+      "state": "hover",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected-hover",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:200",
+      "figmaNodeId": "1033:209",
+      "size": "large",
+      "selected": true,
+      "state": "pressed",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:205",
+      "figmaNodeId": "1033:214",
+      "size": "medium",
+      "selected": true,
+      "state": "pressed",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:210",
+      "figmaNodeId": "1033:219",
+      "size": "small",
+      "selected": true,
+      "state": "pressed",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:215",
+      "figmaNodeId": "1033:224",
+      "size": "large",
+      "selected": true,
+      "state": "focus",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:221",
+      "figmaNodeId": "1033:230",
+      "size": "medium",
+      "selected": true,
+      "state": "focus",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:227",
+      "figmaNodeId": "1033:236",
+      "size": "small",
+      "selected": true,
+      "state": "focus",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-selected",
+        "glyphColor": "icon-button/color/icon/inverse-selected",
+        "focus": "icon-button/color/stroke/inverse-focus"
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:233",
+      "figmaNodeId": "1033:242",
+      "size": "large",
+      "selected": true,
+      "state": "disabled",
+      "controlPx": 48,
+      "iconPx": 24,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-disabled",
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:238",
+      "figmaNodeId": "1033:247",
+      "size": "medium",
+      "selected": true,
+      "state": "disabled",
+      "controlPx": 40,
+      "iconPx": 20,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-disabled",
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    },
+    {
+      "sourceNodeId": "2084:243",
+      "figmaNodeId": "1033:252",
+      "size": "small",
+      "selected": true,
+      "state": "disabled",
+      "controlPx": 32,
+      "iconPx": 16,
+      "paints": {
+        "fill": "icon-button/color/bg/inverse-disabled",
+        "glyphColor": "icon-button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "figmaReaction": null
+    }
+  ]
+}

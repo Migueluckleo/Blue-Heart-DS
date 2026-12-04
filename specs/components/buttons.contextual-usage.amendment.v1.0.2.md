@@ -3,12 +3,14 @@ contract_schema: sdd-project/0.2
 contract_id: BUTTON-001
 amendment_id: BUTTON-CONTEXTUAL-USAGE-001
 name: Buttons · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.2
-status: APPROVED
+status: SUPERSEDED
+superseded_by: BUTTON-CONTEXTUAL-USAGE-INVERSE-001
 last_updated: 2026-11-19
 base_contract: specs/components/buttons.contract.v1.0.0.md
 applies_to: [BUTTON-001]
+supersedes: BUTTON-USAGE-001
 supersedes_scope: Guía de uso y Description de buttons.usage.amendment.v1.0.1.md; conserva la base visual, los datos, las variantes y el API
 dependencies: [LOADER-001]
 pattern_ids: [BUTTON-PATTERN-FORM-001, BUTTON-PATTERN-STEPS-001, BUTTON-PATTERN-TOOLBAR-001, BUTTON-PATTERN-ROW-001, BUTTON-PATTERN-DESTRUCTIVE-001]
@@ -17,6 +19,7 @@ slot_applicability: NOT_APPLICABLE
 approval_ref: sources/inventories/buttons-contextual-usage.approval.2026-11-19.json
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: BUTTON-001
 ---
 
 # Buttons · Guía contextual de uso

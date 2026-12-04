@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: APP-SHELL-001
 amendment_id: FORMS-APP-SHELL-PATTERNS-001
 name: Formularios · Composición dentro de App Shell
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-20
@@ -16,6 +16,7 @@ approval_ref: sources/inventories/forms-app-shell.approval.2026-11-20.json
 supersedes_scope: Añade composición y comportamiento contextual de formularios; conserva contratos, guías y patrones previos, datos, variantes, Slots, tokens y API
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: APP-SHELL-001
 ---
 
 # Formularios dentro de App Shell

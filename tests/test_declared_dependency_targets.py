@@ -25,10 +25,12 @@ class DeclaredDependencyTargetsTests(unittest.TestCase):
         self.metadata = {
             self.base: {'value': {'contract_id': 'NOTIFICATION'}},
             self.cta: {'value': {
-                'contract_id': 'NOTIFICATION-CTA', 'dependencies': ['NOTIFICATION'],
+                'contract_id': 'NOTIFICATION-CTA', 'amendment_id': 'NOTIFICATION-CTA',
+                'amends': 'NOTIFICATION', 'dependencies': ['NOTIFICATION'],
             }},
             self.layout: {'value': {
-                'contract_id': 'NOTIFICATION-LAYOUT', 'dependencies': ['NOTIFICATION-CTA'],
+                'contract_id': 'NOTIFICATION-LAYOUT', 'amendment_id': 'NOTIFICATION-LAYOUT',
+                'amends': 'NOTIFICATION', 'dependencies': ['NOTIFICATION-CTA'],
             }},
         }
 
@@ -47,7 +49,7 @@ class DeclaredDependencyTargetsTests(unittest.TestCase):
         self.components[0]['amendments'].append(duplicate)
         self.metadata[duplicate] = {'value': {'amendment_id': 'NOTIFICATION-CTA'}}
         self.texts[duplicate] = '# Duplicate\n'
-        with self.assertRaisesRegex(ValueError, 'Ambiguous declared dependency NOTIFICATION-CTA'):
+        with self.assertRaisesRegex(ValueError, 'ambiguous document identity NOTIFICATION-CTA'):
             declared_dependency_targets(self.texts, self.metadata, self.components)
 
     def test_shared_base_identity_preserves_selected_base(self):

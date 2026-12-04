@@ -2,7 +2,7 @@
 contract_schema: sdd-project/0.2
 contract_id: INLINE-NOTIFICATION-001-CTA
 name: Inline Notification · CTA opcional
-type: component
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 amends: INLINE-NOTIFICATION-001
@@ -15,6 +15,9 @@ source_data_ref: specs/data/inline-notification.cta.v1.0.0.json
 source_data_digest_sha256: 7d30558169bcdbf93b5fbbacea1338b158aee51820b7622d444316c0df1d7690
 data_refs: [specs/data/inline-notification.v1.0.0.json, specs/data/inline-notification.cta.v1.0.0.json]
 dependencies: [INLINE-NOTIFICATION-001, BUTTON-001, ICON-BUTTON-001]
+amendment_id: INLINE-NOTIFICATION-001-CTA
+base_contract_id: INLINE-NOTIFICATION-001
+applies_to: ["INLINE-NOTIFICATION-001"]
 ---
 
 # Inline Notification · CTA opcional

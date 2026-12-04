@@ -178,3 +178,27 @@ SRC-TABLES-CONTEXTUAL-USAGE-2026-11-25 · «Bien hazlo MD» aprueba el PDF actua
 ### Chat Sidebar V1 · Lectura de Oficial · 2026-11-26
 
 `SRC-CHAT-SIDEBAR-V1-HEADER-2026-11-26` identifica la comparación en [Panel V1](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=711-328) con el readback histórico del 24 de noviembre. [Captura nueva de ambos maestros](../sources/figma-snapshots/chat-sidebar-v1-2026-11-26/readback.json).
+
+## SRC-ICON-BUTTON-GHOST-INVERSE-2026-12-04
+
+EXPLICIT · El usuario solicita documentar e integrar Ghost Inverse con tokens del DS. OBSERVED · [Set Icon Button/ghost del Área de trabajo](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=59-78). [Snapshot del eje, variantes, aliases y primitivas](../sources/figma-snapshots/icon-button-ghost-inverse-2026-12-04/source.json) · SHA-256 `625fc6da653d9632133e8d747845a92bc071a74045eda70f923275341ee6bba2`. Destino · set local 59:78 del archivo oficial `yZsIpXywybsPDytjolwcP4`.
+
+## SRC-BUTTON-TEXT-INVERSE-2026-12-04
+
+EXPLICIT · El usuario solicita aplicar el mismo tratamiento de Ghost Inverse al set Button/text del Área de trabajo. OBSERVED · [Set de origen](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=23-1070) y [captura de variables, modos y fotogramas](../sources/figma-snapshots/button-text-inverse-2026-12-04/source.json) con SHA-256 `a2d7e778b105020f00765f66ce939d9ca1fa2120d61e682b1b1324aceae9f301`. El set oficial de destino es 23:1070 en el archivo `yZsIpXywybsPDytjolwcP4`.
+
+## Dot e Icon Button · Uso contextual · 2026-12-04
+
+SRC-DOT-ICON-BUTTON-CONTEXTUAL-USAGE-2026-12-04 · PDF de 27 páginas con Ghost Inverse aprobado explícitamente. [Decisión y hashes](../sources/inventories/dot-icon-button-contextual-usage.approval.2026-12-04.json). Las nuevas propuestas de Buttons se revisan por separado.
+
+## Buttons Text Inverse · Uso contextual · 2026-12-04
+
+SRC-BUTTONS-TEXT-INVERSE-CONTEXTUAL-USAGE-2026-12-04 · PDF de 19 páginas aprobado explícitamente. [Aprobación y hashes](../sources/inventories/buttons-text-inverse-contextual-usage.approval.2026-12-04.json).
+
+## SRC-AMENDMENT-MIGRATION-2026-12-04
+
+Solicitud explícita del usuario: `solicitud-codex-normalizacion-enmiendas.md`, preservada en [baseline/request.md](../output/amendment-migration/baseline/request.md), SHA-256 `7173ad542e6471c2f399165d3edf21e0cdf531ac1ea95d4ad18b72438a1cc249`. La continuación del mismo chat autoriza corregir la identidad del candidato, priorizar bases declaradas en D2, dejar Characters sin extensión, ejecutar los cinco data_refs opcionales y realizar QA exhaustivo. [Decisión y evidencia](../output/amendment-migration/phase2-rerun/decision-d2-characters.json). Autoridad: EXPLICIT_USER para este alcance; no modifica la autoridad ni los estados previos de los contratos.
+
+## Snackbar · 2026-12-04
+
+SRC-SNACKBAR-001 · Selección solicitada por el usuario del [Área de trabajo 2055:45](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=2055-45), de solo lectura. [Snapshot](../sources/figma-snapshots/snackbar-2026-12-04/source.json), SHA-256 9c12a94c99db1615ae8b213301be79119c83add79f88a40d2ea41747d31a3c1c. Destino [AI Blueheart DS Oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS). [QA documental y preflight](../qa/contracts/snackbar.v1.0.0.review.md).

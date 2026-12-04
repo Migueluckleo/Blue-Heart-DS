@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: TOGGLE-001
 amendment_id: TOGGLE-CONTEXTUAL-USAGE-001
 name: Toggle · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: APPROVED
 last_updated: 2026-11-19
@@ -16,6 +16,7 @@ related_components: [CHECKBOX-001, RADIO-001, RADIO-GROUP-001, LOADER-001, INLIN
 pattern_ids: [INDEPENDENT-CHOICES-001, BULK-SELECTION-001, EXCLUSIVE-CHOICE-001, IMMEDIATE-PREFERENCE-001, REVIEW-SAVE-001]
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: TOGGLE-001
 ---
 
 # Toggle · Guía contextual

@@ -14,7 +14,7 @@ human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: REQUIRED
 source_data_ref: specs/data/app-shell.v1.0.0.json
 source_data_digest_sha256: 15c5ff0d45d7f615b58ab2d64daabd3993ba7dd7a6426d2eaff069df70f5ec26
-data_refs: [specs/data/app-shell.v1.0.0.json, specs/tokens/header-app-shell.spacing.v1.0.0.json, specs/data/header-app-shell.spacing.v1.0.0.json]
+data_refs: [specs/data/app-shell.v1.0.0.json, specs/tokens/header-app-shell.spacing.v1.0.0.json, specs/data/header-app-shell.spacing.v1.0.0.json, specs/tokens/component-layer.correction.json]
 dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001, HEADER-001, SIDEBAR-001, SECTION-HEADER-001, CHAT-001, CHAT-SIDEBAR-001]
 ---
 

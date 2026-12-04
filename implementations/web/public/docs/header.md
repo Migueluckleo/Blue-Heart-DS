@@ -20,7 +20,7 @@ Identifica el producto y su contexto global. Muestra versión, etapa, acciones, 
 
 ## Uso sin backend
 
-Compone el logo oficial, la versión y las opciones locales de empresa y cuenta. Revisión 2026-11-24: padding exterior 32 con token propio, interior 24, versión/Badge agrupados con gap 8 y bloques separados por sus divisores. logo admite src y alt. logoHeight selecciona 40, 44 o 48 px de alto con ancho proporcional. La galería permite probar las cuatro marcas.
+Compone el logo oficial, la versión y las opciones locales de empresa y cuenta. Padding del contenedor con tokens propios: 32 px arriba y a ambos lados, 0 px abajo. Los grupos internos conservan sus 24 px y la versión con Badge conserva gap de 8. logo admite src y alt. logoHeight selecciona 40, 44 o 48 px de alto con ancho proporcional. La galería permite probar las cuatro marcas.
 
 ```tsx
 'use client';
@@ -134,9 +134,9 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [header.contract.v1.0.0.md](../../../../specs/components/header.contract.v1.0.0.md) · SHA-256 `14735581d7dfb335407daa7cd1ceffe38dbb4bae67ace0b1d280414ec30021e8`.
-- [header-app-shell.spacing.amendment.v1.0.0.md](../../../../specs/components/header-app-shell.spacing.amendment.v1.0.0.md) · SHA-256 `005b70afe7c6de84b7add91f908e91f77e90c58d64d0d81489c0e3d240724578`.
-- [header.logo-sizing.amendment.v1.0.0.md](../../../../specs/components/header.logo-sizing.amendment.v1.0.0.md) · SHA-256 `b90452a3f6bc89f2be79d1c42e10cd34f0a6dd5026e856abc5c5ec66d56cffe1`.
+- [header.contract.v1.0.0.md](../../../../specs/components/header.contract.v1.0.0.md) · SHA-256 `7bf06bc618167c04ed7063bae5cdc58cfab3790a0fc958d97f9cbf8c187b5692`.
+- [header-app-shell.spacing.amendment.v1.0.0.md](../../../../specs/components/header-app-shell.spacing.amendment.v1.0.0.md) · SHA-256 `2331154245d8898846dd85f9f38daf0bae872d1a175f74dd35964576a5617c9c`.
+- [header.logo-sizing.amendment.v1.0.0.md](../../../../specs/components/header.logo-sizing.amendment.v1.0.0.md) · SHA-256 `779482259aec80e0946f50a35d3c854f8a60d76e70669dd34b25fa2fb7c98a5e`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

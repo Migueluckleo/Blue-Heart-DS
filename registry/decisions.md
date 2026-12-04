@@ -112,3 +112,19 @@ La página actual y el histórico activo son alcances distintos. El módulo apor
 ## Tablas, paginación y Floating Actions · Uso contextual · 2026-11-25
 
 DEC-TABLES-CONTEXTUAL-USAGE-001 · Adopta el PDF vigente: comparación por ID, Default con contador a la derecha explícito, Floating Actions 2+/centro de pantalla/32 px, selector página-histórico y X como Limpiar selección. Conserva anatomía, API y tokens; no instala ni publica.
+
+## Dot e Icon Button · Uso contextual · 2026-12-04
+
+DEC-DOT-ICON-BUTTON-CONTEXTUAL-USAGE-001 · «Aprobado, documenta el MD» adopta la revisión actual de 27 páginas, incluida Ghost Inverse. [Aprobación](../sources/inventories/dot-icon-button-contextual-usage.approval.2026-12-04.json). Buttons/Text Inverse requiere su propia revisión PDF; no se promueven nuevas reglas de esa propuesta.
+
+## Buttons Text Inverse · Uso contextual · 2026-12-04
+
+DEC-BUTTONS-TEXT-INVERSE-CONTEXTUAL-USAGE-001 · Adopta Text Inverse por fondo inmediato oscuro, conservando intención terciaria, Label, Focus de teclado, Loader on-color y límite de contraste de origen. Las dos skills de consumo son PO Autocontenida y Figma Portable. [Decisión](../sources/inventories/buttons-text-inverse-contextual-usage.approval.2026-12-04.json).
+
+## DEC-AMENDMENT-METADATA-NORMALIZATION-001 · 2026-12-04
+
+EXPLICIT_USER: la solicitud de normalización y su continuación autorizan trabajar en la rama/worktree `codex/normalizacion-enmiendas-2026-12-04`, conservar aliases y estados, y detenerse ante puertas fallidas. La continuación autoriza corregir la identidad del candidato PO y reanudar; se conserva el fallo anterior.
+
+D2 enmendada: una base ya declarada por `contract_id` junto con `amendment_id`, o por `base_contract`, es la primaria. El nombre del archivo solo decide si no hay base declarada. El CONFLICT previo de Dot/Icon Button queda RESOLVED: base `ICON-BUTTON-001`, con `DOT-001` en `applies_to`, sin alterar los aliases. Characters conserva Variables como base y no declara `extends_amendment`.
+
+La fase 2 repetida y las puertas de piloto y migración completa pasaron; los comprobantes íntegros se conservan en [amendment-migration](../output/amendment-migration/). El ajuste de `data_refs` en App Shell, Conversation Composer, Conversation Response, Stepper y Variables formaliza el JSON correctivo ya citado. Los JSON no cambian. Se exige QA exhaustivo de consumidores y grafos; el resultado final queda en esos comprobantes. Publicación e instalación permanecen expresamente fuera de alcance.

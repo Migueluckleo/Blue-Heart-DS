@@ -64,11 +64,16 @@
       },
       "header_interior": {
         "token": "header/spacing/container-padding",
-        "px": 24
+        "px": 32,
+        "sides": ["top", "right", "left"],
+        "block_end": {
+          "token": "header/spacing/none",
+          "px": 0
+        }
       },
       "header_surface": {
         "token": "header/color/bg/default",
-        "semantic": "neutral-subtle"
+        "semantic": "neutral-base"
       }
     },
     "icons_on_white": {

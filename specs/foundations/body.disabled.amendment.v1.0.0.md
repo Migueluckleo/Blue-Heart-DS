@@ -2,17 +2,21 @@
 contract_schema: sdd-project/0.2
 contract_id: FOUNDATIONS-BODY-DISABLED-001
 name: Body · Colores disabled por propiedad
-type: tokens
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 amends: FOUNDATIONS-BODY-001
 target_file_key: yZsIpXywybsPDytjolwcP4
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/tokens/body.disabled.v1.0.0.json
 source_data_digest_sha256: c7db141e768de6a8f45091427e396d135b8323182ec11db684101660d6b7544c
 data_refs: [specs/tokens/body.disabled.v1.0.0.json, specs/tokens/visibility.body-only.correction.json]
 dependencies: [FOUNDATIONS-BODY-001, FOUNDATIONS-TOKEN-VISIBILITY-001, FOUNDATIONS-BLUEHEART-VARIABLES-001]
+amendment_id: FOUNDATIONS-BODY-DISABLED-001
+base_contract_id: FOUNDATIONS-BODY-001
+applies_to: ["FOUNDATIONS-BODY-001"]
 ---
 
 # Body · Disabled

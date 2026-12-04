@@ -97,7 +97,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [sidebar.contract.v1.0.0.md](../../../../specs/components/sidebar.contract.v1.0.0.md) · SHA-256 `0cfcf88001c7bbba68ad8011197bc3ff049e8dad5ab320dbfa5e149a68cf57f0`.
-- [sidebar.secondary-control.amendment.v1.0.1.md](../../../../specs/components/sidebar.secondary-control.amendment.v1.0.1.md) · SHA-256 `d6a628fc853ee2223064511ec4244d61edc16965dd6e86c169ffd8eab2bdf0ad`.
+- [sidebar.secondary-control.amendment.v1.0.1.md](../../../../specs/components/sidebar.secondary-control.amendment.v1.0.1.md) · SHA-256 `e13a9061edbf11a6c1c20e6f0b756c7572e9d2ff2aff7b15c5d36a16b40862c7`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

@@ -3,9 +3,10 @@ contract_schema: sdd-project/0.2
 contract_id: BUTTON-001
 amendment_id: BUTTON-ACTION-PATTERNS-001
 name: Buttons · Patrones de acciones
-type: component-amendment
+type: amendment
 version: 1.0.0
-status: APPROVED
+status: SUPERSEDED
+superseded_by: BUTTON-ACTION-PATTERNS-INVERSE-001
 last_updated: 2026-11-19
 base_contract: specs/components/buttons.contract.v1.0.0.md
 applies_to: [BUTTON-001]
@@ -15,6 +16,7 @@ approval_ref: sources/inventories/buttons-contextual-usage.approval.2026-11-19.j
 slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: BUTTON-001
 ---
 
 # Buttons · Patrones de composición de acciones

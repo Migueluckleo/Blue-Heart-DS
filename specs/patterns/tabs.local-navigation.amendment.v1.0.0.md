@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: TABS-001
 amendment_id: TABS-LOCAL-NAVIGATION-PATTERNS-001
 name: Tabs · Navegación local y distinción frente a Chips
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-24
@@ -16,6 +16,7 @@ approval_ref: sources/inventories/tabs-contextual-usage.approval.2026-11-24.json
 supersedes_scope: Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: TABS-001
 ---
 
 # Tabs · Patrones de navegación local

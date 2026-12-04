@@ -161,9 +161,10 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [badge.contract.v1.0.0.md](../../../../specs/components/badge.contract.v1.0.0.md) · SHA-256 `ce3dcad202dc780415c618cc08f09c5130ea8d55c9dc0061e0c46f5e8b2b495b`.
-- [badge.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/badge.contextual-usage.amendment.v1.0.1.md) · SHA-256 `59a48a8a290034ec7a36dcfa64fde9147a820320453e770eb25f54a93ac6ab1a`.
-- [badges-chips.status-filters.amendment.v1.0.0.md](../../../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) · SHA-256 `d730fa5d62f171469afaf7315f01b36d13a1bd8901e95c333080e76b042aa119`.
-- [caution.amendment.v1.0.0.md](../../../../specs/foundations/caution.amendment.v1.0.0.md) · SHA-256 `3a1f2c61951535da83f92dc942feac5744846cfbe12bd7a2f14e53ff1b564503`.
+- [badge.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/badge.contextual-usage.amendment.v1.0.1.md) · SHA-256 `d573646a529e3a0cc99756a3cd78b152918358637a46e88f7eb620dadcb82912`.
+- [badges-chips.status-filters.amendment.v1.0.0.md](../../../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) · SHA-256 `8f7ce401aeaa915baf6adc346893e6318cbbc9a61ba7da7611d564819da39f98`.
+- [caution.amendment.v1.0.0.md](../../../../specs/foundations/caution.amendment.v1.0.0.md) · SHA-256 `7362d66d778d498eecb200c27f935c93306d2a61bcff0fc568243173e14091a1`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

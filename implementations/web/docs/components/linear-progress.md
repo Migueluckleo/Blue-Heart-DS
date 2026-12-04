@@ -106,7 +106,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [linear-progress.contract.v1.0.0.md](../../../../specs/components/linear-progress.contract.v1.0.0.md) · SHA-256 `6fc0673335dd42d7536f5fd4595084773e6df84bbde894d6e0be5b0bab2aa801`.
-- [caution.amendment.v1.0.0.md](../../../../specs/foundations/caution.amendment.v1.0.0.md) · SHA-256 `3a1f2c61951535da83f92dc942feac5744846cfbe12bd7a2f14e53ff1b564503`.
+- [caution.amendment.v1.0.0.md](../../../../specs/foundations/caution.amendment.v1.0.0.md) · SHA-256 `7362d66d778d498eecb200c27f935c93306d2a61bcff0fc568243173e14091a1`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

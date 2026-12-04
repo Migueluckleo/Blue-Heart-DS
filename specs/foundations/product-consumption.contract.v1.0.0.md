@@ -5,15 +5,18 @@ name: Contrato primordial de consumo de producto
 type: tokens
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/policies/product-consumption.v1.0.0.json
-source_data_digest_sha256: 18839280fbde2ee7ca19b270963c573cd3f5d04c7ce8dd55f323465f309f2d08
+source_data_digest_sha256: e611071009c74390572dc6a8e0d3f49ce2be523918ea05fae1949f0d7a60667e
 data_refs: [specs/policies/product-consumption.v1.0.0.json]
 dependencies: [FOUNDATIONS-BODY-001, FOUNDATIONS-TOKEN-VISIBILITY-001, LINEAR-PROGRESS-001, BUTTON-001, APP-SHELL-001]
 ---
 
 # Contrato primordial de consumo de producto
+
+P-SLOTS `NOT_APPLICABLE`. El contrato establece reglas de consumo para familias y composiciones de producto.
 
 Regla EXPLICIT del usuario, 17 de noviembre de 2026, obligatoria para los workflows web y Figma. Gobierna la construcción de interfaces de producto mediante el DS. Sus [datos de validación](../policies/product-consumption.v1.0.0.json) delegan identificadores, tipos de molécula y rutas; este contrato gobierna su significado. El layout de producto cumple [la regla de padding y separación de Body](body.contract.v1.0.0.md#padding-y-separación-en-composición), con validación de la distancia efectiva entre límites visibles.
 

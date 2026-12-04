@@ -14,7 +14,7 @@ human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: REQUIRED
 source_data_ref: specs/data/conversation-composer.v1.0.0.json
 source_data_digest_sha256: 09d3ceea4314dade00e98a5a178909eb619fcb175a50e951180d07db87540918
-data_refs: [specs/data/conversation-composer.v1.0.0.json]
+data_refs: [specs/data/conversation-composer.v1.0.0.json, specs/tokens/component-layer.correction.json]
 dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001, BUTTON-001, ICON-BUTTON-001]
 ---
 

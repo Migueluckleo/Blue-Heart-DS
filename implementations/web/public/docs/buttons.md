@@ -6,11 +6,11 @@ Familia `BUTTON-001` · API local 0.1.0 · categoría acción.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md#guía-semántica-normativa).
 
 ### Propósito y elección del control
 
-**BUTTON-INTENT-01.** Usa Button cuando una persona decide iniciar una operación. La etiqueta anticipa el resultado. Decide en este orden: intención, variante, tamaño, texto e iconos, estado y patrón. El anfitrión es la pantalla o flujo que conecta la operación, los permisos, las confirmaciones, los resultados y el foco.
+**BUTTON-INTENT-01.** Usa Button cuando una persona decide iniciar una operación. La etiqueta anticipa el resultado. Decide en este orden: intención, variante, superficie, tamaño, texto e iconos, estado y patrón. El anfitrión es la pantalla o flujo que conecta la operación, los permisos, las confirmaciones, los resultados y el foco.
 
 | Intención | Control apropiado | Haz | Evita |
 |---|---|---|---|
@@ -33,6 +33,27 @@ Fuente: [guía del contrato](../../../../specs/components/buttons.contextual-usa
 | `danger` | Acción destructiva o irreversible. | Eliminar borrador después de identificar objeto y consecuencia y solicitar confirmación. | Usar rojo como acento para Crear o Guardar. |
 
 En la confirmación destructiva, Danger representa la decisión crítica. No agregues otro Primary que compita con ella. El patrón define una alternativa conservadora.
+
+### Superficie Text default e Inverse
+
+**BUTTON-SURFACE-01.** Elegir por el fondo inmediato del control: Text default sobre claro y Text Inverse sobre oscuro, aunque el resto de la pantalla sea claro. Inverse conserva intención local terciaria y Label visible. No lo elijas como acción principal, por preferencia estética, para elevar prioridad o solo por tener un tema global oscuro. No usar sobre blanco ni cualquier color de marca sin revisar la superficie concreta.
+
+**BUTTON-SURFACE-02.** En Figma, el set Text expone `surface=default|inverse`; en React, `variant="text" surface="inverse"`. Surface inicia default y solo se aplica a Text; primary, secondary, link y danger conservan superficie base. No inventar `variant="inverse"`, no convertir Text en Link ni trasladar esta propiedad automáticamente a otra familia. Ghost Inverse pertenece a [Icon Button](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md), sin Label visible y con sus reglas propias. No repintar Label, iconos, relleno o anillo para simular Inverse.
+
+| Situación | Haz | Evita |
+|---|---|---|
+| Restaurar filtros sobre claro | Text/default junto al bloque de filtros. | Inverse sobre blanco o convertirlo en acción principal. |
+| Deshacer archivo en un aviso oscuro | Text/inverse con Label solo si el flujo permite revertir ese archivo. | Prometer Deshacer en una operación irreversible. |
+| Cerrar un aviso con X reconocible | Resolver Icon Button ghost/inverse con nombre accesible. | Ocultar Label de Button para fabricarlo o usar selected para destacar el cierre. |
+| Navegar a historial | Link con URL real y su superficie base. | Text Inverse usado como enlace por parecer texto coloreado. |
+
+**BUTTON-INVERSE-ANATOMY-01.** Conserva HUG, radio, padding, Manrope y las tres alturas 32/40/48 px; las cajas de icono son 16/20/24 px. Ambos iconos opcionales comienzan apagados, admiten swap independiente y conservan los criterios de posición de esta guía: izquierda reconoce operación; derecha anticipa dirección/destino real; ambos solo si aportan significados diferentes. No crea Slots arbitrarios ni un tamaño nuevo.
+
+**BUTTON-INVERSE-STATE-01.** Conserva los seis estados. Default y Focus libres no añaden relleno; Hover y Pressed usan sus fondos propios. Label, iconos activos y anillo usan el acento claro del producto: Contable azul, Administrativo verde, Servicios naranja, Personas morado. Disabled conserva sus roles propios. No fijar azul en todos los productos ni confundir cambio de tema con intención o severidad. Las identidades y aliases de los siete colores internos se delegan a [BUTTON-TEXT-INVERSE-001](../../../../specs/components/button.text-inverse.amendment.v1.0.0.md) y sus datos, sin mantener otro catálogo de valores aquí.
+
+**BUTTON-INVERSE-LOADING-01.** Loading sustituye los iconos por Loader local `on-color`: extra-small para Button small, small para medium y medium para large. Conserva espacio de contenido, comunica aria-busy y bloquea duplicados. Usar gerundio y elipsis, por ejemplo Deshaciendo…. El anfitrión conecta la operación, retira carga al terminar o fallar y comunica resultado; el botón no vuelve reversible una operación ni implementa un servicio. Focus conserva su función de teclado y puede mantenerse durante carga; no forzar previewState en producto.
+
+**BUTTON-INVERSE-CONTRAST-01.** Verificar texto, iconos y anillo en su superficie real. El QA fuente y el fixture del PDF registran Pressed Administrativo en aproximadamente 4,44:1 para texto normal, por debajo de 4,5:1; conservar esta limitación de origen. No declarar AA global, ocultar el hallazgo ni corregir con overrides locales. La aprobación de uso contextual no cambia la paleta ni acredita una certificación de accesibilidad.
 
 ### Tamaño según contexto
 
@@ -71,7 +92,7 @@ Cancelar cierra un intento; Descartar cambios pierde trabajo. Explica la pérdid
 
 ### Estados y navegación con teclado
 
-Las cinco variantes y los tres tamaños conservan seis estados: 5 × 3 × 6 = 90 combinaciones.
+Las cinco variantes y los tres tamaños conservan seis estados en superficie base: 5 × 3 × 6 = 90. Text Inverse agrega 3 × 6 = 18; Text suma 36 y la familia Button, 108. Surface no es otro estado ni un sexto variant.
 
 | Estado | Significado y uso | Haz | Evita |
 |---|---|---|---|
@@ -106,11 +127,11 @@ No recortes el anillo con el contenedor. Al abrir o cerrar un diálogo conserva 
 | Foco exterior | Ubicación del control en navegación con teclado. |
 | Loader compartido | Actividad ya iniciada; tamaño y color determinados por la receta. |
 
-El tema sigue al producto: Contable, Administrativo, Servicios o Personas. No elijas otro tema para colorear un botón aislado. Danger conserva su semántica destructiva. Este corte no acredita un modo oscuro adicional.
+El tema sigue al producto: Contable, Administrativo, Servicios o Personas. No elijas otro tema para colorear un botón aislado. Danger conserva su semántica destructiva. Text Inverse es una superficie local según el fondo inmediato; no establece un modo oscuro global.
 
 Conserva HUG horizontal, alturas, padding, separación, tipografía, subrayado Link, radio y bindings delegados. El anfitrión decide layout, separación entre grupos y área táctil. No redefine tokens internos ni clases `.bh-*` para fabricar variantes.
 
-El recetario conserva 48 referencias de tokens: 45 de Button y tres tamaños de Loader. Las categorías son medida (seis), espaciado (cuatro), radio/borde (cuatro), fondo (diez), contenido (catorce), tipografía (siete) y carga (tres). Se conservan las identidades exactas, incluida `button/font/line-hight`. Altura/icono: large 48/24, medium 40/20 y small 32/16 px. Los valores y aliases se leen de los datos delegados, no se mantienen como otro catálogo editable en esta guía.
+El recetario base conserva 48 referencias de tokens: 45 de Button y tres tamaños de Loader. Las categorías son medida (seis), espaciado (cuatro), radio/borde (cuatro), fondo (diez), contenido (catorce), tipografía (siete) y carga (tres). Se conservan las identidades exactas, incluida `button/font/line-hight`. Altura/icono: large 48/24, medium 40/20 y small 32/16 px. Text Inverse agrega siete colores internos y conserva los tokens propios del Loader. Los valores y aliases se leen de los datos delegados, no se mantienen como otro catálogo editable en esta guía.
 
 ### Accesibilidad y adaptación
 
@@ -129,6 +150,7 @@ Primary y danger no exponen selected; secondary y ghost pueden alternar con sele
 | Dimensión | Figma / concepto | API existente | Responsabilidad |
 |---|---|---|---|
 | Jerarquía | Button/primary, secondary, text, link, danger | `variant` | Elegir por intención. |
+| Superficie | Text surface=default/inverse | `surface` solo en `variant="text"` | Elegir por fondo inmediato claro/oscuro. |
 | Tamaño | size=small, medium, large | `size` | Elegir por contexto y coherencia del grupo. |
 | Etiqueta | Label editable | `label`, `loadingLabel` | Nombrar resultado y proceso. |
 | Iconos | Left icon / Right icon: visibilidad y swap | `showLeftIcon`, `showRightIcon`, `leftIcon`, `rightIcon` | Justificar cada pista. |
@@ -139,11 +161,11 @@ Primary y danger no exponen selected; secondary y ghost pueden alternar con sele
 | Integración | Identificación y composición | `id`, `className` | No crear variantes mediante overrides. |
 | Alternancia técnica | Capacidad del API | `ariaPressed` | No crea una variante selected de Button; preferir el control semántico apropiado. |
 
-Cada instancia se asocia a `BUTTON-001`; cada patrón conserva su ID en [composición de acciones](../../../../specs/patterns/buttons.actions.amendment.v1.0.0.md). Registra intención, variante, tamaño, texto, iconos, estados, tema y responsabilidad del anfitrión. La composición acotada de Button no admite Slot arbitrario.
+Cada instancia se asocia a `BUTTON-001`; cada patrón conserva su ID en [composición de acciones](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md). Registra intención, variante, superficie y fondo inmediato, tamaño, texto, iconos, estados, tema y responsabilidad del anfitrión; incluye reversibilidad real y resultado cuando ofrezca Deshacer. La composición acotada de Button no admite Slot arbitrario.
 
 ## Uso sin backend
 
-Activa una acción local y usa Terminar demo para salir de loading.
+Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface="inverse" sobre fondos oscuros.
 
 ```tsx
 'use client';
@@ -174,6 +196,19 @@ export function ButtonsExample() {
       <p id="demo-disabled-note">Selecciona un elemento para eliminar.</p>
       <p role="status" id="demo-activations">Activaciones locales: {activations}</p>
       <details>
+        <summary>Button Text Inverse</summary>
+        <div id="demo-button-text-inverse" className="mt-3 overflow-auto rounded-lg p-4"
+          style={{backgroundColor:'var(--neutral-maximum)', color:'var(--neutral-base)'}}>
+          {buttonSizes.map(size => <div key={size} className="mb-3 flex w-max gap-4 p-1">
+            {states.map(state => <div key={state} className="space-y-1">
+              <p className="text-xs">{size} · {state}</p>
+              <Button variant="text" surface="inverse" size={size} disabled={state === 'disabled'} loading={state === 'loading'}
+                previewState={state !== 'disabled' && state !== 'loading' ? state : undefined}/>
+            </div>)}
+          </div>)}
+        </div>
+      </details>
+      <details>
         <summary>Matriz de 90 variantes</summary>
         {buttonVariants.map(variant => (
           <div key={variant} className="my-3 overflow-auto">
@@ -202,6 +237,8 @@ Importar desde [src/index.ts](../../src/index.ts), con `@/index` dentro del cat�
 ```tsx
 export type ButtonVariant = typeof buttonVariants[number];
 
+export type ButtonSurface = 'default' | 'inverse';
+
 export type ButtonSize = typeof buttonSizes[number];
 
 export type ButtonInteraction = 'default' | 'hover' | 'pressed' | 'focus';
@@ -214,6 +251,8 @@ export interface ButtonIcon {
 
 export interface ButtonCommonProps extends Pick<AriaAttributes, "aria-haspopup" | "aria-expanded" | "aria-controls"> {
   size?: ButtonSize;
+  /** Text can use inverse on dark surfaces. Other variants use default. */
+  surface?: ButtonSurface;
   label?: string;
   loadingLabel?: string;
   loading?: boolean;
@@ -260,13 +299,14 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [buttons.contract.v1.0.0.md](../../../../specs/components/buttons.contract.v1.0.0.md) · SHA-256 `f10c3428203f6d083bfa1a67175609ad3890e6ee8826e9121175159cec909b70`.
-- [buttons.usage.amendment.v1.0.1.md](../../../../specs/components/buttons.usage.amendment.v1.0.1.md) · SHA-256 `39c8b5851fd42cc0e57257faab9c7bdac4d529422eea58378bc81a06f70bded8`.
-- [buttons.contextual-usage.amendment.v1.0.2.md](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) · SHA-256 `ae82a9a67a4e0a04699dafc847d6a52c9a67811eef594a588737e6afb0d6481a`.
-- [buttons.actions.amendment.v1.0.0.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.0.md) · SHA-256 `55ce62e2548edd9c1dc2cfe28624bbba65f80892890458e09208e1801304b01e`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `0981d971c7e675b226c79a31f7f64b4ed434c7133d5af86ad347a1f11177bda9`.
-- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `b297a1444e4ffcb17456d8ebcbba6bcb58b8349dad25038010b852b724ab39c0`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [buttons.contract.v1.0.0.md](../../../../specs/components/buttons.contract.v1.0.0.md) · SHA-256 `13577326a98e1f15d72ba569c3c8f2b282f9f3ae70876926488335576633e199`.
+- [buttons.contextual-usage.amendment.v1.0.3.md](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) · SHA-256 `f725a3fac7572cb05d6b5dcaf5401a2abf0546e54e4116ee4343079ceb3f8f21`.
+- [button.text-inverse.amendment.v1.0.0.md](../../../../specs/components/button.text-inverse.amendment.v1.0.0.md) · SHA-256 `2893cf069afc24abb90038f3b9bafb77fa88d91e41d980e5927e9bf64dc82a36`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

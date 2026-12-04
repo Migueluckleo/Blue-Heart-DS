@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: BADGE-001
 amendment_id: BADGE-CONTEXTUAL-USAGE-001
 name: Badge · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: APPROVED
 last_updated: 2026-11-19
@@ -16,6 +16,7 @@ related_components: [CHIP-001, INPUT-001, BUTTON-001]
 pattern_ids: [STATUS-ATTRIBUTE-001, VALUE-UNIT-001, CHIP-SINGLE-FILTER-001, CHIP-MULTIPLE-FILTER-001, APPLIED-FILTER-REMOVAL-001]
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: BADGE-001
 ---
 
 # Badge · Guía contextual

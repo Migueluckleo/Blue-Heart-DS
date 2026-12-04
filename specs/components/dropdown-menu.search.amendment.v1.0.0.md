@@ -16,6 +16,9 @@ source_data_ref: specs/tokens/dropdown-menu.search.v1.0.0.json
 source_data_digest_sha256: 6e815076a56f45c2c2d31a344beb10c3cf4b4460620eadf47cb08a4e25ee9ab7
 data_refs: [specs/tokens/dropdown-menu.search.v1.0.0.json]
 dependencies: [DROPDOWN-MENU-001, DROPDOWN-ITEM-001, SEARCH-001, FOUNDATIONS-TOKEN-VISIBILITY-001]
+amendment_id: DROPDOWN-MENU-001-SEARCH
+base_contract_id: DROPDOWN-MENU-001
+applies_to: ["DROPDOWN-MENU-001"]
 ---
 
 # Dropdown menu · búsqueda opcional

@@ -16,6 +16,8 @@ source_data_ref: specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json
 source_data_digest_sha256: d94507b662f9233cfd1ca54bd53e25c56cd8abccb51e80723b8f73736d50cfe6
 data_refs: [specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json, specs/tokens/chat-sidebar.v1-rail-panel.v1.0.0.json]
 dependencies: [CHAT-SIDEBAR-001, CHAT-TOOL-ITEM-001, CHAT-HISTORY-ITEM-001, CHAT-SIDEBAR-SECTION-001, CHAT-PLAN-USAGE-001, ICON-BUTTON-001]
+amendment_id: CHAT-SIDEBAR-001-V1-V2
+base_contract_id: CHAT-SIDEBAR-001
 ---
 
 # Chat Sidebar · Versiones V1 y V2

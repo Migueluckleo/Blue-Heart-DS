@@ -223,10 +223,11 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [chip.contract.v1.0.0.md](../../../../specs/components/chip.contract.v1.0.0.md) · SHA-256 `10c3a4dbf70aa981dc8e8596a467d263183b3e84ecf32f47695cc3d29206c7f4`.
-- [chip.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/chip.contextual-usage.amendment.v1.0.1.md) · SHA-256 `56d5970845b06e04e19c0688fc2ba594d4b8bc46085f9f83d67db13cad28757f`.
-- [badges-chips.status-filters.amendment.v1.0.0.md](../../../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) · SHA-256 `d730fa5d62f171469afaf7315f01b36d13a1bd8901e95c333080e76b042aa119`.
-- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `b297a1444e4ffcb17456d8ebcbba6bcb58b8349dad25038010b852b724ab39c0`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [chip.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/chip.contextual-usage.amendment.v1.0.1.md) · SHA-256 `3af695615e11787e3516c3a17e0f076a04c48873f7ca43b0f0c263fa6d9894c5`.
+- [badges-chips.status-filters.amendment.v1.0.0.md](../../../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) · SHA-256 `8f7ce401aeaa915baf6adc346893e6318cbbc9a61ba7da7611d564819da39f98`.
+- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

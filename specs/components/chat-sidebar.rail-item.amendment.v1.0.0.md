@@ -16,6 +16,8 @@ source_data_ref: specs/data/chat-sidebar.rail-content.v1.0.0.json
 source_data_digest_sha256: 81937696ccf2ef94aa674cb6e69e7860827aa34cbf1c273d05cebdad83296176
 data_refs: [specs/data/chat-sidebar.rail-content.v1.0.0.json]
 dependencies: [CHAT-SIDEBAR-001, CHAT-RAIL-ITEM-001]
+amendment_id: CHAT-SIDEBAR-001-RAIL-ITEM
+base_contract_id: CHAT-SIDEBAR-001
 ---
 
 # Chat Sidebar · Navegación del Rail

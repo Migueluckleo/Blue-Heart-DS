@@ -6,6 +6,7 @@ type: tokens
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 target_file_key: yZsIpXywybsPDytjolwcP4
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/tokens/visibility.body-only.correction.json

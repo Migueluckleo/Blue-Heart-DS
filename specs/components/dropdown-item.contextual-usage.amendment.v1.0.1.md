@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: DROPDOWN-ITEM-001
 amendment_id: DROPDOWN-ITEM-CONTEXTUAL-USAGE-001
 name: Dropdown item · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: APPROVED
 last_updated: 2026-11-19
@@ -15,6 +15,7 @@ approval_ref: sources/inventories/inputs-dropdowns-contextual-usage.approval.202
 related_components: [DROPDOWN-MENU-001, INPUT-001]
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: DROPDOWN-ITEM-001
 ---
 
 # Dropdown item · Guía contextual

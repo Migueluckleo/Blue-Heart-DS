@@ -16,6 +16,8 @@ source_data_ref: specs/data/header.logo-sizing.v1.0.0.json
 source_data_digest_sha256: 853d58bb242c6a0c9047b8fe4d1cd51fd122cf511065c9b28359479382777d27
 data_refs: [specs/data/header.logo-sizing.v1.0.0.json, specs/data/header.assets.v1.0.0.json, specs/tokens/header.logo-sizing.v1.0.0.json]
 dependencies: [HEADER-001, APP-SHELL-001, LOGOS-001]
+amendment_id: HEADER-001-LOGO-SIZING
+base_contract_id: HEADER-001
 ---
 
 # Header y App Shell · Logotipos proporcionales

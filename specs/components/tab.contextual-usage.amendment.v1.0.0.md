@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: TAB-001
 amendment_id: TAB-CONTEXTUAL-USAGE-001
 name: Tab · Etiqueta, icono, conteo y estados
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-24
@@ -17,6 +17,7 @@ approval_ref: sources/inventories/tabs-contextual-usage.approval.2026-11-24.json
 supersedes_scope: Amplía uso contextual y Description; conserva anatomía fija, 24 variantes, datos, tokens y API
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: TAB-001
 ---
 
 # Tab · Guía contextual

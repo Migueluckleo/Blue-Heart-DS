@@ -11,12 +11,13 @@ from ds_core import yaml_documents, markdown_links, local_target, read_json, exp
 from ds_skills import source_inputs, safe, digest, compact
 from consumer_graph import PUBLIC_ROOTS, validate_index
 from ds_dependencies import declared_dependency_targets
+from document_metadata import normalize_document
 
 PREPARED = 'catalog/prepared/consumption-graph.json'
 ATTESTATION = 'catalog/prepared/consumption-proof.json'
 TOOLING = ['schemas/consumption-query.v1.schema.json','scripts/ds_consumption.py','scripts/consumer_graph.py','scripts/ds_remote.py','scripts/ds_skills.py',
            'scripts/ds_core.py','scripts/ds_graph_engine.py', 'scripts/ds_graph.py', 'scripts/ds_incremental.py',
-           'scripts/ds_dependencies.py',
+           'scripts/ds_dependencies.py','scripts/document_metadata.py',
     'scripts/ds_session.py', 'scripts/ds_close.py','scripts/ds_yaml.rb','config/ds-skills.json','config/ds-project.json']
 
 
@@ -71,7 +72,7 @@ def project(root, state, graph, commit):
         version = meta.get('version')
         if version is not None and not re.fullmatch(r'\d+(?:\.\d+){1,3}',str(version)):
             version = None
-        status = meta.get('status','UNRESOLVED')
+        status = normalize_document(meta, p, metadata)['status'] or 'UNRESOLVED'
         if status not in {'APPROVED','DELEGATED_FOR_BUILD','DRAFT','IN_REVIEW','REJECTED','SUPERSEDED','CONFLICT'}:
             status = 'UNRESOLVED'
         documents[p] = {'sha256':state['files'][p],'version':version,'status':status,'sections':[]}
@@ -142,7 +143,7 @@ def validate_sources(root,state,index):
         meta = metadata.get(path,{}).get('value',{}) or {}
         version = meta.get('version')
         if version is not None and not re.fullmatch(r'\d+(?:\.\d+){1,3}',str(version)): version = None
-        status = meta.get('status','UNRESOLVED')
+        status = normalize_document(meta, path, metadata)['status'] or 'UNRESOLVED'
         if status not in {'APPROVED','DELEGATED_FOR_BUILD','DRAFT','IN_REVIEW','REJECTED','SUPERSEDED','CONFLICT'}: status = 'UNRESOLVED'
         if node['version'] != version or node['status'] != status:
             raise ValueError('Document metadata differs from source')

@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "contract": "SNACKBAR-001",
+  "version": "1.0.0",
+  "source_file_key": "M7R0yrVYgJYGKB7JvJMd1C",
+  "source_node_id": "2055:45",
+  "collections": [
+    {
+      "name": "component",
+      "modes": [
+        {
+          "name": "Contable",
+          "modeId": "Contable"
+        },
+        {
+          "name": "Administrativo",
+          "modeId": "Administrativo"
+        },
+        {
+          "name": "Servicios",
+          "modeId": "Servicios"
+        },
+        {
+          "name": "Personas",
+          "modeId": "Personas"
+        }
+      ],
+      "variables": [
+        {
+          "id": "snackbar:component:snackbar/color/bg/inverse",
+          "name": "snackbar/color/bg/inverse",
+          "sourceFigmaId": "VariableID:2054:2",
+          "sourceFigmaKey": "260780dccdc985ab35943e55c910fdcd7efcd1c7",
+          "resolvedType": "COLOR",
+          "description": "Fondo oscuro de la confirmación breve.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-color-bg-inverse)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:173"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:173"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:173"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:173"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/color/text/inverse",
+          "name": "snackbar/color/text/inverse",
+          "sourceFigmaId": "VariableID:2054:3",
+          "sourceFigmaKey": "534310567b18f55d85e660ca98eba637d26fd941",
+          "resolvedType": "COLOR",
+          "description": "Tinta del mensaje sobre el fondo oscuro.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-color-text-inverse)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/color/icon/inverse",
+          "name": "snackbar/color/icon/inverse",
+          "sourceFigmaId": "VariableID:2054:4",
+          "sourceFigmaKey": "dd988bc7a96b200c8bf14af4324aee7a7bd63f5c",
+          "resolvedType": "COLOR",
+          "description": "Tinta del indicador Phosphor opcional sobre el fondo oscuro.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-color-icon-inverse)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/color/effect/shadow",
+          "name": "snackbar/color/effect/shadow",
+          "sourceFigmaId": "VariableID:2054:10",
+          "sourceFigmaKey": "66f29db229551703966adbe29ec4f71797776092",
+          "resolvedType": "COLOR",
+          "description": "Color de la sombra exterior de la superficie.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-color-effect-shadow)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/none",
+          "name": "snackbar/spacing/none",
+          "sourceFigmaId": "VariableID:2054:11",
+          "sourceFigmaKey": "9d5c67d643557184ef403f9330b4cff3ec29fde6",
+          "resolvedType": "FLOAT",
+          "description": "Padding cero en los grupos y desplazamiento horizontal de la sombra.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-none)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/sm",
+          "name": "snackbar/spacing/sm",
+          "sourceFigmaId": "VariableID:2054:12",
+          "sourceFigmaKey": "dc542fdf1a9e8c663f04d3565f29f3c20ede6dc1",
+          "resolvedType": "FLOAT",
+          "description": "Padding de 8 px en borde final e inferior y arriba en inline.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-sm)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/lg",
+          "name": "snackbar/spacing/lg",
+          "sourceFigmaId": "VariableID:2054:13",
+          "sourceFigmaKey": "4914d1c605f816dd9b2fda1e18300d6e43a5232b",
+          "resolvedType": "FLOAT",
+          "description": "Padding de 16 px al inicio de la superficie.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-lg)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/md",
+          "name": "snackbar/spacing/md",
+          "sourceFigmaId": "VariableID:2054:15",
+          "sourceFigmaKey": "9973ae41c03d68b19f2debd53bb12a05c9f38867",
+          "resolvedType": "FLOAT",
+          "description": "Separación de 12 px entre contenido y controles en inline y dentro de Content. Padding superior de stacked.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-md)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/xs",
+          "name": "snackbar/spacing/xs",
+          "sourceFigmaId": "VariableID:2054:16",
+          "sourceFigmaKey": "f4441243e80ba60e0fb0e510215a602ac3a36cc3",
+          "resolvedType": "FLOAT",
+          "description": "Separación de 4 px entre acción y cierre y entre las filas de stacked.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-xs)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/radius/container",
+          "name": "snackbar/radius/container",
+          "sourceFigmaId": "VariableID:2054:19",
+          "sourceFigmaKey": "5f591b041c36fe1e96a4ac57520c61a7ed27d448",
+          "resolvedType": "FLOAT",
+          "description": "Radio exterior de 8 px de la superficie.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-radius-container)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/min-width",
+          "name": "snackbar/size/min-width",
+          "sourceFigmaId": "VariableID:2054:21",
+          "sourceFigmaKey": "9c06a01a5a25836634a4c89f11191c0d17c40171",
+          "resolvedType": "FLOAT",
+          "description": "Ancho mínimo de 320 px de referencia del Snackbar.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-min-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:373:5"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:373:5"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:373:5"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:373:5"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/max-width",
+          "name": "snackbar/size/max-width",
+          "sourceFigmaId": "VariableID:2054:22",
+          "sourceFigmaKey": "3e017d0c528eedbe41d56fed0c5b76e612172414",
+          "resolvedType": "FLOAT",
+          "description": "Ancho máximo de 616 px de la superficie.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-max-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chat:semantic:size-616"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chat:semantic:size-616"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chat:semantic:size-616"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "chat:semantic:size-616"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/icon",
+          "name": "snackbar/size/icon",
+          "sourceFigmaId": "VariableID:2054:23",
+          "sourceFigmaKey": "2283261d3f0382e56ae6c29f8ce564ff323623db",
+          "resolvedType": "FLOAT",
+          "description": "Lado de 20 px del indicador Phosphor opcional.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-icon)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/font/family",
+          "name": "snackbar/font/family",
+          "sourceFigmaId": "VariableID:2054:27",
+          "sourceFigmaKey": "1b2701dcb12773b4a11b999ba45d71f57b1099cd",
+          "resolvedType": "STRING",
+          "description": "Familia Manrope del mensaje.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-font-family)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/font/size",
+          "name": "snackbar/font/size",
+          "sourceFigmaId": "VariableID:2054:28",
+          "sourceFigmaKey": "7a999b4bbdad223dc776bbe32409dd94a04cb8e2",
+          "resolvedType": "FLOAT",
+          "description": "Cuerpo de 14 px del mensaje.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-font-size)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/font/line-height",
+          "name": "snackbar/font/line-height",
+          "sourceFigmaId": "VariableID:2054:29",
+          "sourceFigmaKey": "8a78ef6be9e55381656c3d881874c0aaab8e4350",
+          "resolvedType": "FLOAT",
+          "description": "Interlineado de 20 px del mensaje.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-font-line-height)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/font/regular",
+          "name": "snackbar/font/regular",
+          "sourceFigmaId": "VariableID:2054:30",
+          "sourceFigmaKey": "7a7c2dbf9f7131ff1c575b1d72f2e10232c0a21f",
+          "resolvedType": "STRING",
+          "description": "Peso Regular del mensaje.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-font-regular)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/font/tracking",
+          "name": "snackbar/font/tracking",
+          "sourceFigmaId": "VariableID:2054:32",
+          "sourceFigmaKey": "5951458165f23565e7e3a92602b3a6040f93d951",
+          "resolvedType": "FLOAT",
+          "description": "Espaciado normal entre letras del mensaje.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-font-tracking)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/shadow-offset-y",
+          "name": "snackbar/size/shadow-offset-y",
+          "sourceFigmaId": "VariableID:2054:34",
+          "sourceFigmaKey": "9d9e2da5c93c48f505741e51f0f767d440218da2",
+          "resolvedType": "FLOAT",
+          "description": "Desplazamiento vertical de 8 px de la sombra.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-shadow-offset-y)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/shadow-blur",
+          "name": "snackbar/size/shadow-blur",
+          "sourceFigmaId": "VariableID:2054:35",
+          "sourceFigmaKey": "f7f2b224c1e4e6fa8da82cc78bc796fdb6844d0d",
+          "resolvedType": "FLOAT",
+          "description": "Desenfoque de 24 px de la sombra.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-shadow-blur)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/size/shadow-spread",
+          "name": "snackbar/size/shadow-spread",
+          "sourceFigmaId": "VariableID:2054:36",
+          "sourceFigmaKey": "0c56c8608a1739d6d8045a5decfba3c33dc6c866",
+          "resolvedType": "FLOAT",
+          "description": "Expansión de −2 px de la sombra.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-size-shadow-spread)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            }
+          }
+        },
+        {
+          "id": "snackbar:component:snackbar/spacing/viewport-inset",
+          "name": "snackbar/spacing/viewport-inset",
+          "resolvedType": "FLOAT",
+          "description": "Separación de 24 px respecto al borde inferior de la ventana y a los lados cuando hay espacio.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--snackbar-spacing-viewport-inset)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

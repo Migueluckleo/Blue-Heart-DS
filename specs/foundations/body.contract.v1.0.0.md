@@ -6,6 +6,7 @@ type: tokens
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 target_file_key: yZsIpXywybsPDytjolwcP4
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/tokens/body.v1.0.0.json
@@ -15,6 +16,8 @@ dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001]
 ---
 
 # Body · Tokens para contenido de producto
+
+P-SLOTS `NOT_APPLICABLE`. Body define tokens y estilos para composiciones de producto.
 
 Solicitud explícita del 17 de noviembre de 2026. Body proporciona colores, tipografía y medidas para elementos específicos de cada software: Cards, Widgets y contenido construido bajo demanda. Se usan en Anticipa, Vende, Contabilidad y otros productos sin convertir cada composición en un componente del DS. El estándar describe la base visual; el producto conserva su estructura, contenido, datos y reglas.
 
@@ -84,14 +87,14 @@ Se adopta la enumeración explícita de la solicitud: xs=4 y sm=8. La talla de B
 
 | Situación | Regla |
 |---|---|
-| Card, módulo o widget con borde visible o superficie de color distinta de `primary` | **24 px** de padding interior en los cuatro lados, usando `body/spacing/lg`. Un Header con fondo propio consume su token de componente a 24 px. |
+| Card, módulo o widget con borde visible o superficie de color distinta de `primary` | **24 px** de padding interior en los cuatro lados, usando `body/spacing/lg`. |
 | Card con fondo `primary` y radio de esquina de **16 px**, sombra visible o ambos | **24 px** de padding interior con `body/spacing/lg`. Cada rasgo basta para asignar el padding. |
 | Wrapper de producto transparente o con fondo `primary`, sin borde ni rasgos de Card que delimiten la superficie | **0 px** de padding interior, usando `body/spacing/null` cuando hay un binding para el rol. |
 | Bloques independientes | **32 px** entre límites visibles, usando `body/spacing/xl`. |
 | Control y contenido que gobierna | **16 px** entre sus límites visibles. Ejemplo: Tabs y su Table o Card asociada. La composición usa `body/spacing/md` y Tabs web aplica su rol de familia. |
 | Header y cuerpo dentro de App Shell | **32 px** superiores en Content, una sola vez, con `app-shell/spacing/content`. |
 
-Para cada par de componentes del flujo, mide una separación positiva de **hasta 32 px**. Suma los márgenes, gaps e insets de wrappers sin límite visible que contribuyan al mismo tramo. Si un wrapper transparente aporta 24 px y su padre añade un gap de 32 px, la separación efectiva es 56 px y falla. El padding dentro de una superficie visible se mide desde su propio límite hacia el contenido. Las composiciones estructurales de un componente oficial conservan los requisitos de su contrato.
+Para cada par de componentes del flujo, mide una separación positiva de **hasta 32 px**. Suma los márgenes, gaps e insets de wrappers sin límite visible que contribuyan al mismo tramo. Si un wrapper transparente aporta 24 px y su padre añade un gap de 32 px, la separación efectiva es 56 px y falla. El padding dentro de una superficie visible se mide desde su propio límite hacia el contenido. Las composiciones estructurales de un componente oficial conservan los requisitos de su contrato. El [Header oficial](../components/header-app-shell.spacing.amendment.v1.0.0.md#header--padding-propio-del-componente) usa sus tokens propios con 32 px superiores y laterales y 0 px inferiores. En App Shell la separación de 32 px la aporta el inset superior de Content.
 
 En una Card delimitada, usa 16 px entre segmentos de información, 8 px dentro de un segmento y 4 px entre título y descripción. El producto elige composición, contenido y radio con los tokens Body existentes.
 

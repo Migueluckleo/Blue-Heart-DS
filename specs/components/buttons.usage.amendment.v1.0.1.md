@@ -2,16 +2,23 @@
 contract_schema: sdd-project/0.2
 contract_id: BUTTON-001
 amendment_id: BUTTON-USAGE-001
-type: component-amendment
+type: amendment
 version: 1.0.1
-status: DELEGATED_FOR_BUILD
+status: SUPERSEDED
+superseded_by: BUTTON-CONTEXTUAL-USAGE-001
 base_contract: specs/components/buttons.contract.v1.0.0.md
 applies_to: [BUTTON-001]
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: BUTTON-001
 ---
 
 # Buttons · Guía de uso v1.0.1
+
+P-SLOTS `NOT_APPLICABLE`. Hereda la anatomía acotada de Buttons.
+
+Antecedente de uso y Description sustituido por la [guía contextual v1.0.2](buttons.contextual-usage.amendment.v1.0.2.md). El alcance de la base visual, sus datos y su API sigue en el contrato base y en las enmiendas vigentes.
 
 Esta enmienda amplía la guía de [Buttons v1.0.0](buttons.contract.v1.0.0.md#guía-semántica-normativa). La geometría, los bindings y la matriz de 90 variantes conservan su versión de implementación. El QA cubre texto, enlaces, ficha y preservación estructural.
 

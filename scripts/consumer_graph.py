@@ -6,6 +6,7 @@ import json
 from pathlib import Path, PurePosixPath
 import re
 import time
+from document_metadata import normalize_document
 
 SCHEMA = 1
 INTENTS = {'component', 'dependencies', 'evidence', 'tokens', 'variants', 'states'}
@@ -39,7 +40,7 @@ def explicit_status(text):
         statuses.append(next(v for v in scalar.groups() if v is not None))
     if len(statuses) > 1:
         raise ValueError('STATUS_UNRESOLVED')
-    return statuses[0] if statuses else None
+    return normalize_document({'status': statuses[0] if statuses else None})['status']
 
 
 def parse(data):
@@ -216,6 +217,12 @@ class Reader:
                     raise ValueError('COVERAGE_GAP')
                 if requested_token and len(selected_tokens) != 1:
                     raise ValueError('CONFLICT')
+                # A token query emits only indexed token objects from JSON sources.
+                # Keep unrelated component matrices from exhausting its byte budget.
+                token_sources = {token['source'] for token in selected_tokens.values()}
+                paths = {path for path in paths if not path.endswith('.json') or path in token_sources}
+                result['relations'] = [edge for edge in result['relations']
+                                       if edge['source'] in paths and edge['target'] in paths]
             if len(paths) > limit:
                 raise ValueError('LIMIT_EXCEEDED')
             verified_texts = []

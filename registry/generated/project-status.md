@@ -9,42 +9,42 @@ Los estados de QA son evidencia declarada por documento, sin nueva lectura Figma
 | APP-SHELL-001 | [1.0.0](../../specs/components/app-shell.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 6 | 1 registros por alcance |
 | AVATAR-001 | [1.0.0](../../specs/components/avatar.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | AVATAR-GROUP-001 | [1.0.0](../../specs/components/avatar-group.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| BADGE-001 | [1.0.0](../../specs/components/badge.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
+| BADGE-001 | [1.0.0](../../specs/components/badge.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 0 registros por alcance |
 | BREADCRUMB-001 | [1.0.0](../../specs/components/breadcrumb.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | BREADCRUMB-ITEM-001 | [1.0.0](../../specs/components/breadcrumb-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| BUTTON-001 | [1.0.0](../../specs/components/buttons.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 6 | 1 registros por alcance |
+| BUTTON-001 | [1.0.0](../../specs/components/buttons.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 10 | 2 registros por alcance |
 | CHARACTERS-001 | [1.0.0](../../specs/components/characters.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHART-001 | [1.0.0](../../specs/components/chart.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHAT-001 | [1.0.0](../../specs/components/chat.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHAT-DOCUMENT-VIEWER-001 | [1.0.0](../../specs/components/chat-document-viewer.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 3 registros por alcance |
 | CHAT-HISTORY-ITEM-001 | [1.0.0](../../specs/components/chat-history-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
 | CHAT-PLAN-USAGE-001 | [1.0.0](../../specs/components/chat-plan-usage.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| CHAT-RAIL-ITEM-001 | [1.0.0](../../specs/components/chat-rail-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
+| CHAT-RAIL-ITEM-001 | [1.0.0](../../specs/components/chat-rail-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
 | CHAT-SIDEBAR-001 | [1.0.0](../../specs/components/chat-sidebar.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
 | CHAT-SIDEBAR-SECTION-001 | [1.0.0](../../specs/components/chat-sidebar-section.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHAT-TOOL-ITEM-001 | [1.0.0](../../specs/components/chat-tool-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CHECKBOX-001 | [1.0.0](../../specs/components/checkbox.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 1 registros por alcance |
-| CHIP-001 | [1.0.0](../../specs/components/chip.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 0 registros por alcance |
+| CHIP-001 | [1.0.0](../../specs/components/chip.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 5 | 0 registros por alcance |
 | COMPANY-SELECTOR-001 | [1.0.0](../../specs/components/company-selector.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CONVERSATION-001 | [1.0.0](../../specs/components/conversation-composer.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | CONVERSATION-RESPONSE-001 | [1.0.0](../../specs/components/conversation-response.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
-| DOT-001 | [1.0.0](../../specs/components/dot.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
+| DOT-001 | [1.0.0](../../specs/components/dot.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 5 | 0 registros por alcance |
 | DROPDOWN-ITEM-001 | [1.0.0](../../specs/components/dropdown-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
-| DROPDOWN-MENU-001 | [1.0.0](../../specs/components/dropdown-menu.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 0 registros por alcance |
+| DROPDOWN-MENU-001 | [1.0.0](../../specs/components/dropdown-menu.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 6 | 0 registros por alcance |
 | FILE-UPLOAD-001 | [1.0.0](../../specs/components/file-upload.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| FLOATING-ACTIONS-001 | [1.0.0](../../specs/components/floating-actions.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
-| FOUNDATIONS-BLUEHEART-VARIABLES-001 | [0.1.2](../../specs/foundations/blueheart-variables.contract.v0.1.2.md) | DELEGATED_FOR_BUILD | 1 | 3 registros por alcance |
-| FOUNDATIONS-BODY-001 | [1.0.0](../../specs/foundations/body.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 1 registros por alcance |
+| FLOATING-ACTIONS-001 | [1.0.0](../../specs/components/floating-actions.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 0 registros por alcance |
+| FOUNDATIONS-BLUEHEART-VARIABLES-001 | [0.1.2](../../specs/foundations/blueheart-variables.contract.v0.1.2.md) | DELEGATED_FOR_BUILD | 2 | 3 registros por alcance |
+| FOUNDATIONS-BODY-001 | [1.0.0](../../specs/foundations/body.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 1 registros por alcance |
 | FOUNDATIONS-CHART-001 | [1.0.0](../../specs/foundations/chart.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | FOUNDATIONS-PRODUCT-CONSUMPTION-001 | [1.0.0](../../specs/foundations/product-consumption.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | FOUNDATIONS-TOKEN-VISIBILITY-001 | [1.0.0](../../specs/foundations/token-visibility.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | HEADER-001 | [1.0.0](../../specs/components/header.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
-| HEADER-ACTIONS-001 | [1.0.0](../../specs/components/header-actions.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| ICON-BUTTON-001 | [1.0.0](../../specs/components/icon-button.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
-| INLINE-NOTIFICATION-001 | [1.0.0](../../specs/components/inline-notification.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
+| HEADER-ACTIONS-001 | [1.0.0](../../specs/components/header-actions.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
+| ICON-BUTTON-001 | [1.0.0](../../specs/components/icon-button.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 5 | 1 registros por alcance |
+| INLINE-NOTIFICATION-001 | [1.0.0](../../specs/components/inline-notification.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
 | INPUT-001 | [1.0.0](../../specs/components/input.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
-| LINEAR-PROGRESS-001 | [1.0.0](../../specs/components/linear-progress.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
-| LOADER-001 | [1.0.0](../../specs/components/loader.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 1 registros por alcance |
+| LINEAR-PROGRESS-001 | [1.0.0](../../specs/components/linear-progress.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
+| LOADER-001 | [1.0.0](../../specs/components/loader.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 1 registros por alcance |
 | LOGOS-001 | [1.0.0](../../specs/components/logos.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 1 registros por alcance |
 | MENU-ITEM-001 | [1.0.0](../../specs/components/menu-item.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | PAGINATION-001 | [1.0.0](../../specs/components/pagination.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 2 registros por alcance |
@@ -54,10 +54,11 @@ Los estados de QA son evidencia declarada por documento, sin nueva lectura Figma
 | SEARCH-001 | [1.0.0](../../specs/components/search.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 0 registros por alcance |
 | SECTION-HEADER-001 | [1.0.0](../../specs/components/section-header.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 1 registros por alcance |
 | SIDEBAR-001 | [1.0.0](../../specs/components/sidebar.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 2 registros por alcance |
-| STEPPER-001 | [1.0.0](../../specs/components/stepper.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
-| TAB-001 | [1.0.0](../../specs/components/tab.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
-| TABLE-001 | [1.0.0](../../specs/components/table.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 1 registros por alcance |
-| TABLE-CELL-001 | [1.0.0](../../specs/components/table-cell.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 2 | 0 registros por alcance |
+| SNACKBAR-001 | [1.0.0](../../specs/components/snackbar.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 0 | 1 registros por alcance |
+| STEPPER-001 | [1.0.0](../../specs/components/stepper.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
+| TAB-001 | [1.0.0](../../specs/components/tab.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
+| TABLE-001 | [1.0.0](../../specs/components/table.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 4 | 1 registros por alcance |
+| TABLE-CELL-001 | [1.0.0](../../specs/components/table-cell.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
 | TABS-001 | [1.0.0](../../specs/components/tabs.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
 | TEXT-AREA-001 | [1.0.0](../../specs/components/text-area.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 1 | 0 registros por alcance |
 | TOGGLE-001 | [1.0.0](../../specs/components/toggle.contract.v1.0.0.md) | DELEGATED_FOR_BUILD | 3 | 0 registros por alcance |
@@ -83,7 +84,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
 - Implementación: [implementations/figma/app-shell-conversation/readback.json](../../implementations/figma/app-shell-conversation/readback.json) — {}.
-- QA por alcance: [qa/implementations/header-app-shell.spacing.v1.0.0.review.md](../../qa/implementations/header-app-shell.spacing.v1.0.0.review.md).
+- QA por alcance: [qa/implementations/header-background.restoration.2026-12-02.md](../../qa/implementations/header-background.restoration.2026-12-02.md), [qa/implementations/header-padding.restoration.2026-12-02.md](../../qa/implementations/header-padding.restoration.2026-12-02.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -118,13 +119,15 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/badge.contextual-usage.amendment.v1.0.1.md](../../specs/components/badge.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/badge.contextual-usage.amendment.v1.0.1.md](../../specs/components/badge.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Página declarada: Badge en [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/badge.contextual-usage.amendment.v1.0.1.md](../../specs/components/badge.contextual-usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/badge.contract.v1.0.0.md](../../specs/components/badge.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/badge.contextual-usage.amendment.v1.0.1.md](../../specs/components/badge.contextual-usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/badge.contextual-usage.amendment.v1.0.1.md](../../specs/components/badge.contextual-usage.amendment.v1.0.1.md) — APPROVED; Amplía semántica y sustituye Description; conserva 18 variantes, datos, tokens, API y defaults.
+- Enmienda: [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Enmienda: [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) — APPROVED; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -159,17 +162,22 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/buttons.contextual-usage.amendment.v1.0.2.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md); NOT_REQUIRED en [specs/components/buttons.usage.amendment.v1.0.1.md](../../specs/components/buttons.usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.0.md](../../specs/patterns/buttons.actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/button.text-inverse.amendment.v1.0.0.md](../../specs/components/button.text-inverse.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/buttons.contextual-usage.amendment.v1.0.3.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Página declarada: Buttons en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md).
 - Preparación: {'figma': 'READY', 'web': 'READY'} en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md).
-- Slots: NOT_APPLICABLE en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/buttons.contextual-usage.amendment.v1.0.2.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.0.md](../../specs/patterns/buttons.actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/buttons.contract.v1.0.0.md](../../specs/components/buttons.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/button.text-inverse.amendment.v1.0.0.md](../../specs/components/button.text-inverse.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/components/buttons.contextual-usage.amendment.v1.0.3.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
-- Enmienda: [specs/components/buttons.contextual-usage.amendment.v1.0.2.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) — APPROVED; Guía de uso y Description de buttons.usage.amendment.v1.0.1.md; conserva la base visual, los datos, las variantes y el API.
-- Enmienda: [specs/components/buttons.usage.amendment.v1.0.1.md](../../specs/components/buttons.usage.amendment.v1.0.1.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
-- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.0.md](../../specs/patterns/buttons.actions.amendment.v1.0.0.md) — APPROVED; Consultar alcance en la enmienda.
+- Enmienda: [specs/components/button.text-inverse.amendment.v1.0.0.md](../../specs/components/button.text-inverse.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/components/buttons.contextual-usage.amendment.v1.0.2.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.2.md) — SUPERSEDED; Guía de uso y Description de buttons.usage.amendment.v1.0.1.md; conserva la base visual, los datos, las variantes y el API.
+- Enmienda: [specs/components/buttons.contextual-usage.amendment.v1.0.3.md](../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) — APPROVED; Guía contextual y Description v1.0.2; incorpora uso de Text Inverse sin cambiar datos, geometría, tokens ni API.
+- Enmienda: [specs/components/buttons.usage.amendment.v1.0.1.md](../../specs/components/buttons.usage.amendment.v1.0.1.md) — SUPERSEDED; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.0.md](../../specs/patterns/buttons.actions.amendment.v1.0.0.md) — SUPERSEDED; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) — APPROVED; Añade composición y comportamiento contextual de formularios; conserva contratos, guías y patrones previos, datos, variantes, Slots, tokens y API.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
+- Implementación: [implementations/figma/button-text-inverse-2026-12-04/readback.json](../../implementations/figma/button-text-inverse-2026-12-04/readback.json) — {}.
 - Implementación: [implementations/figma/buttons-loader-2026-11-11/buttons.state.json](../../implementations/figma/buttons-loader-2026-11-11/buttons.state.json) — {"status": "VALIDATED", "scope": "Figma structural, binding and stored prototype QA", "user_audit": "OPTIONAL_PENDING", "publication": "HOLD", "qa": "qa/implementations/buttons-loader.v1.0.0.review.md"}.
 - QA por alcance: [qa/implementations/buttons-loader.v1.0.0.review.md](../../qa/implementations/buttons-loader.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -243,7 +251,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Slots: REQUIRED en [specs/components/chat-history-item.contract.v1.0.0.md](../../specs/components/chat-history-item.contract.v1.0.0.md); REQUIRED en [specs/components/chat-history-item.notification.amendment.v1.0.0.md](../../specs/components/chat-history-item.notification.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/chat-history-item.notification.amendment.v1.0.0.md](../../specs/components/chat-history-item.notification.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
-- QA por alcance: [qa/contracts/chat-history-item.notification.v1.0.0.review.md](../../qa/contracts/chat-history-item.notification.v1.0.0.review.md).
+- QA por alcance: [qa/contracts/chat-history-item.notification.v1.0.0.review.md](../../qa/contracts/chat-history-item.notification.v1.0.0.review.md), [qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md](../../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -265,11 +273,12 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Página declarada: Chat Rail Item en [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/chat-rail-item.contract.v1.0.0.md](../../specs/components/chat-rail-item.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -338,13 +347,14 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/chip.contextual-usage.amendment.v1.0.1.md](../../specs/components/chip.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/chip.contextual-usage.amendment.v1.0.1.md](../../specs/components/chip.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Página declarada: Chips en [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/chip.contextual-usage.amendment.v1.0.1.md](../../specs/components/chip.contextual-usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/chip.contract.v1.0.0.md](../../specs/components/chip.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/chip.contextual-usage.amendment.v1.0.1.md](../../specs/components/chip.contextual-usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/chip.contextual-usage.amendment.v1.0.1.md](../../specs/components/chip.contextual-usage.amendment.v1.0.1.md) — APPROVED; Amplía semántica y sustituye Description de cuatro sets; conserva 40 variantes, anatomía, datos, API y defaults.
 - Enmienda: [specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md](../../specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md) — APPROVED; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -387,7 +397,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Slots: REQUIRED en [specs/components/conversation-response.contract.v1.0.0.md](../../specs/components/conversation-response.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/conversation-response.preview-layout.amendment.v1.0.0.md](../../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/conversation-response.preview-layout.amendment.v1.0.0.md](../../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
-- QA por alcance: [qa/contracts/conversation-response.preview-layout.v1.0.0.review.md](../../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md).
+- QA por alcance: [qa/contracts/conversation-response.preview-layout.v1.0.0.review.md](../../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md), [qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md](../../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -396,12 +406,14 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/dot.count-multi.amendment.v1.0.0.md](../../specs/components/dot.count-multi.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/dot.contextual-usage.amendment.v1.0.0.md](../../specs/components/dot.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/dot.count-multi.amendment.v1.0.0.md](../../specs/components/dot.count-multi.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Página declarada: Dot en [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/dot.count-multi.amendment.v1.0.0.md](../../specs/components/dot.count-multi.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/dot.contract.v1.0.0.md](../../specs/components/dot.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/dot.contextual-usage.amendment.v1.0.0.md](../../specs/components/dot.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/components/dot.count-multi.amendment.v1.0.0.md](../../specs/components/dot.count-multi.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/components/dot.contextual-usage.amendment.v1.0.0.md](../../specs/components/dot.contextual-usage.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/components/dot.count-multi.amendment.v1.0.0.md](../../specs/components/dot.count-multi.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -428,15 +440,18 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md](../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
-- Página declarada: Dropdown en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/components/dropdown-menu.search.amendment.v1.0.0.md](../../specs/components/dropdown-menu.search.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md](../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Página declarada: Dropdown en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md); Dropdown en [specs/components/dropdown-menu.search.amendment.v1.0.0.md](../../specs/components/dropdown-menu.search.amendment.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: REQUIRED en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md); REQUIRED en [specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md](../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: REQUIRED en [specs/components/dropdown-menu.contract.v1.0.0.md](../../specs/components/dropdown-menu.contract.v1.0.0.md); REQUIRED en [specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md); REQUIRED en [specs/components/dropdown-menu.search.amendment.v1.0.0.md](../../specs/components/dropdown-menu.search.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md](../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) — APPROVED; Amplía la guía semántica y sustituye Description; conserva el contrato base y todas las reglas de búsqueda opcional DM-S01 a DM-S08.
+- Enmienda: [specs/components/dropdown-menu.search.amendment.v1.0.0.md](../../specs/components/dropdown-menu.search.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
 - Enmienda: [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) — APPROVED; Añade composición y comportamiento contextual de formularios; conserva contratos, guías y patrones previos, datos, variantes, Slots, tokens y API.
 - Enmienda: [specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md](../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) — APPROVED; Consultar alcance en la enmienda.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
+- QA por alcance: [qa/contracts/dropdown-menu.search.v1.0.0.review.md](../../qa/contracts/dropdown-menu.search.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -458,13 +473,14 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md](../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/floating-actions.selection-scope.amendment.v1.0.0.md](../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md](../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/floating-actions.selection-scope.amendment.v1.0.0.md](../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Página declarada: Floating Actions en [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: REQUIRED en [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md); REQUIRED en [specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md](../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md); REQUIRED en [specs/components/floating-actions.selection-scope.amendment.v1.0.0.md](../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Slots: REQUIRED en [specs/components/floating-actions.contract.v1.0.0.md](../../specs/components/floating-actions.contract.v1.0.0.md); REQUIRED en [specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md](../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md); REQUIRED en [specs/components/floating-actions.selection-scope.amendment.v1.0.0.md](../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md](../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md) — APPROVED; Añade uso en tablas con umbral 2+, anclaje y cierre adoptado del PDF; conserva selector de alcance vigente, Slot, datos, tokens y API.
 - Enmienda: [specs/components/floating-actions.selection-scope.amendment.v1.0.0.md](../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -474,11 +490,12 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/foundations/blueheart-variables.contract.v0.1.2.md](../../specs/foundations/blueheart-variables.contract.v0.1.2.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/foundations/blueheart-variables.contract.v0.1.2.md](../../specs/foundations/blueheart-variables.contract.v0.1.2.md); NOT_REQUIRED en [specs/foundations/characters.identity-chain.amendment.v1.0.0.md](../../specs/foundations/characters.identity-chain.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/foundations/blueheart-variables.contract.v0.1.2.md](../../specs/foundations/blueheart-variables.contract.v0.1.2.md); NOT_REQUIRED en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md); NOT_REQUIRED en [specs/foundations/characters.identity-chain.amendment.v1.0.0.md](../../specs/foundations/characters.identity-chain.amendment.v1.0.0.md).
 - Página declarada: UNKNOWN.
 - Preparación: UNKNOWN.
-- Slots: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/foundations/blueheart-variables.contract.v0.1.2.md](../../specs/foundations/blueheart-variables.contract.v0.1.2.md); NOT_APPLICABLE en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/characters.identity-chain.amendment.v1.0.0.md](../../specs/foundations/characters.identity-chain.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Enmienda: [specs/foundations/characters.identity-chain.amendment.v1.0.0.md](../../specs/foundations/characters.identity-chain.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Implementación: [implementations/figma/variables-2026-11-11/blueheart-variables.v0.1.2.state.json](../../implementations/figma/variables-2026-11-11/blueheart-variables.v0.1.2.state.json) — {"status": "VALIDATED", "publication": "HOLD", "qa": "qa/implementations/blueheart-variables.v0.1.2.review.md"}.
 - Implementación: [implementations/figma/variables-2026-11-11/final-collections.readback.json](../../implementations/figma/variables-2026-11-11/final-collections.readback.json) — {}.
@@ -492,13 +509,17 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/foundations/body.contract.v1.0.0.md](../../specs/foundations/body.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/foundations/body.contract.v1.0.0.md](../../specs/foundations/body.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/foundations/body.contract.v1.0.0.md](../../specs/foundations/body.contract.v1.0.0.md); NOT_REQUIRED en [specs/foundations/body.disabled.amendment.v1.0.0.md](../../specs/foundations/body.disabled.amendment.v1.0.0.md); NOT_REQUIRED en [specs/foundations/body.icons-on-white.amendment.v1.0.0.md](../../specs/foundations/body.icons-on-white.amendment.v1.0.0.md); NOT_REQUIRED en [specs/foundations/body.semantic-colors.amendment.v1.0.0.md](../../specs/foundations/body.semantic-colors.amendment.v1.0.0.md); NOT_REQUIRED en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md).
 - Página declarada: UNKNOWN.
 - Preparación: UNKNOWN.
-- Slots: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/foundations/body.contract.v1.0.0.md](../../specs/foundations/body.contract.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/body.disabled.amendment.v1.0.0.md](../../specs/foundations/body.disabled.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/body.icons-on-white.amendment.v1.0.0.md](../../specs/foundations/body.icons-on-white.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/body.semantic-colors.amendment.v1.0.0.md](../../specs/foundations/body.semantic-colors.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/foundations/body.disabled.amendment.v1.0.0.md](../../specs/foundations/body.disabled.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/foundations/body.icons-on-white.amendment.v1.0.0.md](../../specs/foundations/body.icons-on-white.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/foundations/body.semantic-colors.amendment.v1.0.0.md](../../specs/foundations/body.semantic-colors.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Implementación: [implementations/figma/body-tokens-2026-11-17/readback.json](../../implementations/figma/body-tokens-2026-11-17/readback.json) — {"publication": "NOT_RUN"}.
-- QA por alcance: [qa/implementations/body.v1.0.0.review.md](../../qa/implementations/body.v1.0.0.review.md).
+- QA por alcance: [qa/contracts/body.disabled.v1.0.0.review.md](../../qa/contracts/body.disabled.v1.0.0.review.md), [qa/implementations/body.v1.0.0.review.md](../../qa/implementations/body.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -524,7 +545,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Auditoría humana: NOT_REQUIRED en [specs/foundations/product-consumption.contract.v1.0.0.md](../../specs/foundations/product-consumption.contract.v1.0.0.md).
 - Página declarada: UNKNOWN.
 - Preparación: UNKNOWN.
-- Slots: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/foundations/product-consumption.contract.v1.0.0.md](../../specs/foundations/product-consumption.contract.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -537,7 +558,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Auditoría humana: NOT_REQUIRED en [specs/foundations/token-visibility.contract.v1.0.0.md](../../specs/foundations/token-visibility.contract.v1.0.0.md).
 - Página declarada: UNKNOWN.
 - Preparación: UNKNOWN.
-- Slots: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/foundations/token-visibility.contract.v1.0.0.md](../../specs/foundations/token-visibility.contract.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - QA por alcance: [qa/contracts/token-visibility.v1.0.0.review.md](../../qa/contracts/token-visibility.v1.0.0.review.md), [qa/implementations/token-visibility.measures.2026-11-19.review.md](../../qa/implementations/token-visibility.measures.2026-11-19.review.md), [qa/implementations/token-visibility.v1.0.0.review.md](../../qa/implementations/token-visibility.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -555,7 +576,7 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/header-app-shell.spacing.amendment.v1.0.0.md](../../specs/components/header-app-shell.spacing.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Enmienda: [specs/components/header.logo-sizing.amendment.v1.0.0.md](../../specs/components/header.logo-sizing.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
-- QA por alcance: [qa/implementations/header-app-shell.spacing.v1.0.0.review.md](../../qa/implementations/header-app-shell.spacing.v1.0.0.review.md).
+- QA por alcance: [qa/implementations/header-background.restoration.2026-12-02.md](../../qa/implementations/header-background.restoration.2026-12-02.md), [qa/implementations/header-padding.restoration.2026-12-02.md](../../qa/implementations/header-padding.restoration.2026-12-02.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -564,11 +585,12 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Página declarada: Header en [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/header-actions.contract.v1.0.0.md](../../specs/components/header-actions.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -577,12 +599,17 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/icon-button.contextual-usage.amendment.v1.0.0.md](../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md](../../specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Página declarada: Icon Buttons en [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/icon-button.contract.v1.0.0.md](../../specs/components/icon-button.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/icon-button.contextual-usage.amendment.v1.0.0.md](../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md](../../specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/components/icon-button.contextual-usage.amendment.v1.0.0.md](../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
+- Enmienda: [specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md](../../specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
+- Implementación: [implementations/figma/icon-button-ghost-inverse-2026-12-04/readback.json](../../implementations/figma/icon-button-ghost-inverse-2026-12-04/readback.json) — {}.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -591,11 +618,13 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md).
-- Página declarada: Inline Notification en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/inline-notification.cta.amendment.v1.0.0.md](../../specs/components/inline-notification.cta.amendment.v1.0.0.md); NOT_REQUIRED en [specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md](../../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md).
+- Página declarada: Inline Notification en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md); Inline Notification en [specs/components/inline-notification.cta.amendment.v1.0.0.md](../../specs/components/inline-notification.cta.amendment.v1.0.0.md); Inline Notification en [specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md](../../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/inline-notification.contract.v1.0.0.md](../../specs/components/inline-notification.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/inline-notification.cta.amendment.v1.0.0.md](../../specs/components/inline-notification.cta.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md](../../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/components/inline-notification.cta.amendment.v1.0.0.md](../../specs/components/inline-notification.cta.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md](../../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Enmienda: [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) — APPROVED; Añade composición y comportamiento contextual de formularios; conserva contratos, guías y patrones previos, datos, variantes, Slots, tokens y API.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -621,11 +650,12 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md); NOT_REQUIRED en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md).
 - Página declarada: Linear Progress Bar en [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/linear-progress.contract.v1.0.0.md](../../specs/components/linear-progress.contract.v1.0.0.md); NOT_APPLICABLE en [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -634,12 +664,14 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/loader.usage.amendment.v1.0.1.md](../../specs/components/loader.usage.amendment.v1.0.1.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/loader.usage.amendment.v1.0.1.md](../../specs/components/loader.usage.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Página declarada: Loader en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md).
 - Preparación: {'figma': 'READY', 'web': 'READY'} en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md).
-- Slots: NOT_APPLICABLE en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/loader.contract.v1.0.0.md](../../specs/components/loader.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/loader.usage.amendment.v1.0.1.md](../../specs/components/loader.usage.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/loader.usage.amendment.v1.0.1.md](../../specs/components/loader.usage.amendment.v1.0.1.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Implementación: [implementations/figma/buttons-loader-2026-11-11/loader.state.json](../../implementations/figma/buttons-loader-2026-11-11/loader.state.json) — {"status": "VALIDATED", "scope": "Figma structural, binding and stored prototype QA", "user_audit": "OPTIONAL_PENDING", "publication": "HOLD", "qa": "qa/implementations/buttons-loader.v1.0.0.review.md"}.
 - QA por alcance: [qa/implementations/buttons-loader.v1.0.0.review.md](../../qa/implementations/buttons-loader.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -777,11 +809,26 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Auditoría humana: NOT_REQUIRED en [specs/components/sidebar.contract.v1.0.0.md](../../specs/components/sidebar.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/sidebar.secondary-control.amendment.v1.0.1.md](../../specs/components/sidebar.secondary-control.amendment.v1.0.1.md).
 - Página declarada: Sidebar en [specs/components/sidebar.contract.v1.0.0.md](../../specs/components/sidebar.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: REQUIRED en [specs/components/sidebar.contract.v1.0.0.md](../../specs/components/sidebar.contract.v1.0.0.md).
+- Slots: REQUIRED en [specs/components/sidebar.contract.v1.0.0.md](../../specs/components/sidebar.contract.v1.0.0.md); REQUIRED en [specs/components/sidebar.secondary-control.amendment.v1.0.1.md](../../specs/components/sidebar.secondary-control.amendment.v1.0.1.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/sidebar.secondary-control.amendment.v1.0.1.md](../../specs/components/sidebar.secondary-control.amendment.v1.0.1.md) — DELEGATED_FOR_BUILD; Consultar alcance en la enmienda.
 - Implementación: [implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.readback.json](../../implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.readback.json) — {}.
 - Implementación: [implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.source.json](../../implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.source.json) — {}.
+- Preparación no declarada: UNKNOWN; no se deduce del estado documental.
+- Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
+
+## SNACKBAR-001
+
+Base: [specs/components/snackbar.contract.v1.0.0.md](../../specs/components/snackbar.contract.v1.0.0.md).
+Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
+
+- Auditoría humana: NOT_REQUIRED en [specs/components/snackbar.contract.v1.0.0.md](../../specs/components/snackbar.contract.v1.0.0.md).
+- Página declarada: Snackbar en [specs/components/snackbar.contract.v1.0.0.md](../../specs/components/snackbar.contract.v1.0.0.md).
+- Preparación: UNKNOWN.
+- Slots: NOT_APPLICABLE en [specs/components/snackbar.contract.v1.0.0.md](../../specs/components/snackbar.contract.v1.0.0.md).
+- Revisión de implementación declarada: UNKNOWN.
+- Implementación: [implementations/figma/snackbar-2026-12-04/readback.json](../../implementations/figma/snackbar-2026-12-04/readback.json) — {"status": "VALIDATED_WITH_EXCEPTIONS", "implementationValidation": {"figma": "PASS", "web": "PASS", "lightSurfaceOnDarkApp": "UNRESOLVED"}, "scope": "Figma y web en Contable, Administrativo, Servicios y Personas", "publication": "NOT_RUN", "qa": ["qa/contracts/snackbar.v1.0.0.review.md", "qa/implementations/snackbar.v1.0.0.review.md"]}.
+- QA por alcance: [qa/contracts/snackbar.v1.0.0.review.md](../../qa/contracts/snackbar.v1.0.0.review.md), [qa/implementations/snackbar.v1.0.0.review.md](../../qa/implementations/snackbar.v1.0.0.review.md).
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
 
@@ -790,11 +837,12 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Página declarada: Steppers en [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/stepper.contract.v1.0.0.md](../../specs/components/stepper.contract.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
 - Enmienda: [specs/patterns/forms.app-shell.amendment.v1.0.0.md](../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) — APPROVED; Añade composición y comportamiento contextual de formularios; conserva contratos, guías y patrones previos, datos, variantes, Slots, tokens y API.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -805,12 +853,13 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/tab.contextual-usage.amendment.v1.0.0.md](../../specs/components/tab.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/tab.contextual-usage.amendment.v1.0.0.md](../../specs/components/tab.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Página declarada: Tabs en [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/tab.contextual-usage.amendment.v1.0.0.md](../../specs/components/tab.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/tab.contract.v1.0.0.md](../../specs/components/tab.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/tab.contextual-usage.amendment.v1.0.0.md](../../specs/components/tab.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/tab.contextual-usage.amendment.v1.0.0.md](../../specs/components/tab.contextual-usage.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva anatomía fija, 24 variantes, datos, tokens y API.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tabs.local-navigation.amendment.v1.0.0.md](../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) — APPROVED; Añade selección semántica entre Tabs y Chips y composición local; conserva los patrones previos, componentes, datos, tokens y API.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -820,12 +869,14 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/table.contextual-usage.amendment.v1.0.0.md](../../specs/components/table.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/table.contextual-usage.amendment.v1.0.0.md](../../specs/components/table.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Página declarada: Table en [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: REQUIRED en [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md); REQUIRED en [specs/components/table.contextual-usage.amendment.v1.0.0.md](../../specs/components/table.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Slots: REQUIRED en [specs/components/table.contract.v1.0.0.md](../../specs/components/table.contract.v1.0.0.md); REQUIRED en [specs/components/table.contextual-usage.amendment.v1.0.0.md](../../specs/components/table.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/table.contextual-usage.amendment.v1.0.0.md](../../specs/components/table.contextual-usage.amendment.v1.0.0.md) — APPROVED; Añade uso contextual aprobado; conserva anatomía, Slots, datos, tokens y API base.
+- Enmienda: [specs/patterns/buttons.actions.amendment.v1.0.1.md](../../specs/patterns/buttons.actions.amendment.v1.0.1.md) — APPROVED; Patrones de acciones v1.0.0; conserva cinco patrones y añade acción local Text Inverse sobre oscuro.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Implementación: [implementations/figma/table-sticky-actions-2026-11-17/readback.json](../../implementations/figma/table-sticky-actions-2026-11-17/readback.json) — {"publication": "NOT_RUN"}.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
@@ -836,12 +887,13 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 Base: [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md).
 Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 
-- Auditoría humana: NOT_REQUIRED en [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/table-cell.contextual-usage.amendment.v1.0.0.md](../../specs/components/table-cell.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Auditoría humana: NOT_REQUIRED en [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md); NOT_REQUIRED en [specs/components/table-cell.contextual-usage.amendment.v1.0.0.md](../../specs/components/table-cell.contextual-usage.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_REQUIRED en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Página declarada: Table en [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md).
 - Preparación: UNKNOWN.
-- Slots: NOT_APPLICABLE en [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/table-cell.contextual-usage.amendment.v1.0.0.md](../../specs/components/table-cell.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
+- Slots: NOT_APPLICABLE en [specs/components/table-cell.contract.v1.0.0.md](../../specs/components/table-cell.contract.v1.0.0.md); NOT_APPLICABLE en [specs/components/table-cell.contextual-usage.amendment.v1.0.0.md](../../specs/components/table-cell.contextual-usage.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md); NOT_APPLICABLE en [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md).
 - Revisión de implementación declarada: UNKNOWN.
 - Enmienda: [specs/components/table-cell.contextual-usage.amendment.v1.0.0.md](../../specs/components/table-cell.contextual-usage.amendment.v1.0.0.md) — APPROVED; Añade criterios de celdas, captura y acciones; conserva matrices, geometría, tokens y API existentes.
+- Enmienda: [specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md](../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) — APPROVED; Amplía uso contextual y Description; conserva datos delegados, anatomía, tokens, variantes y API vigentes.
 - Enmienda: [specs/patterns/tables-pagination-selection.amendment.v1.0.0.md](../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) — APPROVED; Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
@@ -943,15 +995,3 @@ Resolución: RESOLVED. Auditoría, preparación y QA permanecen separados.
 - Revisión de implementación declarada: UNKNOWN.
 - Preparación no declarada: UNKNOWN; no se deduce del estado documental.
 - Pendientes/excepciones: [auditoría](../../specs/MIGRATION-AUDIT.md) y [trazabilidad vigente](../../specs/MIGRATION-TRACEABILITY-STATUS.md).
-
-## Enmiendas sin asociación automática a una base
-
-Conservan su identidad y alcance propios; consultar relaciones explícitas en cada documento.
-
-- [specs/components/dropdown-menu.search.amendment.v1.0.0.md](../../specs/components/dropdown-menu.search.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/components/inline-notification.cta.amendment.v1.0.0.md](../../specs/components/inline-notification.cta.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md](../../specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/foundations/body.disabled.amendment.v1.0.0.md](../../specs/foundations/body.disabled.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/foundations/body.icons-on-white.amendment.v1.0.0.md](../../specs/foundations/body.icons-on-white.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/foundations/body.semantic-colors.amendment.v1.0.0.md](../../specs/foundations/body.semantic-colors.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.
-- [specs/foundations/caution.amendment.v1.0.0.md](../../specs/foundations/caution.amendment.v1.0.0.md) — DELEGATED_FOR_BUILD.

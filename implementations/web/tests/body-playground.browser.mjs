@@ -20,6 +20,7 @@ for(const source of config.token_sources){
 assert.equal(bodyTokens.length,63);
 const bodyByName=new Map(bodyTokens.map(token=>[token.name,token]));
 const manifest=JSON.parse(await readFile(resolve(repo,'implementations/web/src/generated/tokens.manifest.json'),'utf8'));
+const headerBackground=manifest.tokens.find(token=>token.name==='header/color/bg/default');
 const policy=JSON.parse(await readFile(resolve(repo,'specs/tokens/visibility.body-only.correction.json'),'utf8')).selectorVisibilityPolicy;
 assert.equal(policy.bodyTokens.length,63);
 for(const token of manifest.tokens){
@@ -82,6 +83,8 @@ try{
     return {
       headerPadding:padding(el.querySelector('.bh-header')),
       headerToMain:rect('.bh-app-shell-main').top-rect('.bh-header').bottom,
+      headerContentToMain:rect('.bh-app-shell-main').top-Math.max(
+        ...Array.from(el.querySelector('.bh-header').children, child=>child.getBoundingClientRect().bottom)),
       canvasPadding:padding(el.querySelector('.bh-body-content')),
       betweenRows:rows[1].getBoundingClientRect().top-rows[0].getBoundingClientRect().bottom,
       betweenBlocks:rect('.bh-tabs-list').top-rows[1].getBoundingClientRect().bottom,
@@ -91,8 +94,9 @@ try{
       widgetPadding:[...el.querySelectorAll('.bh-body-widget')].map(padding),
     };
   });
-  assert.deepEqual(composition.headerPadding,[24,24,24,24]);
+  assert.deepEqual(composition.headerPadding,[32,32,0,32]);
   assert.equal(composition.headerToMain,32);
+  assert.equal(composition.headerContentToMain,32);
   assert.deepEqual(composition.canvasPadding,[0,0,0,0]);
   assert.equal(composition.betweenRows,32);
   assert.equal(composition.betweenBlocks,32);
@@ -134,8 +138,11 @@ try{
       const section=getComputedStyle(el.querySelector('.bh-section-header'));
       return {header:header.backgroundColor,body:getComputedStyle(el).backgroundColor,sectionPadding:section.padding};
     });
-    assert.equal(surfaces.header,rgb(value(bodyByName.get('body/color/bg/emphasis'),mode)));
-    assert.notEqual(surfaces.header,surfaces.body);
+    const headerAlias=headerBackground.values[mode];
+    assert.equal(headerAlias.type,'VARIABLE_ALIAS');
+    assert.equal(byId.get(headerAlias.id).name,'neutral-base');
+    assert.deepEqual(value(headerBackground,mode),{r:1,g:1,b:1,a:1});
+    assert.equal(surfaces.header,'rgb(255, 255, 255)');
     assert.equal(surfaces.sectionPadding,'24px');
     for(const {role} of iconsOnWhite){
       const token=bodyByName.get('body/color/shape/'+role);

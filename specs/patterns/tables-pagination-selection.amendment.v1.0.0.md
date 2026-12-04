@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: TABLE-001
 amendment_id: TABLES-PAGINATION-SELECTION-PATTERNS-001
 name: Tablas · Composición, paginación y acciones sobre selección
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-25
@@ -16,6 +16,7 @@ approval_ref: sources/inventories/tables-contextual-usage.approval.2026-11-25.js
 supersedes_scope: Añade patrones del PDF aprobado; no crea componentes, tokens, variantes, API o Slots
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: TABLE-001
 ---
 
 # Tablas, paginación y selección · Patrones

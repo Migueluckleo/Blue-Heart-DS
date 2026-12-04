@@ -2,16 +2,20 @@
 contract_schema: sdd-project/0.2
 contract_id: SIDEBAR-001
 amendment_id: SIDEBAR-SECONDARY-CONTROL-001
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: DELEGATED_FOR_BUILD
 base_contract: specs/components/sidebar.contract.v1.0.0.md
 applies_to: [SIDEBAR-001]
+slot_applicability: REQUIRED
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: SIDEBAR-001
 ---
 
 # Sidebar · Control Secondary en Figma y web
+
+P-SLOTS `REQUIRED`. Hereda los cuatro Slots del contrato Sidebar. La sustitución del control no los modifica.
 
 Decisión explícita del usuario, registrada el 2026-11-11. Esta enmienda sustituye únicamente el tipo del Icon Button de expansión y contracción en el maestro AI Blueheart DS y en su implementación web. La [raíz de origen](../../implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.source.json) conserva Ghost. La [lectura del maestro](../../implementations/figma/root-families-2026-11-11/sidebar-secondary-user-override.readback.json) observa Secondary en ambas variantes.
 

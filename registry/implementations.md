@@ -98,7 +98,7 @@ Figma VALIDATED: cuatro colores disabled en component/body/ (IDs 616:2–5), 61 
 
 ## Chat History Item · Estado documental de notificación · 2026-11-24
 
-Maestro 257:498 y cuatro Dot observados; no se escriben o implementan en este encargo. [Enmienda](../specs/components/chat-history-item.notification.amendment.v1.0.0.md), [consumidores](../sources/figma-snapshots/chat-history-item-2026-11-24/consumers.json) y [QA documental](../qa/contracts/chat-history-item.notification.v1.0.0.review.md). La implementación web histórica queda STALE_FOR_NOTIFICATION frente a esta ampliación; su QA previo no acredita la booleana nueva.
+Maestro 257:498 y cuatro Dot observados en la lectura documental del 24 de noviembre. [Enmienda](../specs/components/chat-history-item.notification.amendment.v1.0.0.md), [consumidores](../sources/figma-snapshots/chat-history-item-2026-11-24/consumers.json) y [QA documental](../qa/contracts/chat-history-item.notification.v1.0.0.review.md). La revisión React del 2026-12-04 incorpora `showNotification` y usa el Dot oficial. [QA web de la notificación](../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md).
 
 ## Header y App Shell · Espaciado propio · 2026-11-24
 
@@ -137,3 +137,15 @@ Las cinco variantes y React colocan el Secondary small entre Content y Dismiss. 
 ## Charts · CHART-001 · 2026-11-26
 
 [Charts en Oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=873-11) con ocho variantes, cinco auxiliares, 89 tokens y [spec nativo](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=883-39). [Export web Chart](../implementations/web/src/components/chart.tsx) usa Recharts 3.11.1 y sus variables. [Lectura de Figma](../implementations/figma/charts-2026-11-26/readback.json) · [Demo HTML](../output/qa/charts-2026-11-26/charts-demo.html).
+
+## Ghost Inverse · ICON-BUTTON-GHOST-INVERSE-001 · 2026-12-04
+
+[Set Ghost oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=59-78) · 60 originales en el set. [Lectura posterior](../implementations/figma/icon-button-ghost-inverse-2026-12-04/readback.json) · [Ficha React y ejemplo](../implementations/web/docs/components/icon-button.md). Web expone `variant="ghost" surface="inverse"` y genera 30 recetas desde los datos delegados.
+
+## Button Text Inverse · BUTTON-TEXT-INVERSE-001 · 2026-12-04
+
+[Set Text oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=23-1070) · 36 originales, 18 en cada superficie. [Lectura posterior](../implementations/figma/button-text-inverse-2026-12-04/readback.json) · [Ficha React y ejemplo](../implementations/web/docs/components/buttons.md). La receta inverse se activa con `variant="text" surface="inverse"`.
+
+## Snackbar · SNACKBAR-001 v1.0.0
+
+[Set oficial 1061:2](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=1061-2), página Snackbar 1060:24. Figma implementado para las dos variantes y cuatro modos de producto acreditados. [Bindings y pruebas por instancia](../implementations/figma/snackbar-2026-12-04/readback.json) · [Ficha técnica web](../implementations/web/docs/components/snackbar.md) · [QA de implementación](../qa/implementations/snackbar.v1.0.0.review.md). Superficie clara para app oscura UNRESOLVED por falta de referencia.

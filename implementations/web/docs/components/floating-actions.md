@@ -135,9 +135,10 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [floating-actions.contract.v1.0.0.md](../../../../specs/components/floating-actions.contract.v1.0.0.md) · SHA-256 `b3505fdb3466e5d8f05031bf7d8c000de02db7a40d2ea4caf365f3c84699afe5`.
-- [floating-actions.selection-scope.amendment.v1.0.0.md](../../../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md) · SHA-256 `f1bd67c88fe3615b351b36b2162eaaa2d576427abfabea9b017ed9bafbd3b900`.
-- [floating-actions.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md) · SHA-256 `83e467d077e3a39994d0ecabb080d60339fcc42dd3ca191bf0c47da42cd410e5`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [floating-actions.selection-scope.amendment.v1.0.0.md](../../../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md) · SHA-256 `f213b87b9dccc7f079c42a887b46b6c122913962f90307ecb538b96e3014013b`.
+- [floating-actions.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md) · SHA-256 `d8db4f9a247f5c790381dcf7620b8feba23c5500a7e561eab9bf2d5ed5a0c2ee`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

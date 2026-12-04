@@ -2,7 +2,7 @@
 contract_schema: sdd-project/0.2
 contract_id: FOUNDATIONS-CAUTION-001
 name: Caution
-type: foundation-amendment
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 date: 2026-11-23
@@ -15,6 +15,9 @@ source_data_ref: specs/tokens/caution.v1.0.0.json
 source_data_digest_sha256: 73296fcba662f7aacf2e6b6d637a4fe06ffb83e32e238db30cd7478725f3e217
 data_refs: [specs/tokens/caution.v1.0.0.json]
 consumption_targets: [figma, web]
+amendment_id: FOUNDATIONS-CAUTION-001
+base_contract_id: FOUNDATIONS-BLUEHEART-VARIABLES-001
+applies_to: ["FOUNDATIONS-BLUEHEART-VARIABLES-001", "FOUNDATIONS-BODY-001", "BADGE-001", "LINEAR-PROGRESS-001"]
 ---
 
 # Caution · ampliación semántica

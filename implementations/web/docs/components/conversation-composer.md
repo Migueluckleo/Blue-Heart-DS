@@ -115,7 +115,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [conversation-composer.contract.v1.0.0.md](../../../../specs/components/conversation-composer.contract.v1.0.0.md) · SHA-256 `a08cfeb05a34628a166b45bf9d95a314d19e77bab38ee5b1911c001b69fc845e`.
+- [conversation-composer.contract.v1.0.0.md](../../../../specs/components/conversation-composer.contract.v1.0.0.md) · SHA-256 `4dc2368dc4bd8d4c71f459f897e996d6cba8ec63f87cdf849c6d6af5b79a6f37`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

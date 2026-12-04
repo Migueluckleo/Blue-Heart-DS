@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: TABLE-001
 amendment_id: TABLE-CONTEXTUAL-USAGE-001
 name: Table · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-25
@@ -17,6 +17,7 @@ approval_ref: sources/inventories/tables-contextual-usage.approval.2026-11-25.js
 supersedes_scope: Añade uso contextual aprobado; conserva anatomía, Slots, datos, tokens y API base
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: TABLE-001
 ---
 
 # Table · Guía contextual

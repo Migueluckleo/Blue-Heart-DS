@@ -27,6 +27,19 @@ export function ButtonsExample() {
       <p id="demo-disabled-note">Selecciona un elemento para eliminar.</p>
       <p role="status" id="demo-activations">Activaciones locales: {activations}</p>
       <details>
+        <summary>Button Text Inverse</summary>
+        <div id="demo-button-text-inverse" className="mt-3 overflow-auto rounded-lg p-4"
+          style={{backgroundColor:'var(--neutral-maximum)', color:'var(--neutral-base)'}}>
+          {buttonSizes.map(size => <div key={size} className="mb-3 flex w-max gap-4 p-1">
+            {states.map(state => <div key={state} className="space-y-1">
+              <p className="text-xs">{size} · {state}</p>
+              <Button variant="text" surface="inverse" size={size} disabled={state === 'disabled'} loading={state === 'loading'}
+                previewState={state !== 'disabled' && state !== 'loading' ? state : undefined}/>
+            </div>)}
+          </div>)}
+        </div>
+      </details>
+      <details>
         <summary>Matriz de 90 variantes</summary>
         {buttonVariants.map(variant => (
           <div key={variant} className="my-3 overflow-auto">
@@ -285,10 +298,17 @@ export function TopBarExample() {
 // example: icon-button
 export function IconButtonExample() {
   const [selected, setSelected] = useState(false);
+  const [inverseSelected, setInverseSelected] = useState(false);
   return <div className="my-4 flex flex-wrap items-center gap-6">
     <IconButton id="demo-icon-button" variant="secondary" label="Alternar notificaciones" selected={selected}
       showBadge badgeCount="7" onClick={() => setSelected(value => !value)}/>
     <IconButton id="demo-icon-button-disabled" variant="ghost" label="Notificaciones no disponibles" disabled/>
+    <div className="flex flex-wrap items-center gap-3 rounded-lg p-4" style={{backgroundColor:'var(--neutral-maximum)'}}>
+      <IconButton variant="ghost" surface="inverse" size="small" label="Abrir avisos" showBadge/>
+      <IconButton variant="ghost" surface="inverse" size="medium" label="Alternar avisos en superficie oscura"
+        selected={inverseSelected} showBadge badgeCount="7" onClick={() => setInverseSelected(value => !value)}/>
+      <IconButton variant="ghost" surface="inverse" label="Avisos no disponibles" disabled/>
+    </div>
   </div>;
 }
 

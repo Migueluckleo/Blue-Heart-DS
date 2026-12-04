@@ -4,6 +4,7 @@ import re
 
 from consumer_graph import PUBLIC_ROOTS
 from ds_core import yaml_documents
+from document_metadata import normalize_document, is_amendment
 
 
 def declared_dependency_targets(texts, metadata, components):
@@ -11,13 +12,15 @@ def declared_dependency_targets(texts, metadata, components):
     targets = {c['id']: c['contract'] for c in components}
     for path, row in metadata.items():
         meta = row.get('value') or {}
-        if path.startswith('specs/foundations/') and meta.get('contract_id'):
-            targets[meta['contract_id']] = path
+        if path.startswith('specs/foundations/') and not is_amendment(meta, path):
+            identity = normalize_document(meta, path, metadata)['document_id']
+            if identity:
+                targets[identity] = path
     amendment_targets = {}
     amendment_paths = {path for component in components for path in component['amendments']}
     for path in amendment_paths:
         meta = metadata.get(path, {}).get('value') or {}
-        identity = meta.get('contract_id') or meta.get('amendment_id')
+        identity = normalize_document(meta, path, metadata)['document_id']
         if identity:
             amendment_targets.setdefault(identity, set()).add(path)
     references = {}

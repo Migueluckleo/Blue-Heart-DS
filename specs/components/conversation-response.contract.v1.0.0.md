@@ -14,7 +14,7 @@ human_review_policy: OPTIONAL_NON_BLOCKING
 slot_applicability: REQUIRED
 source_data_ref: specs/data/conversation-response.v1.0.0.json
 source_data_digest_sha256: 60d61d1039c903b358a492299d72f3726e6273f44c30bc1a620a7e60bc8e4291
-data_refs: [specs/data/conversation-response.v1.0.0.json, specs/data/conversation-response.preview-layout.v1.0.0.json]
+data_refs: [specs/data/conversation-response.v1.0.0.json, specs/data/conversation-response.preview-layout.v1.0.0.json, specs/tokens/component-layer.correction.json]
 dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001, CHARACTERS-001, BADGE-001, BUTTON-001, ICON-BUTTON-001]
 ---
 

@@ -1,0 +1,3165 @@
+{
+  "contract": "specs/components/snackbar.contract.v1.0.0.md",
+  "contractVersion": "1.0.0",
+  "status": "VALIDATED_WITH_EXCEPTIONS",
+  "scope": "Figma y web en Contable, Administrativo, Servicios y Personas",
+  "implementationValidation": {
+    "figma": "PASS",
+    "web": "PASS",
+    "lightSurfaceOnDarkApp": "UNRESOLVED"
+  },
+  "qa": [
+    "qa/contracts/snackbar.v1.0.0.review.md",
+    "qa/implementations/snackbar.v1.0.0.review.md"
+  ],
+  "publication": "NOT_RUN",
+  "schema": 1,
+  "fileKey": "yZsIpXywybsPDytjolwcP4",
+  "sourceBefore": {
+    "pages": [
+      [
+        "0:1",
+        "Thumbnail"
+      ],
+      [
+        "65:274",
+        "----"
+      ],
+      [
+        "105:2",
+        "App Shell"
+      ],
+      [
+        "83:2",
+        "Avatars"
+      ],
+      [
+        "64:2",
+        "Badge"
+      ],
+      [
+        "47:74",
+        "Breadcrumbs"
+      ],
+      [
+        "22:3",
+        "Buttons"
+      ],
+      [
+        "187:14",
+        "Characters"
+      ],
+      [
+        "873:11",
+        "Charts"
+      ],
+      [
+        "242:658",
+        "Chat"
+      ],
+      [
+        "452:2",
+        "Chat Document Viewer"
+      ],
+      [
+        "257:586",
+        "Chat History Item"
+      ],
+      [
+        "257:624",
+        "Chat Plan Usage"
+      ],
+      [
+        "662:18",
+        "Chat Rail Item"
+      ],
+      [
+        "258:3325",
+        "Chat Sidebar"
+      ],
+      [
+        "257:603",
+        "Chat Sidebar Section"
+      ],
+      [
+        "257:497",
+        "Chat Tool Item"
+      ],
+      [
+        "42:2",
+        "Checkbox"
+      ],
+      [
+        "126:2",
+        "Chips"
+      ],
+      [
+        "216:109",
+        "Conversation Composer"
+      ],
+      [
+        "222:309",
+        "Conversation Response"
+      ],
+      [
+        "32:26",
+        "Dot"
+      ],
+      [
+        "118:2",
+        "Dropdown"
+      ],
+      [
+        "42:31",
+        "File Upload"
+      ],
+      [
+        "122:2",
+        "Floating Actions"
+      ],
+      [
+        "90:2",
+        "Header"
+      ],
+      [
+        "59:2",
+        "Icon Buttons"
+      ],
+      [
+        "122:49",
+        "Inline Notification"
+      ],
+      [
+        "93:2",
+        "Input"
+      ],
+      [
+        "39:2",
+        "Linear Progress Bar"
+      ],
+      [
+        "22:2",
+        "Loader"
+      ],
+      [
+        "170:2",
+        "Logos"
+      ],
+      [
+        "109:2",
+        "Pagination"
+      ],
+      [
+        "32:119",
+        "Radio Buttons"
+      ],
+      [
+        "47:2",
+        "Search"
+      ],
+      [
+        "96:2",
+        "Section Header"
+      ],
+      [
+        "54:2",
+        "Sidebar"
+      ],
+      [
+        "155:2",
+        "Steppers"
+      ],
+      [
+        "128:2",
+        "Table"
+      ],
+      [
+        "113:2",
+        "Tabs"
+      ],
+      [
+        "116:2",
+        "Text Area"
+      ],
+      [
+        "32:74",
+        "Toggle"
+      ],
+      [
+        "38:2",
+        "Tooltip"
+      ],
+      [
+        "237:20",
+        "User message"
+      ],
+      [
+        "203:92",
+        "----"
+      ],
+      [
+        "203:93",
+        "Playground"
+      ]
+    ]
+  },
+  "page": [
+    "1060:24",
+    "Snackbar"
+  ],
+  "pageChildren": [
+    [
+      "1061:2",
+      "Snackbar",
+      "COMPONENT_SET"
+    ]
+  ],
+  "order": {
+    "pages": [
+      [
+        "0:1",
+        "Thumbnail"
+      ],
+      [
+        "65:274",
+        "----"
+      ],
+      [
+        "105:2",
+        "App Shell"
+      ],
+      [
+        "83:2",
+        "Avatars"
+      ],
+      [
+        "64:2",
+        "Badge"
+      ],
+      [
+        "47:74",
+        "Breadcrumbs"
+      ],
+      [
+        "22:3",
+        "Buttons"
+      ],
+      [
+        "187:14",
+        "Characters"
+      ],
+      [
+        "873:11",
+        "Charts"
+      ],
+      [
+        "242:658",
+        "Chat"
+      ],
+      [
+        "452:2",
+        "Chat Document Viewer"
+      ],
+      [
+        "257:586",
+        "Chat History Item"
+      ],
+      [
+        "257:624",
+        "Chat Plan Usage"
+      ],
+      [
+        "662:18",
+        "Chat Rail Item"
+      ],
+      [
+        "258:3325",
+        "Chat Sidebar"
+      ],
+      [
+        "257:603",
+        "Chat Sidebar Section"
+      ],
+      [
+        "257:497",
+        "Chat Tool Item"
+      ],
+      [
+        "42:2",
+        "Checkbox"
+      ],
+      [
+        "126:2",
+        "Chips"
+      ],
+      [
+        "216:109",
+        "Conversation Composer"
+      ],
+      [
+        "222:309",
+        "Conversation Response"
+      ],
+      [
+        "32:26",
+        "Dot"
+      ],
+      [
+        "118:2",
+        "Dropdown"
+      ],
+      [
+        "42:31",
+        "File Upload"
+      ],
+      [
+        "122:2",
+        "Floating Actions"
+      ],
+      [
+        "90:2",
+        "Header"
+      ],
+      [
+        "59:2",
+        "Icon Buttons"
+      ],
+      [
+        "122:49",
+        "Inline Notification"
+      ],
+      [
+        "93:2",
+        "Input"
+      ],
+      [
+        "39:2",
+        "Linear Progress Bar"
+      ],
+      [
+        "22:2",
+        "Loader"
+      ],
+      [
+        "170:2",
+        "Logos"
+      ],
+      [
+        "109:2",
+        "Pagination"
+      ],
+      [
+        "32:119",
+        "Radio Buttons"
+      ],
+      [
+        "47:2",
+        "Search"
+      ],
+      [
+        "96:2",
+        "Section Header"
+      ],
+      [
+        "54:2",
+        "Sidebar"
+      ],
+      [
+        "1060:24",
+        "Snackbar"
+      ],
+      [
+        "155:2",
+        "Steppers"
+      ],
+      [
+        "128:2",
+        "Table"
+      ],
+      [
+        "113:2",
+        "Tabs"
+      ],
+      [
+        "116:2",
+        "Text Area"
+      ],
+      [
+        "32:74",
+        "Toggle"
+      ],
+      [
+        "38:2",
+        "Tooltip"
+      ],
+      [
+        "237:20",
+        "User message"
+      ],
+      [
+        "203:92",
+        "----"
+      ],
+      [
+        "203:93",
+        "Playground"
+      ]
+    ],
+    "alphabetical": true
+  },
+  "structure": {
+    "id": "1061:2",
+    "name": "Snackbar",
+    "type": "COMPONENT_SET",
+    "layout": [
+      "VERTICAL",
+      "HUG",
+      "HUG",
+      "MIN"
+    ],
+    "size": [
+      488,
+      196,
+      null,
+      null
+    ],
+    "padding": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "gap": 24,
+    "properties": null,
+    "bound": {},
+    "visible": true,
+    "main": null,
+    "font": null,
+    "effects": null,
+    "children": [
+      {
+        "id": "1061:3",
+        "name": "layout=inline",
+        "type": "COMPONENT",
+        "layout": [
+          "HORIZONTAL",
+          "FIXED",
+          "HUG",
+          "CENTER"
+        ],
+        "size": [
+          440,
+          48,
+          320,
+          616
+        ],
+        "padding": [
+          8,
+          8,
+          8,
+          16
+        ],
+        "gap": 12,
+        "properties": {},
+        "bound": {
+          "itemSpacing": [
+            "snackbar/spacing/md"
+          ],
+          "paddingLeft": [
+            "snackbar/spacing/lg"
+          ],
+          "paddingTop": [
+            "snackbar/spacing/sm"
+          ],
+          "paddingRight": [
+            "snackbar/spacing/sm"
+          ],
+          "paddingBottom": [
+            "snackbar/spacing/sm"
+          ],
+          "topLeftRadius": [
+            "snackbar/radius/container"
+          ],
+          "topRightRadius": [
+            "snackbar/radius/container"
+          ],
+          "bottomLeftRadius": [
+            "snackbar/radius/container"
+          ],
+          "bottomRightRadius": [
+            "snackbar/radius/container"
+          ],
+          "minWidth": [
+            "snackbar/size/min-width"
+          ],
+          "maxWidth": [
+            "snackbar/size/max-width"
+          ],
+          "fills": [
+            "snackbar/color/bg/inverse"
+          ],
+          "effects": [
+            "snackbar/color/effect/shadow",
+            "snackbar/spacing/none",
+            "snackbar/size/shadow-offset-y",
+            "snackbar/size/shadow-blur",
+            "snackbar/size/shadow-spread"
+          ]
+        },
+        "visible": true,
+        "main": null,
+        "font": null,
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 24,
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:5"
+              },
+              "spread": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:22"
+              },
+              "offsetX": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:6"
+              },
+              "offsetY": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:20"
+              },
+              "radius": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:21"
+              }
+            },
+            "color": {
+              "r": 0.04699999839067459,
+              "g": 0.04699999839067459,
+              "b": 0.04699999839067459,
+              "a": 0.10000000149011612
+            },
+            "offset": {
+              "x": 0,
+              "y": 8
+            },
+            "spread": -2,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": false
+          }
+        ],
+        "children": [
+          {
+            "id": "1061:4",
+            "name": "Icon",
+            "type": "INSTANCE",
+            "layout": [
+              "NONE",
+              "FIXED",
+              "FIXED",
+              "MIN"
+            ],
+            "size": [
+              20,
+              20,
+              null,
+              null
+            ],
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "properties": {
+              "visible": "Show icon#1061:3",
+              "mainComponent": "Icon#1061:6"
+            },
+            "bound": {
+              "width": [
+                "snackbar/size/icon"
+              ],
+              "height": [
+                "snackbar/size/icon"
+              ]
+            },
+            "visible": false,
+            "main": {
+              "id": "43:227",
+              "key": "c05dcb9e418a4827e9999640903ed093e850fdc0",
+              "name": "Format=Outline, Weight=Fill",
+              "set": "CheckCircle",
+              "remote": true
+            },
+            "font": null,
+            "effects": null,
+            "children": [
+              {
+                "id": "I1061:4;8899:43441",
+                "name": "Vector",
+                "type": "VECTOR",
+                "layout": [
+                  null,
+                  "FIXED",
+                  "FIXED",
+                  null
+                ],
+                "size": [
+                  16.250003814697266,
+                  16.250003814697266,
+                  null,
+                  null
+                ],
+                "padding": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "properties": {},
+                "bound": {
+                  "fills": [
+                    "snackbar/color/icon/inverse"
+                  ]
+                },
+                "visible": true,
+                "main": null,
+                "font": null,
+                "effects": null,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1061:6",
+            "name": "Label",
+            "type": "TEXT",
+            "layout": [
+              null,
+              "FILL",
+              "HUG",
+              null
+            ],
+            "size": [
+              298,
+              20,
+              null,
+              null
+            ],
+            "padding": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "properties": {
+              "characters": "Message#1061:0"
+            },
+            "bound": {
+              "fills": [
+                "snackbar/color/text/inverse"
+              ],
+              "letterSpacing": [
+                "snackbar/font/tracking"
+              ],
+              "fontSize": [
+                "snackbar/font/size"
+              ],
+              "fontStyle": [
+                "snackbar/font/regular"
+              ],
+              "fontFamily": [
+                "snackbar/font/family"
+              ],
+              "lineHeight": [
+                "snackbar/font/line-height"
+              ]
+            },
+            "visible": true,
+            "main": null,
+            "font": {
+              "name": {
+                "family": "Manrope",
+                "style": "Regular",
+                "variationSettings": {
+                  "wght": 400
+                }
+              },
+              "size": 14,
+              "line": {
+                "unit": "PIXELS",
+                "value": 20
+              },
+              "tracking": {
+                "unit": "PIXELS",
+                "value": 0
+              },
+              "maxLines": 2,
+              "overflow": "ENDING"
+            },
+            "effects": null,
+            "children": []
+          },
+          {
+            "id": "1061:7",
+            "name": "Actions",
+            "type": "FRAME",
+            "layout": [
+              "HORIZONTAL",
+              "HUG",
+              "HUG",
+              "CENTER"
+            ],
+            "size": [
+              106,
+              32,
+              null,
+              null
+            ],
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 4,
+            "properties": {},
+            "bound": {
+              "itemSpacing": [
+                "snackbar/spacing/xs"
+              ],
+              "paddingLeft": [
+                "snackbar/spacing/none"
+              ],
+              "paddingTop": [
+                "snackbar/spacing/none"
+              ],
+              "paddingRight": [
+                "snackbar/spacing/none"
+              ],
+              "paddingBottom": [
+                "snackbar/spacing/none"
+              ]
+            },
+            "visible": true,
+            "main": null,
+            "font": null,
+            "effects": null,
+            "children": [
+              {
+                "id": "1061:8",
+                "name": "Action",
+                "type": "INSTANCE",
+                "layout": [
+                  "HORIZONTAL",
+                  "HUG",
+                  "FIXED",
+                  "CENTER"
+                ],
+                "size": [
+                  70,
+                  32,
+                  null,
+                  null
+                ],
+                "padding": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "gap": 4,
+                "properties": {
+                  "visible": "Show action#1061:9"
+                },
+                "bound": {
+                  "itemSpacing": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingLeft": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingTop": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingRight": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingBottom": [
+                    "button/spacing/xs"
+                  ],
+                  "height": [
+                    "button/size/height-small"
+                  ],
+                  "topLeftRadius": [
+                    "button/radius/container"
+                  ],
+                  "topRightRadius": [
+                    "button/radius/container"
+                  ],
+                  "bottomLeftRadius": [
+                    "button/radius/container"
+                  ],
+                  "bottomRightRadius": [
+                    "button/radius/container"
+                  ]
+                },
+                "visible": true,
+                "main": {
+                  "id": "1040:94",
+                  "key": "2b066ba4395eaf8475d4e9dd1841d1e7a83fae8b",
+                  "name": "size=small, state=default, surface=inverse",
+                  "set": "Button/text",
+                  "remote": false
+                },
+                "font": null,
+                "effects": null,
+                "children": []
+              },
+              {
+                "id": "1061:12",
+                "name": "Dismiss",
+                "type": "INSTANCE",
+                "layout": [
+                  "HORIZONTAL",
+                  "FIXED",
+                  "FIXED",
+                  "CENTER"
+                ],
+                "size": [
+                  32,
+                  32,
+                  null,
+                  null
+                ],
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 0,
+                "properties": {
+                  "visible": "Show dismiss#1061:12"
+                },
+                "bound": {
+                  "itemSpacing": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingLeft": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingTop": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingRight": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingBottom": [
+                    "icon-button/spacing/none"
+                  ],
+                  "width": [
+                    "icon-button/size/control-small"
+                  ],
+                  "height": [
+                    "icon-button/size/control-small"
+                  ],
+                  "topLeftRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "topRightRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "bottomLeftRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "bottomRightRadius": [
+                    "icon-button/radius/control"
+                  ]
+                },
+                "visible": true,
+                "main": {
+                  "id": "1033:132",
+                  "key": "13328d02e285eeaefadc538269de460296b98910",
+                  "name": "size=small, selected=false, state=default, surface=inverse",
+                  "set": "Icon Button/ghost",
+                  "remote": false
+                },
+                "font": null,
+                "effects": null,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1061:18",
+        "name": "layout=stacked",
+        "type": "COMPONENT",
+        "layout": [
+          "VERTICAL",
+          "FIXED",
+          "HUG",
+          "MAX"
+        ],
+        "size": [
+          440,
+          76,
+          320,
+          616
+        ],
+        "padding": [
+          12,
+          8,
+          8,
+          16
+        ],
+        "gap": 4,
+        "properties": {},
+        "bound": {
+          "itemSpacing": [
+            "snackbar/spacing/xs"
+          ],
+          "paddingLeft": [
+            "snackbar/spacing/lg"
+          ],
+          "paddingTop": [
+            "snackbar/spacing/md"
+          ],
+          "paddingRight": [
+            "snackbar/spacing/sm"
+          ],
+          "paddingBottom": [
+            "snackbar/spacing/sm"
+          ],
+          "topLeftRadius": [
+            "snackbar/radius/container"
+          ],
+          "topRightRadius": [
+            "snackbar/radius/container"
+          ],
+          "bottomLeftRadius": [
+            "snackbar/radius/container"
+          ],
+          "bottomRightRadius": [
+            "snackbar/radius/container"
+          ],
+          "minWidth": [
+            "snackbar/size/min-width"
+          ],
+          "maxWidth": [
+            "snackbar/size/max-width"
+          ],
+          "fills": [
+            "snackbar/color/bg/inverse"
+          ],
+          "effects": [
+            "snackbar/color/effect/shadow",
+            "snackbar/spacing/none",
+            "snackbar/size/shadow-offset-y",
+            "snackbar/size/shadow-blur",
+            "snackbar/size/shadow-spread"
+          ]
+        },
+        "visible": true,
+        "main": null,
+        "font": null,
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "visible": true,
+            "radius": 24,
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:5"
+              },
+              "spread": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:22"
+              },
+              "offsetX": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:6"
+              },
+              "offsetY": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:20"
+              },
+              "radius": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:21"
+              }
+            },
+            "color": {
+              "r": 0.04699999839067459,
+              "g": 0.04699999839067459,
+              "b": 0.04699999839067459,
+              "a": 0.10000000149011612
+            },
+            "offset": {
+              "x": 0,
+              "y": 8
+            },
+            "spread": -2,
+            "blendMode": "NORMAL",
+            "showShadowBehindNode": false
+          }
+        ],
+        "children": [
+          {
+            "id": "1061:19",
+            "name": "Content",
+            "type": "FRAME",
+            "layout": [
+              "HORIZONTAL",
+              "FILL",
+              "HUG",
+              "MIN"
+            ],
+            "size": [
+              416,
+              20,
+              null,
+              null
+            ],
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 12,
+            "properties": {},
+            "bound": {
+              "itemSpacing": [
+                "snackbar/spacing/md"
+              ],
+              "paddingLeft": [
+                "snackbar/spacing/none"
+              ],
+              "paddingTop": [
+                "snackbar/spacing/none"
+              ],
+              "paddingRight": [
+                "snackbar/spacing/none"
+              ],
+              "paddingBottom": [
+                "snackbar/spacing/none"
+              ]
+            },
+            "visible": true,
+            "main": null,
+            "font": null,
+            "effects": null,
+            "children": [
+              {
+                "id": "1061:20",
+                "name": "Icon",
+                "type": "INSTANCE",
+                "layout": [
+                  "NONE",
+                  "FIXED",
+                  "FIXED",
+                  "MIN"
+                ],
+                "size": [
+                  20,
+                  20,
+                  null,
+                  null
+                ],
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 0,
+                "properties": {
+                  "visible": "Show icon#1061:3",
+                  "mainComponent": "Icon#1061:6"
+                },
+                "bound": {
+                  "width": [
+                    "snackbar/size/icon"
+                  ],
+                  "height": [
+                    "snackbar/size/icon"
+                  ]
+                },
+                "visible": false,
+                "main": {
+                  "id": "43:227",
+                  "key": "c05dcb9e418a4827e9999640903ed093e850fdc0",
+                  "name": "Format=Outline, Weight=Fill",
+                  "set": "CheckCircle",
+                  "remote": true
+                },
+                "font": null,
+                "effects": null,
+                "children": [
+                  {
+                    "id": "I1061:20;8899:43441",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "layout": [
+                      null,
+                      "FIXED",
+                      "FIXED",
+                      null
+                    ],
+                    "size": [
+                      16.250003814697266,
+                      16.250003814697266,
+                      null,
+                      null
+                    ],
+                    "padding": [
+                      null,
+                      null,
+                      null,
+                      null
+                    ],
+                    "properties": {},
+                    "bound": {
+                      "fills": [
+                        "snackbar/color/icon/inverse"
+                      ]
+                    },
+                    "visible": true,
+                    "main": null,
+                    "font": null,
+                    "effects": null,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "1061:22",
+                "name": "Label",
+                "type": "TEXT",
+                "layout": [
+                  null,
+                  "FILL",
+                  "HUG",
+                  null
+                ],
+                "size": [
+                  416,
+                  20,
+                  null,
+                  null
+                ],
+                "padding": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "properties": {
+                  "characters": "Message#1061:0"
+                },
+                "bound": {
+                  "fills": [
+                    "snackbar/color/text/inverse"
+                  ],
+                  "letterSpacing": [
+                    "snackbar/font/tracking"
+                  ],
+                  "fontSize": [
+                    "snackbar/font/size"
+                  ],
+                  "fontStyle": [
+                    "snackbar/font/regular"
+                  ],
+                  "fontFamily": [
+                    "snackbar/font/family"
+                  ],
+                  "lineHeight": [
+                    "snackbar/font/line-height"
+                  ]
+                },
+                "visible": true,
+                "main": null,
+                "font": {
+                  "name": {
+                    "family": "Manrope",
+                    "style": "Regular",
+                    "variationSettings": {
+                      "wght": 400
+                    }
+                  },
+                  "size": 14,
+                  "line": {
+                    "unit": "PIXELS",
+                    "value": 20
+                  },
+                  "tracking": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "maxLines": 2,
+                  "overflow": "ENDING"
+                },
+                "effects": null,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1061:23",
+            "name": "Actions",
+            "type": "FRAME",
+            "layout": [
+              "HORIZONTAL",
+              "HUG",
+              "HUG",
+              "CENTER"
+            ],
+            "size": [
+              114,
+              32,
+              null,
+              null
+            ],
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 4,
+            "properties": {},
+            "bound": {
+              "itemSpacing": [
+                "snackbar/spacing/xs"
+              ],
+              "paddingLeft": [
+                "snackbar/spacing/none"
+              ],
+              "paddingTop": [
+                "snackbar/spacing/none"
+              ],
+              "paddingRight": [
+                "snackbar/spacing/none"
+              ],
+              "paddingBottom": [
+                "snackbar/spacing/none"
+              ]
+            },
+            "visible": true,
+            "main": null,
+            "font": null,
+            "effects": null,
+            "children": [
+              {
+                "id": "1061:24",
+                "name": "Action",
+                "type": "INSTANCE",
+                "layout": [
+                  "HORIZONTAL",
+                  "HUG",
+                  "FIXED",
+                  "CENTER"
+                ],
+                "size": [
+                  78,
+                  32,
+                  null,
+                  null
+                ],
+                "padding": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "gap": 4,
+                "properties": {
+                  "visible": "Show action#1061:9"
+                },
+                "bound": {
+                  "itemSpacing": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingLeft": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingTop": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingRight": [
+                    "button/spacing/xs"
+                  ],
+                  "paddingBottom": [
+                    "button/spacing/xs"
+                  ],
+                  "height": [
+                    "button/size/height-small"
+                  ],
+                  "topLeftRadius": [
+                    "button/radius/container"
+                  ],
+                  "topRightRadius": [
+                    "button/radius/container"
+                  ],
+                  "bottomLeftRadius": [
+                    "button/radius/container"
+                  ],
+                  "bottomRightRadius": [
+                    "button/radius/container"
+                  ]
+                },
+                "visible": true,
+                "main": {
+                  "id": "1040:94",
+                  "key": "2b066ba4395eaf8475d4e9dd1841d1e7a83fae8b",
+                  "name": "size=small, state=default, surface=inverse",
+                  "set": "Button/text",
+                  "remote": false
+                },
+                "font": null,
+                "effects": null,
+                "children": []
+              },
+              {
+                "id": "1061:28",
+                "name": "Dismiss",
+                "type": "INSTANCE",
+                "layout": [
+                  "HORIZONTAL",
+                  "FIXED",
+                  "FIXED",
+                  "CENTER"
+                ],
+                "size": [
+                  32,
+                  32,
+                  null,
+                  null
+                ],
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 0,
+                "properties": {
+                  "visible": "Show dismiss#1061:12"
+                },
+                "bound": {
+                  "itemSpacing": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingLeft": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingTop": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingRight": [
+                    "icon-button/spacing/none"
+                  ],
+                  "paddingBottom": [
+                    "icon-button/spacing/none"
+                  ],
+                  "width": [
+                    "icon-button/size/control-small"
+                  ],
+                  "height": [
+                    "icon-button/size/control-small"
+                  ],
+                  "topLeftRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "topRightRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "bottomLeftRadius": [
+                    "icon-button/radius/control"
+                  ],
+                  "bottomRightRadius": [
+                    "icon-button/radius/control"
+                  ]
+                },
+                "visible": true,
+                "main": {
+                  "id": "1033:132",
+                  "key": "13328d02e285eeaefadc538269de460296b98910",
+                  "name": "size=small, selected=false, state=default, surface=inverse",
+                  "set": "Icon Button/ghost",
+                  "remote": false
+                },
+                "font": null,
+                "effects": null,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "description": "SNACKBAR-001 · Confirmación breve de una acción reciente. Usa inline para una línea y stacked para hasta dos líneas o una acción larga. Message es editable. Show icon arranca apagado y admite Phosphor Fill de 20 px. Show action usa Button/text small inverse con una acción de verbo claro. Mantén Show dismiss activo cuando haya acción. El cierre usa Icon Button/ghost small inverse. Web: abajo al centro a 24 px, una a la vez, 6 s o 10 s con acción, pausa con puntero o foco, Escape y anuncio cortés. Usa un aviso persistente para errores o contenido que exige leer o decidir. Ficha Snackbar / SNACKBAR-001.",
+  "links": [
+    {
+      "uri": "https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=2055-45"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "VariableID:1060:2",
+      "name": "snackbar/color/bg/inverse",
+      "key": "9ad0506c7230e58b5c97364bb6c6a002991dbd22",
+      "scopes": [],
+      "description": "Fondo oscuro de la confirmación breve.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-color-bg-inverse)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:199",
+            "neutral-deep",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:84",
+            "neutral/800",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.11764705926179886,
+            "g": 0.16078431904315948,
+            "b": 0.23137255012989044,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:199",
+            "neutral-deep",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:84",
+            "neutral/800",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.11764705926179886,
+            "g": 0.16078431904315948,
+            "b": 0.23137255012989044,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:199",
+            "neutral-deep",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:84",
+            "neutral/800",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.11764705926179886,
+            "g": 0.16078431904315948,
+            "b": 0.23137255012989044,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:199",
+            "neutral-deep",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:84",
+            "neutral/800",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.11764705926179886,
+            "g": 0.16078431904315948,
+            "b": 0.23137255012989044,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:3",
+      "name": "snackbar/color/text/inverse",
+      "key": "5de1e3396bfbee47ffc28a055dd5b550b22d96c8",
+      "scopes": [],
+      "description": "Tinta del mensaje sobre el fondo oscuro.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-color-text-inverse)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:4",
+      "name": "snackbar/color/icon/inverse",
+      "key": "084f942346f9868e040e270d8dad0ef8acf94a86",
+      "scopes": [],
+      "description": "Tinta del indicador Phosphor opcional sobre el fondo oscuro.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-color-icon-inverse)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:192",
+            "neutral-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:86",
+            "neutral/100",
+            "primitives"
+          ],
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:5",
+      "name": "snackbar/color/effect/shadow",
+      "key": "e33ee351e757694db5a6929bc1b3f0eeb5f7efe8",
+      "scopes": [],
+      "description": "Color de la sombra exterior de la superficie.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-color-effect-shadow)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:289",
+            "shadow-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:127",
+            "shadow/md",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.0470588244497776,
+            "g": 0.0470588244497776,
+            "b": 0.0470588244497776,
+            "a": 0.10000000149011612
+          }
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:289",
+            "shadow-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:127",
+            "shadow/md",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.0470588244497776,
+            "g": 0.0470588244497776,
+            "b": 0.0470588244497776,
+            "a": 0.10000000149011612
+          }
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:289",
+            "shadow-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:127",
+            "shadow/md",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.0470588244497776,
+            "g": 0.0470588244497776,
+            "b": 0.0470588244497776,
+            "a": 0.10000000149011612
+          }
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:289",
+            "shadow-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:127",
+            "shadow/md",
+            "primitives"
+          ],
+          "value": {
+            "r": 0.0470588244497776,
+            "g": 0.0470588244497776,
+            "b": 0.0470588244497776,
+            "a": 0.10000000149011612
+          }
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:6",
+      "name": "snackbar/spacing/none",
+      "key": "cf3a4d8c557818caebd1358d57dca5f0167d36cd",
+      "scopes": [],
+      "description": "Padding cero en los grupos y desplazamiento horizontal de la sombra.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-none)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:217",
+            "spacing-none",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:153",
+            "spacing/0",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:217",
+            "spacing-none",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:153",
+            "spacing/0",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:217",
+            "spacing-none",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:153",
+            "spacing/0",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:217",
+            "spacing-none",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:153",
+            "spacing/0",
+            "primitives"
+          ],
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:7",
+      "name": "snackbar/spacing/sm",
+      "key": "6e99c5a11ff9001cd48fb84fd0e37149b7478626",
+      "scopes": [],
+      "description": "Padding de 8 px en borde final e inferior y arriba en inline.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-sm)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:8",
+      "name": "snackbar/spacing/lg",
+      "key": "cf1f30cde7aacbba74b547b4c375bb9358445196",
+      "scopes": [],
+      "description": "Padding de 16 px al inicio de la superficie.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-lg)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:255",
+            "spacing-lg",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:159",
+            "spacing/16",
+            "primitives"
+          ],
+          "value": 16
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:255",
+            "spacing-lg",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:159",
+            "spacing/16",
+            "primitives"
+          ],
+          "value": 16
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:255",
+            "spacing-lg",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:159",
+            "spacing/16",
+            "primitives"
+          ],
+          "value": 16
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:255",
+            "spacing-lg",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:159",
+            "spacing/16",
+            "primitives"
+          ],
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:9",
+      "name": "snackbar/spacing/md",
+      "key": "e09950d2a5ddc8a96a5926b8c51285033da11494",
+      "scopes": [],
+      "description": "Separación de 12 px entre contenido y controles en inline y dentro de Content. Padding superior de stacked.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-md)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:246",
+            "spacing-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:156",
+            "spacing/12",
+            "primitives"
+          ],
+          "value": 12
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:246",
+            "spacing-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:156",
+            "spacing/12",
+            "primitives"
+          ],
+          "value": 12
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:246",
+            "spacing-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:156",
+            "spacing/12",
+            "primitives"
+          ],
+          "value": 12
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:246",
+            "spacing-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:156",
+            "spacing/12",
+            "primitives"
+          ],
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:10",
+      "name": "snackbar/spacing/xs",
+      "key": "1d1d6fc5c4b81156909272192487713daea3b1dd",
+      "scopes": [],
+      "description": "Separación de 4 px entre acción y cierre y entre las filas de stacked.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-xs)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:253",
+            "spacing-xs",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:157",
+            "spacing/4",
+            "primitives"
+          ],
+          "value": 4
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:253",
+            "spacing-xs",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:157",
+            "spacing/4",
+            "primitives"
+          ],
+          "value": 4
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:253",
+            "spacing-xs",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:157",
+            "spacing/4",
+            "primitives"
+          ],
+          "value": 4
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:253",
+            "spacing-xs",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:157",
+            "spacing/4",
+            "primitives"
+          ],
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:11",
+      "name": "snackbar/radius/container",
+      "key": "3e6ff970ee755202906e36989c98d92baceace8e",
+      "scopes": [],
+      "description": "Radio exterior de 8 px de la superficie.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-radius-container)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:271",
+            "radius-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:113",
+            "radius/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:271",
+            "radius-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:113",
+            "radius/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:271",
+            "radius-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:113",
+            "radius/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:271",
+            "radius-md",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:113",
+            "radius/8",
+            "primitives"
+          ],
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:12",
+      "name": "snackbar/size/min-width",
+      "key": "bbee254d679670e9c380711f06c9a3e79c86d520",
+      "scopes": [],
+      "description": "Ancho mínimo de 320 px de referencia del Snackbar.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-min-width)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:288",
+            "size-320",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:141",
+            "size/320",
+            "primitives"
+          ],
+          "value": 320
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:288",
+            "size-320",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:141",
+            "size/320",
+            "primitives"
+          ],
+          "value": 320
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:288",
+            "size-320",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:141",
+            "size/320",
+            "primitives"
+          ],
+          "value": 320
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:288",
+            "size-320",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:141",
+            "size/320",
+            "primitives"
+          ],
+          "value": 320
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:13",
+      "name": "snackbar/size/max-width",
+      "key": "dbf0bb0f03c3e06ffc4e9533f0eb1b4fd50f5252",
+      "scopes": [],
+      "description": "Ancho máximo de 616 px de la superficie.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-max-width)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:245:195",
+            "size-616",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:245:194",
+            "size/616",
+            "primitives"
+          ],
+          "value": 616
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:245:195",
+            "size-616",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:245:194",
+            "size/616",
+            "primitives"
+          ],
+          "value": 616
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:245:195",
+            "size-616",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:245:194",
+            "size/616",
+            "primitives"
+          ],
+          "value": 616
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:245:195",
+            "size-616",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:245:194",
+            "size/616",
+            "primitives"
+          ],
+          "value": 616
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:14",
+      "name": "snackbar/size/icon",
+      "key": "de8f58799d28b8783631446cd8c64d3b29a38fae",
+      "scopes": [],
+      "description": "Lado de 20 px del indicador Phosphor opcional.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-icon)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:277",
+            "size-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:138",
+            "size/xl",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:277",
+            "size-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:138",
+            "size/xl",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:277",
+            "size-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:138",
+            "size/xl",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:277",
+            "size-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:138",
+            "size/xl",
+            "primitives"
+          ],
+          "value": 20
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:15",
+      "name": "snackbar/font/family",
+      "key": "425f680c0c2e44dcdaab85a445e8bb71a4cb271c",
+      "scopes": [],
+      "description": "Familia Manrope del mensaje.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-font-family)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:220",
+            "font-family-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:38",
+            "font-family/manrope",
+            "primitives"
+          ],
+          "value": "Manrope"
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:220",
+            "font-family-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:38",
+            "font-family/manrope",
+            "primitives"
+          ],
+          "value": "Manrope"
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:220",
+            "font-family-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:38",
+            "font-family/manrope",
+            "primitives"
+          ],
+          "value": "Manrope"
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:220",
+            "font-family-base",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:38",
+            "font-family/manrope",
+            "primitives"
+          ],
+          "value": "Manrope"
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:16",
+      "name": "snackbar/font/size",
+      "key": "3eb54840afe73cbcfcd45e1a8e2a0a18cd7b73bc",
+      "scopes": [],
+      "description": "Cuerpo de 14 px del mensaje.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-font-size)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:226",
+            "font-size-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:59",
+            "font-size/14",
+            "primitives"
+          ],
+          "value": 14
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:226",
+            "font-size-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:59",
+            "font-size/14",
+            "primitives"
+          ],
+          "value": 14
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:226",
+            "font-size-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:59",
+            "font-size/14",
+            "primitives"
+          ],
+          "value": 14
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:226",
+            "font-size-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:59",
+            "font-size/14",
+            "primitives"
+          ],
+          "value": 14
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:17",
+      "name": "snackbar/font/line-height",
+      "key": "41fba2324169f289b64e3d2ee4695e39c9544724",
+      "scopes": [],
+      "description": "Interlineado de 20 px del mensaje.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-font-line-height)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:235",
+            "font-line-height-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:48",
+            "font-line-height/20",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:235",
+            "font-line-height-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:48",
+            "font-line-height/20",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:235",
+            "font-line-height-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:48",
+            "font-line-height/20",
+            "primitives"
+          ],
+          "value": 20
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:235",
+            "font-line-height-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:48",
+            "font-line-height/20",
+            "primitives"
+          ],
+          "value": 20
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:18",
+      "name": "snackbar/font/regular",
+      "key": "259622493a9ae09dc4f0b76d9e6d056af9f9701d",
+      "scopes": [],
+      "description": "Peso Regular del mensaje.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-font-regular)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:221",
+            "font-weight-regular",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:69",
+            "font-weight/regular",
+            "primitives"
+          ],
+          "value": "Regular"
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:221",
+            "font-weight-regular",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:69",
+            "font-weight/regular",
+            "primitives"
+          ],
+          "value": "Regular"
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:221",
+            "font-weight-regular",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:69",
+            "font-weight/regular",
+            "primitives"
+          ],
+          "value": "Regular"
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:221",
+            "font-weight-regular",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:69",
+            "font-weight/regular",
+            "primitives"
+          ],
+          "value": "Regular"
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:19",
+      "name": "snackbar/font/tracking",
+      "key": "ade992f1e262b36818afa53b1a9b3958011f8f56",
+      "scopes": [],
+      "description": "Espaciado normal entre letras del mensaje.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-font-tracking)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:243",
+            "font-letter-spacing-normal",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:41",
+            "font-letter-spacing/normal",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:243",
+            "font-letter-spacing-normal",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:41",
+            "font-letter-spacing/normal",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:243",
+            "font-letter-spacing-normal",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:41",
+            "font-letter-spacing/normal",
+            "primitives"
+          ],
+          "value": 0
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:243",
+            "font-letter-spacing-normal",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:41",
+            "font-letter-spacing/normal",
+            "primitives"
+          ],
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:20",
+      "name": "snackbar/size/shadow-offset-y",
+      "key": "3c85fcc4b613e2a8f2c405736bf71c15696ba57a",
+      "scopes": [],
+      "description": "Desplazamiento vertical de 8 px de la sombra.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-shadow-offset-y)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:254",
+            "spacing-sm",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:158",
+            "spacing/8",
+            "primitives"
+          ],
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:21",
+      "name": "snackbar/size/shadow-blur",
+      "key": "3685c145373f32e1bd56e8f252ac1f6b16cda81f",
+      "scopes": [],
+      "description": "Desenfoque de 24 px de la sombra.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-shadow-blur)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:22",
+      "name": "snackbar/size/shadow-spread",
+      "key": "7ffad14e2c51f193840ee002371a754e363a301f",
+      "scopes": [],
+      "description": "Expansión de −2 px de la sombra.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-size-shadow-spread)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:291",
+            "spacing-negative-2",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:167",
+            "spacing/negative-2",
+            "primitives"
+          ],
+          "value": -2
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:291",
+            "spacing-negative-2",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:167",
+            "spacing/negative-2",
+            "primitives"
+          ],
+          "value": -2
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:291",
+            "spacing-negative-2",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:167",
+            "spacing/negative-2",
+            "primitives"
+          ],
+          "value": -2
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:291",
+            "spacing-negative-2",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:167",
+            "spacing/negative-2",
+            "primitives"
+          ],
+          "value": -2
+        }
+      ]
+    },
+    {
+      "id": "VariableID:1060:23",
+      "name": "snackbar/spacing/viewport-inset",
+      "key": "09ef2d65c47b9a58dd6fcd3e809623c13bc59270",
+      "scopes": [],
+      "description": "Separación de 24 px respecto al borde inferior de la ventana y a los lados cuando hay espacio.",
+      "codeSyntax": {
+        "WEB": "var(--snackbar-spacing-viewport-inset)"
+      },
+      "remote": false,
+      "collection": "component",
+      "chains": [
+        {
+          "mode": "Contable",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Administrativo",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Servicios",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        },
+        {
+          "mode": "Personas",
+          "sem": [
+            "VariableID:8:256",
+            "spacing-xl",
+            "semantic"
+          ],
+          "primitive": [
+            "VariableID:11:160",
+            "spacing/24",
+            "primitives"
+          ],
+          "value": 24
+        }
+      ]
+    }
+  ],
+  "unbound": [
+    "snackbar/spacing/viewport-inset"
+  ],
+  "instanceQA": {
+    "original": {
+      "Icon#1061:6": "43:227",
+      "Show dismiss#1061:12": true,
+      "Show icon#1061:3": false,
+      "Show action#1061:9": true,
+      "Message#1061:0": "Póliza P-0042 guardada como borrador.",
+      "layout": "inline"
+    },
+    "inline": {
+      "width": 320,
+      "height": 56,
+      "label": {
+        "width": 146,
+        "height": 40,
+        "maxLines": 2,
+        "characters": "Esta confirmación de ejemplo ocupa más de dos líneas cuando el aviso es estrecho y permite verificar el máximo visual del mensaje con los controles visibles.",
+        "truncate": "ENDING"
+      },
+      "vis": [
+        true,
+        false,
+        false
+      ]
+    },
+    "stacked": {
+      "width": 320,
+      "height": 96,
+      "preset": "Ver estado",
+      "action": "Reintentar",
+      "exposed": [
+        "Action"
+      ],
+      "vis": [
+        true,
+        true,
+        true
+      ],
+      "main": "1061:18"
+    },
+    "maxWidth": 616,
+    "minWidth": 320
+  },
+  "iconSwapQA": {
+    "before": [
+      {
+        "name": "Vector",
+        "variables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1060:4"
+            }
+          ]
+        },
+        "p": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:4"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "after": [
+      {
+        "name": "Vector",
+        "variables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1060:4"
+            }
+          ]
+        },
+        "p": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1060:4"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "width": 20,
+    "height": 20,
+    "weight": "Format=Outline, Weight=Fill",
+    "icon": "X"
+  },
+  "checks": {
+    "tokenAliasesByMode": 88,
+    "scopes": 22,
+    "surface": "OBSERVED_DARK_ON_LIGHT",
+    "darkAppSurface": "UNRESOLVED",
+    "variantGeometry": "EXACT",
+    "renderedVisual": "MATCHED_VARIANTS",
+    "pageOrder": "PASS",
+    "optionalPhosphorSwap": "PASS",
+    "onlyLocalOfficialAndPhosphor": "PASS"
+  }
+}

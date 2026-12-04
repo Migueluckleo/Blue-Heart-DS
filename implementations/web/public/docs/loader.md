@@ -103,7 +103,9 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [loader.contract.v1.0.0.md](../../../../specs/components/loader.contract.v1.0.0.md) · SHA-256 `b6bc0b64db1ebaefef508c2070add1d0f312d2e5b4cc20960b7d859b6bed0d55`.
-- [loader.usage.amendment.v1.0.1.md](../../../../specs/components/loader.usage.amendment.v1.0.1.md) · SHA-256 `ec3dbe238868278bace0c7afe9c2d638f0fd7e2183b565d65bf515f76230192a`.
+- [loader.usage.amendment.v1.0.1.md](../../../../specs/components/loader.usage.amendment.v1.0.1.md) · SHA-256 `1cb971c097f7291c52c300e02403cbb8165a2ea468d68381d55d9d25b1341a45`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

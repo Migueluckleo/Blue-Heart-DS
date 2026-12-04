@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "kind": "DELEGATED_COMPONENT_DATA",
+  "contract": "BUTTON-TEXT-INVERSE-001",
+  "version": "1.0.0",
+  "source": {
+    "fileKey": "M7R0yrVYgJYGKB7JvJMd1C",
+    "nodeId": "23:1070",
+    "evidence": "sources/figma-snapshots/button-text-inverse-2026-12-04/source.json"
+  },
+  "figma": {
+    "fileKey": "yZsIpXywybsPDytjolwcP4",
+    "id": "23:1070",
+    "k": "155b0600b88490f9a7cb99304ac0384db1a2d88d",
+    "page": "22:3",
+    "n": "Button/text",
+    "w": 440,
+    "h": 976,
+    "def": "23:959",
+    "description": "BUTTON-001 · Uso contextual v1.0.2. Acción local terciaria, como Restaurar filtros. Elige Primary si completa la tarea y Link si navega. Small sirve a acciones locales densas cuando el contexto permite distinguirlas. Conserva Label y Focus de teclado; no uses Focus como selección ni como hover. surface=inverse: solo sobre superficies oscuras (p. ej. Snackbar); la etiqueta y el anillo de foco toman el acento del producto (button/color/*/inverse-*). En superficies claras usa surface=default.",
+    "defs": {
+      "Label#23:190": {
+        "type": "TEXT",
+        "defaultValue": "Button"
+      },
+      "Show left icon#23:209": {
+        "type": "BOOLEAN",
+        "defaultValue": false
+      },
+      "Show right icon#23:228": {
+        "type": "BOOLEAN",
+        "defaultValue": false
+      },
+      "Left icon#23:247": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "23:684",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "46d251bb4099700c5852180f2370d265e5166432"
+          }
+        ]
+      },
+      "Right icon#23:266": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "23:684",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "46d251bb4099700c5852180f2370d265e5166432"
+          }
+        ]
+      },
+      "size": {
+        "type": "VARIANT",
+        "defaultValue": "large",
+        "variantOptions": [
+          "large",
+          "medium",
+          "small"
+        ]
+      },
+      "state": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "default",
+          "hover",
+          "pressed",
+          "focus",
+          "loading",
+          "disabled"
+        ]
+      },
+      "surface": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "inverse",
+          "default"
+        ]
+      }
+    }
+  },
+  "base": "specs/data/buttons.v1.0.0.json",
+  "tokens": "specs/tokens/button.text-inverse.v1.0.0.json",
+  "variants": [
+    {
+      "sourceNodeId": "2083:81",
+      "figmaNodeId": "1040:86",
+      "baseNodeId": "23:959",
+      "size": "large",
+      "state": "default",
+      "widthPx": 67,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:85",
+      "figmaNodeId": "1040:90",
+      "baseNodeId": "23:965",
+      "size": "medium",
+      "state": "default",
+      "widthPx": 60,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:89",
+      "figmaNodeId": "1040:94",
+      "baseNodeId": "23:971",
+      "size": "small",
+      "state": "default",
+      "widthPx": 52,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:93",
+      "figmaNodeId": "1040:98",
+      "baseNodeId": "23:977",
+      "size": "large",
+      "state": "hover",
+      "widthPx": 67,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": "button/color/bg/inverse-hover",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:97",
+      "figmaNodeId": "1040:102",
+      "baseNodeId": "23:983",
+      "size": "medium",
+      "state": "hover",
+      "widthPx": 60,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": "button/color/bg/inverse-hover",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:101",
+      "figmaNodeId": "1040:106",
+      "baseNodeId": "23:989",
+      "size": "small",
+      "state": "hover",
+      "widthPx": 52,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": "button/color/bg/inverse-hover",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:105",
+      "figmaNodeId": "1040:110",
+      "baseNodeId": "23:995",
+      "size": "large",
+      "state": "pressed",
+      "widthPx": 67,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": "button/color/bg/inverse-pressed",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:109",
+      "figmaNodeId": "1040:114",
+      "baseNodeId": "23:1001",
+      "size": "medium",
+      "state": "pressed",
+      "widthPx": 60,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": "button/color/bg/inverse-pressed",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:113",
+      "figmaNodeId": "1040:118",
+      "baseNodeId": "23:1007",
+      "size": "small",
+      "state": "pressed",
+      "widthPx": 52,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": "button/color/bg/inverse-pressed",
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:117",
+      "figmaNodeId": "1040:122",
+      "baseNodeId": "23:1013",
+      "size": "large",
+      "state": "focus",
+      "widthPx": 67,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": "button/color/stroke/inverse-focus"
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:122",
+      "figmaNodeId": "1040:127",
+      "baseNodeId": "23:1020",
+      "size": "medium",
+      "state": "focus",
+      "widthPx": 60,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": "button/color/stroke/inverse-focus"
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:127",
+      "figmaNodeId": "1040:132",
+      "baseNodeId": "23:1027",
+      "size": "small",
+      "state": "focus",
+      "widthPx": 52,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": "button/color/icon/inverse-brand",
+        "focus": "button/color/stroke/inverse-focus"
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:132",
+      "figmaNodeId": "1040:137",
+      "baseNodeId": "23:1034",
+      "size": "large",
+      "state": "loading",
+      "widthPx": 99,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": null,
+        "focus": null
+      },
+      "loader": {
+        "figmaNodeId": "23:628",
+        "variant": "size=medium, color=on-color"
+      }
+    },
+    {
+      "sourceNodeId": "2083:141",
+      "figmaNodeId": "1040:140",
+      "baseNodeId": "23:1040",
+      "size": "medium",
+      "state": "loading",
+      "widthPx": 88,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": null,
+        "focus": null
+      },
+      "loader": {
+        "figmaNodeId": "23:612",
+        "variant": "size=small, color=on-color"
+      }
+    },
+    {
+      "sourceNodeId": "2083:150",
+      "figmaNodeId": "1040:143",
+      "baseNodeId": "23:1046",
+      "size": "small",
+      "state": "loading",
+      "widthPx": 72,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-brand",
+        "icon": null,
+        "focus": null
+      },
+      "loader": {
+        "figmaNodeId": "23:596",
+        "variant": "size=extra-small, color=on-color"
+      }
+    },
+    {
+      "sourceNodeId": "2083:159",
+      "figmaNodeId": "1040:146",
+      "baseNodeId": "23:1052",
+      "size": "large",
+      "state": "disabled",
+      "widthPx": 67,
+      "heightPx": 48,
+      "fontSizePx": 16,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-disabled",
+        "icon": "button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:163",
+      "figmaNodeId": "1040:150",
+      "baseNodeId": "23:1058",
+      "size": "medium",
+      "state": "disabled",
+      "widthPx": 60,
+      "heightPx": 40,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-disabled",
+        "icon": "button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "loader": null
+    },
+    {
+      "sourceNodeId": "2083:167",
+      "figmaNodeId": "1040:154",
+      "baseNodeId": "23:1064",
+      "size": "small",
+      "state": "disabled",
+      "widthPx": 52,
+      "heightPx": 32,
+      "fontSizePx": 14,
+      "paints": {
+        "background": null,
+        "label": "button/color/text/inverse-disabled",
+        "icon": "button/color/icon/inverse-disabled",
+        "focus": null
+      },
+      "loader": null
+    }
+  ]
+}

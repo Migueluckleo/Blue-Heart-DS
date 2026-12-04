@@ -9,14 +9,25 @@ import { Loader } from '../src/components/loader.tsx';
 const render = (component, props) => renderToStaticMarkup(createElement(component, props));
 const read = async name => JSON.parse(await readFile(new URL(`../src/generated/${name}.json`, import.meta.url), 'utf8'));
 
-test('the delegated matrices expose 90 Button recipes and 24 Loader variants', async () => {
+test('the delegated matrices expose 90 base and 18 inverse Button recipes and 24 Loader variants', async () => {
   const buttons = Object.values(await read('buttons-recipes'));
   const loader = Object.values(await read('loader-recipes'));
-  assert.equal(buttons.length, 90);
+  assert.equal(buttons.length, 108);
   assert.equal(loader.length, 24);
   const ids = new Set(loader.map(row => row.id));
-  assert.equal(buttons.filter(row => row.loader && ids.has(row.loader)).length, 15);
-  assert.equal(buttons.filter(row => row.icons.length === 2).length, 75);
+  assert.equal(buttons.filter(row => row.loader && ids.has(row.loader)).length, 18);
+  assert.equal(buttons.filter(row => row.icons.length === 2).length, 90);
+});
+
+test('Text Inverse uses component colors and the on-color Loader', async () => {
+  const recipes = await read('buttons-recipes');
+  assert.equal(recipes['text/large/focus/inverse'].focus.strokes, '--button-color-stroke-inverse-focus');
+  assert.equal(recipes['text/medium/pressed/inverse'].root.fills, '--button-color-bg-inverse-pressed');
+  const loading = render(Button, {variant:'text', surface:'inverse', size:'small', loading:true, showLeftIcon:true});
+  assert.match(loading, /aria-busy="true"/);
+  assert.match(loading, /data-blueheart="loader" data-size="extra-small" data-color="on-color"/);
+  assert.match(loading, /var\(--button-color-text-inverse-brand\)/);
+  assert.match(render(Button, {variant:'primary', surface:'inverse'}), /data-surface="default"/);
 });
 
 test('busy Button exposes the shared Loader and native link semantics only when active', () => {

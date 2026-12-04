@@ -196,11 +196,12 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [dropdown-menu.contract.v1.0.0.md](../../../../specs/components/dropdown-menu.contract.v1.0.0.md) · SHA-256 `829e36cc2dd2c048bb3d7289b9d2243675d3618de25a3867e240754978caac58`.
-- [dropdown-menu.search.amendment.v1.0.0.md](../../../../specs/components/dropdown-menu.search.amendment.v1.0.0.md) · SHA-256 `54cff39539cd9cd14f019d489e4b8c13a8a36faee73dd5acf9185c62edb3e722`.
-- [dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) · SHA-256 `63ddeab29c441760b64ebbdad1517fc683971c2b7bda1ad81dfd80338293ca18`.
-- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `5523f57bfd8ea56fc98cb79bd6afb257a89010935eba879bf94d112f7bcc150b`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `0981d971c7e675b226c79a31f7f64b4ed434c7133d5af86ad347a1f11177bda9`.
-- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `b297a1444e4ffcb17456d8ebcbba6bcb58b8349dad25038010b852b724ab39c0`.
+- [dropdown-menu.search.amendment.v1.0.0.md](../../../../specs/components/dropdown-menu.search.amendment.v1.0.0.md) · SHA-256 `05626f0a0405980ad278808565061f3ac8040edcf54b5dd33d328957898c2ae5`.
+- [dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) · SHA-256 `4cda4e7343e10db727a9b85c2bda681895a9e58a651a33414e3e86e1137bf2af`.
+- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

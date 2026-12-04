@@ -163,9 +163,9 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [tabs.contract.v1.0.0.md](../../../../specs/components/tabs.contract.v1.0.0.md) · SHA-256 `42ab0a5ee515dcb6b2230ef3b9b9f91278c01eb538e855b16f528b154114670b`.
-- [tabs.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/tabs.contextual-usage.amendment.v1.0.0.md) · SHA-256 `927fb6232d5211817043ca7b8b68565875abf5752a43598007535d8f35bad229`.
-- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `b297a1444e4ffcb17456d8ebcbba6bcb58b8349dad25038010b852b724ab39c0`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [tabs.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/tabs.contextual-usage.amendment.v1.0.0.md) · SHA-256 `60340475449b83069a584f85a378283335e55b35417d64bd72f4d078b44824e4`.
+- [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: DROPDOWN-MENU-001
 amendment_id: DROPDOWN-MENU-CONTEXTUAL-USAGE-001
 name: Dropdown menu · Uso contextual
-type: component-amendment
+type: amendment
 version: 1.0.1
 status: APPROVED
 last_updated: 2026-11-19
@@ -16,6 +16,7 @@ related_components: [INPUT-001, DROPDOWN-ITEM-001, SEARCH-001]
 pattern_ids: [FORM-CAPTURE-SELECT-001, DEPENDENT-FIELDS-001, FILTER-CAPTURE-SELECT-001, FIELD-VALIDATION-001]
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: DROPDOWN-MENU-001
 ---
 
 # Dropdown menu · Guía contextual

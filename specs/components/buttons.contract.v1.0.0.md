@@ -28,10 +28,12 @@ Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-1
 
 ## Cobertura y comportamiento
 
-- Cinco sets de 18 variantes, tres tamaños (48, 40, 32 px) y seis estados observados. Conserva HUG horizontal, radio, padding, tipografía, subrayado Link, iconos y foco exterior observados. Conserva las reacciones por ID y tamaño, incluida la transición Secondary focus a hover del mismo tamaño.
+- Cinco sets con 90 variantes base, tres tamaños (48, 40, 32 px) y seis estados observados. El [set Text admite 18 variantes Inverse](button.text-inverse.amendment.v1.0.0.md), para un total de 108 en la familia. Conserva HUG horizontal, radio, padding, tipografía, subrayado Link, iconos y foco exterior observados. Conserva las reacciones por ID y tamaño, incluida la transición Secondary focus a hover del mismo tamaño.
 - Label editable; dos iconos opcionales independientes apagados por defecto. Usa la instancia remota PlusCircle Outline/Light y mantiene el swap y el color del vector por receta. Phosphor es la fuente autorizada. Loading sustituye iconos por [Loader](loader.contract.v1.0.0.md) con color y tamaño según receta. El set expone propiedades acotadas y no necesita Slot arbitrario.
 - Web usa botón nativo para acciones y enlace con href para navegación. La carga bloquea activaciones y anuncia `aria-busy`; la caja reserva el ancho normal durante la operación. Disabled bloquea la acción. El anfitrión explica el motivo, conecta la acción, gestiona confirmaciones y aporta el contexto de error. El ejemplo usa estado local.
 - El foco es visible en teclado y se conserva durante la interacción aplicable. Las alturas fuente se conservan. Una pantalla puede necesitar ampliar su área táctil según contexto. La geometría fuente no acredita conformidad WCAG.
+
+La [guía contextual aprobada v1.0.3](buttons.contextual-usage.amendment.v1.0.3.md) y los [patrones de acciones v1.0.1](../patterns/buttons.actions.amendment.v1.0.1.md) gobiernan intención, superficie, tamaños, iconos y teclado, incluida Text Inverse.
 
 ## Guía semántica normativa
 
@@ -43,7 +45,7 @@ Haz «Guardar cambios» como primary, con una alternativa secondary como «Cance
 
 ## Aceptación
 
-Verificar 90 combinaciones, propiedades, 150 instancias oficiales de icono, 15 composiciones loading, variables remapeadas, foco y reacciones por variante. Probar interacción web de forma independiente.
+Verificar las 90 combinaciones base, sus propiedades, 150 instancias oficiales de icono, 15 composiciones loading, variables remapeadas, foco y reacciones por variante. Cotejar también las 18 de [Text Inverse](button.text-inverse.amendment.v1.0.0.md) con sus criterios de aceptación. Probar interacción web de forma independiente.
 
 ## Implementación y QA
 

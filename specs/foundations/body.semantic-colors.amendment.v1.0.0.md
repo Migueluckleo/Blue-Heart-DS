@@ -2,17 +2,21 @@
 contract_schema: sdd-project/0.2
 contract_id: FOUNDATIONS-BODY-SEMANTIC-COLORS-001
 name: Body · Colores semánticos por propiedad
-type: tokens
+type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0
 amends: FOUNDATIONS-BODY-001
 target_file_key: yZsIpXywybsPDytjolwcP4
+slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
 source_data_ref: specs/tokens/body.semantic-colors.v1.0.0.json
 source_data_digest_sha256: 0ea0106dd8f55cb826ebdc83f4243d6828edc56207480759145edcedd2a68490
 data_refs: [specs/tokens/body.semantic-colors.v1.0.0.json, specs/tokens/visibility.body-only.correction.json]
 dependencies: [FOUNDATIONS-BODY-001, FOUNDATIONS-BLUEHEART-VARIABLES-001, FOUNDATIONS-TOKEN-VISIBILITY-001]
+amendment_id: FOUNDATIONS-BODY-SEMANTIC-COLORS-001
+base_contract_id: FOUNDATIONS-BODY-001
+applies_to: ["FOUNDATIONS-BODY-001"]
 ---
 
 # Body · Colores semánticos por propiedad

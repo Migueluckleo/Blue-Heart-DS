@@ -16,6 +16,9 @@ source_data_ref: specs/tokens/chat-document-viewer.v1.0.0.json
 source_data_digest_sha256: 5d3792222fde1e9f92b5bace9ad55021c3fc747e9abd45d869e3a68ce576bde4
 data_refs: [specs/tokens/chat-document-viewer.v1.0.0.json]
 dependencies: [CHAT-DOCUMENT-VIEWER-001, BUTTON-001, ICON-BUTTON-001]
+amendment_id: CHAT-DOCUMENT-VIEWER-001-ACTIONS
+base_contract_id: CHAT-DOCUMENT-VIEWER-001
+applies_to: ["CHAT-DOCUMENT-VIEWER-001"]
 ---
 
 # Chat Document Viewer · Slot de acciones y controles Ghost

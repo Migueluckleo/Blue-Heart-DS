@@ -1,0 +1,4338 @@
+{
+  "date": "2026-12-04",
+  "fileKey": "yZsIpXywybsPDytjolwcP4",
+  "result": "PASS",
+  "checks": {
+    "inverseVariants": 18,
+    "defaultVariantsPreserved": 18,
+    "componentVariables": 7,
+    "modeAliases": 28,
+    "loaderInstancesOnColor": 3,
+    "phosphorOnlyRemote": true,
+    "approvedContextualDescriptionRestored": true
+  },
+  "set": {
+    "id": "23:1070",
+    "k": "155b0600b88490f9a7cb99304ac0384db1a2d88d",
+    "page": "22:3",
+    "n": "Button/text",
+    "w": 440,
+    "h": 976,
+    "def": "23:959",
+    "description": "BUTTON-001 · Uso contextual v1.0.2. Acción local terciaria, como Restaurar filtros. Elige Primary si completa la tarea y Link si navega. Small sirve a acciones locales densas cuando el contexto permite distinguirlas. Conserva Label y Focus de teclado; no uses Focus como selección ni como hover. surface=inverse: solo sobre superficies oscuras (p. ej. Snackbar); la etiqueta y el anillo de foco toman el acento del producto (button/color/*/inverse-*). En superficies claras usa surface=default.",
+    "defs": {
+      "Label#23:190": {
+        "type": "TEXT",
+        "defaultValue": "Button"
+      },
+      "Show left icon#23:209": {
+        "type": "BOOLEAN",
+        "defaultValue": false
+      },
+      "Show right icon#23:228": {
+        "type": "BOOLEAN",
+        "defaultValue": false
+      },
+      "Left icon#23:247": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "23:684",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "46d251bb4099700c5852180f2370d265e5166432"
+          }
+        ]
+      },
+      "Right icon#23:266": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "23:684",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "46d251bb4099700c5852180f2370d265e5166432"
+          }
+        ]
+      },
+      "size": {
+        "type": "VARIANT",
+        "defaultValue": "large",
+        "variantOptions": [
+          "large",
+          "medium",
+          "small"
+        ]
+      },
+      "state": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "default",
+          "hover",
+          "pressed",
+          "focus",
+          "loading",
+          "disabled"
+        ]
+      },
+      "surface": {
+        "type": "VARIANT",
+        "defaultValue": "default",
+        "variantOptions": [
+          "inverse",
+          "default"
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "1040:86",
+      "n": "size=large, state=default, surface=inverse",
+      "x": 24,
+      "y": 524,
+      "w": 67,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=default, surface=inverse",
+          "COMPONENT",
+          "1040:86",
+          "23:1070",
+          true,
+          67,
+          48,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:87",
+          "1040:86",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:87;8899:53829",
+          "1040:87",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:88",
+          "1040:86",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:89",
+          "1040:86",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:89;8899:53829",
+          "1040:89",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:90",
+      "n": "size=medium, state=default, surface=inverse",
+      "x": 184,
+      "y": 524,
+      "w": 60,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=default, surface=inverse",
+          "COMPONENT",
+          "1040:90",
+          "23:1070",
+          true,
+          60,
+          40,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:91",
+          "1040:90",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:91;8899:53829",
+          "1040:91",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:92",
+          "1040:90",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:93",
+          "1040:90",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:93;8899:53829",
+          "1040:93",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:94",
+      "n": "size=small, state=default, surface=inverse",
+      "x": 344,
+      "y": 524,
+      "w": 52,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=default, surface=inverse",
+          "COMPONENT",
+          "1040:94",
+          "23:1070",
+          true,
+          52,
+          32,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:95",
+          "1040:94",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:95;8899:53829",
+          "1040:95",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:96",
+          "1040:94",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:97",
+          "1040:94",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:97;8899:53829",
+          "1040:97",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:98",
+      "n": "size=large, state=hover, surface=inverse",
+      "x": 24,
+      "y": 600,
+      "w": 67,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=hover, surface=inverse",
+          "COMPONENT",
+          "1040:98",
+          "23:1070",
+          true,
+          67,
+          48,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:73",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:99",
+          "1040:98",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:99;8899:53829",
+          "1040:99",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:100",
+          "1040:98",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:101",
+          "1040:98",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:101;8899:53829",
+          "1040:101",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:102",
+      "n": "size=medium, state=hover, surface=inverse",
+      "x": 184,
+      "y": 600,
+      "w": 60,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=hover, surface=inverse",
+          "COMPONENT",
+          "1040:102",
+          "23:1070",
+          true,
+          60,
+          40,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:73",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:103",
+          "1040:102",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:103;8899:53829",
+          "1040:103",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:104",
+          "1040:102",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:105",
+          "1040:102",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:105;8899:53829",
+          "1040:105",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:106",
+      "n": "size=small, state=hover, surface=inverse",
+      "x": 344,
+      "y": 600,
+      "w": 52,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=hover, surface=inverse",
+          "COMPONENT",
+          "1040:106",
+          "23:1070",
+          true,
+          52,
+          32,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:73",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:107",
+          "1040:106",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:107;8899:53829",
+          "1040:107",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:108",
+          "1040:106",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:109",
+          "1040:106",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:109;8899:53829",
+          "1040:109",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:110",
+      "n": "size=large, state=pressed, surface=inverse",
+      "x": 24,
+      "y": 676,
+      "w": 67,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=pressed, surface=inverse",
+          "COMPONENT",
+          "1040:110",
+          "23:1070",
+          true,
+          67,
+          48,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:74",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:111",
+          "1040:110",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:111;8899:53829",
+          "1040:111",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:112",
+          "1040:110",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:113",
+          "1040:110",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:113;8899:53829",
+          "1040:113",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:114",
+      "n": "size=medium, state=pressed, surface=inverse",
+      "x": 184,
+      "y": 676,
+      "w": 60,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=pressed, surface=inverse",
+          "COMPONENT",
+          "1040:114",
+          "23:1070",
+          true,
+          60,
+          40,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:74",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:115",
+          "1040:114",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:115;8899:53829",
+          "1040:115",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:116",
+          "1040:114",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:117",
+          "1040:114",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:117;8899:53829",
+          "1040:117",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:118",
+      "n": "size=small, state=pressed, surface=inverse",
+      "x": 344,
+      "y": 676,
+      "w": 52,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=pressed, surface=inverse",
+          "COMPONENT",
+          "1040:118",
+          "23:1070",
+          true,
+          52,
+          32,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:74",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:119",
+          "1040:118",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:119;8899:53829",
+          "1040:119",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:120",
+          "1040:118",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:121",
+          "1040:118",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:121;8899:53829",
+          "1040:121",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:122",
+      "n": "size=large, state=focus, surface=inverse",
+      "x": 24,
+      "y": 752,
+      "w": 67,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=focus, surface=inverse",
+          "COMPONENT",
+          "1040:122",
+          "23:1070",
+          true,
+          67,
+          48,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:123",
+          "1040:122",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:123;8899:53829",
+          "1040:123",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:124",
+          "1040:122",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:125",
+          "1040:122",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:125;8899:53829",
+          "1040:125",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Focus ring",
+          "FRAME",
+          "1040:126",
+          "1040:122",
+          true,
+          75,
+          56,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:75",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          [
+            12,
+            2,
+            "INSIDE"
+          ]
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:127",
+      "n": "size=medium, state=focus, surface=inverse",
+      "x": 184,
+      "y": 752,
+      "w": 60,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=focus, surface=inverse",
+          "COMPONENT",
+          "1040:127",
+          "23:1070",
+          true,
+          60,
+          40,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:128",
+          "1040:127",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:128;8899:53829",
+          "1040:128",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:129",
+          "1040:127",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:130",
+          "1040:127",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:130;8899:53829",
+          "1040:130",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Focus ring",
+          "FRAME",
+          "1040:131",
+          "1040:127",
+          true,
+          68,
+          48,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:75",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          [
+            12,
+            2,
+            "INSIDE"
+          ]
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:132",
+      "n": "size=small, state=focus, surface=inverse",
+      "x": 344,
+      "y": 752,
+      "w": 52,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=focus, surface=inverse",
+          "COMPONENT",
+          "1040:132",
+          "23:1070",
+          true,
+          52,
+          32,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:133",
+          "1040:132",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:133;8899:53829",
+          "1040:133",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:134",
+          "1040:132",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:135",
+          "1040:132",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:135;8899:53829",
+          "1040:135",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:71",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Focus ring",
+          "FRAME",
+          "1040:136",
+          "1040:132",
+          true,
+          60,
+          40,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:75",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          [
+            12,
+            2,
+            "INSIDE"
+          ]
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:137",
+      "n": "size=large, state=loading, surface=inverse",
+      "x": 24,
+      "y": 828,
+      "w": 99,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=loading, surface=inverse",
+          "COMPONENT",
+          "1040:137",
+          "23:1070",
+          true,
+          99,
+          48,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Loader",
+          "INSTANCE",
+          "1040:138",
+          "1040:137",
+          true,
+          24,
+          24,
+          [],
+          [],
+          null,
+          [
+            "23:628",
+            "Loader",
+            "size=medium, color=on-color",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Spinner",
+          "INSTANCE",
+          "I1040:138;23:629",
+          "1040:138",
+          true,
+          24,
+          24,
+          [],
+          [],
+          null,
+          [
+            "23:196",
+            "__Loader/Frames/medium",
+            "frame=1",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Track",
+          "ELLIPSE",
+          "I1040:138;23:629;23:197",
+          "I1040:138;23:629",
+          true,
+          24,
+          24,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Arc",
+          "ELLIPSE",
+          "I1040:138;23:629;23:198",
+          "I1040:138;23:629",
+          true,
+          24,
+          24,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:139",
+          "1040:137",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:140",
+      "n": "size=medium, state=loading, surface=inverse",
+      "x": 184,
+      "y": 828,
+      "w": 88,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=loading, surface=inverse",
+          "COMPONENT",
+          "1040:140",
+          "23:1070",
+          true,
+          88,
+          40,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Loader",
+          "INSTANCE",
+          "1040:141",
+          "1040:140",
+          true,
+          20,
+          20,
+          [],
+          [],
+          null,
+          [
+            "23:612",
+            "Loader",
+            "size=small, color=on-color",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Spinner",
+          "INSTANCE",
+          "I1040:141;23:613",
+          "1040:141",
+          true,
+          20,
+          20,
+          [],
+          [],
+          null,
+          [
+            "23:99",
+            "__Loader/Frames/small",
+            "frame=1",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Track",
+          "ELLIPSE",
+          "I1040:141;23:613;23:100",
+          "I1040:141;23:613",
+          true,
+          20,
+          20,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Arc",
+          "ELLIPSE",
+          "I1040:141;23:613;23:101",
+          "I1040:141;23:613",
+          true,
+          20,
+          20,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:142",
+          "1040:140",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:143",
+      "n": "size=small, state=loading, surface=inverse",
+      "x": 344,
+      "y": 828,
+      "w": 72,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=loading, surface=inverse",
+          "COMPONENT",
+          "1040:143",
+          "23:1070",
+          true,
+          72,
+          32,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Loader",
+          "INSTANCE",
+          "1040:144",
+          "1040:143",
+          true,
+          16,
+          16,
+          [],
+          [],
+          null,
+          [
+            "23:596",
+            "Loader",
+            "size=extra-small, color=on-color",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Spinner",
+          "INSTANCE",
+          "I1040:144;23:597",
+          "1040:144",
+          true,
+          16,
+          16,
+          [],
+          [],
+          null,
+          [
+            "23:2",
+            "__Loader/Frames/extra-small",
+            "frame=1",
+            false
+          ],
+          null,
+          null
+        ],
+        [
+          "Track",
+          "ELLIPSE",
+          "I1040:144;23:597;23:3",
+          "I1040:144;23:597",
+          true,
+          16,
+          16,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Arc",
+          "ELLIPSE",
+          "I1040:144;23:597;23:4",
+          "I1040:144;23:597",
+          true,
+          16,
+          16,
+          [],
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:8:538",
+              null
+            ]
+          ],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:145",
+          "1040:143",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:72",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:146",
+      "n": "size=large, state=disabled, surface=inverse",
+      "x": 24,
+      "y": 904,
+      "w": 67,
+      "h": 48,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=large, state=disabled, surface=inverse",
+          "COMPONENT",
+          "1040:146",
+          "23:1070",
+          true,
+          67,
+          48,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:147",
+          "1040:146",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:147;8899:53829",
+          "1040:147",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:148",
+          "1040:146",
+          true,
+          51,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:77",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            16,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:149",
+          "1040:146",
+          false,
+          24,
+          24,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:149;8899:53829",
+          "1040:149",
+          true,
+          19.125003814697266,
+          19.125003814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:150",
+      "n": "size=medium, state=disabled, surface=inverse",
+      "x": 184,
+      "y": 904,
+      "w": 60,
+      "h": 40,
+      "g": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=medium, state=disabled, surface=inverse",
+          "COMPONENT",
+          "1040:150",
+          "23:1070",
+          true,
+          60,
+          40,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:151",
+          "1040:150",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:151;8899:53829",
+          "1040:151",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:152",
+          "1040:150",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:77",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:153",
+          "1040:150",
+          false,
+          20,
+          20,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:153;8899:53829",
+          "1040:153",
+          true,
+          15.937503814697266,
+          15.937503814697266,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    },
+    {
+      "id": "1040:154",
+      "n": "size=small, state=disabled, surface=inverse",
+      "x": 344,
+      "y": 904,
+      "w": 52,
+      "h": 32,
+      "g": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        "HUG",
+        "FIXED"
+      ],
+      "p": [
+        [
+          "size=small, state=disabled, surface=inverse",
+          "COMPONENT",
+          "1040:154",
+          "23:1070",
+          true,
+          52,
+          32,
+          [],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Left icon",
+          "INSTANCE",
+          "1040:155",
+          "1040:154",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show left icon#23:209",
+            "mainComponent": "Left icon#23:247"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:155;8899:53829",
+          "1040:155",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Label",
+          "TEXT",
+          "1040:156",
+          "1040:154",
+          true,
+          44,
+          20,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:77",
+              null
+            ]
+          ],
+          [],
+          {
+            "characters": "Label#23:190"
+          },
+          null,
+          [
+            "Button",
+            "",
+            14,
+            {
+              "family": "Manrope",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "NONE"
+          ],
+          null
+        ],
+        [
+          "Right icon",
+          "INSTANCE",
+          "1040:157",
+          "1040:154",
+          false,
+          16,
+          16,
+          [
+            [
+              "SOLID",
+              false,
+              1,
+              null,
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            ]
+          ],
+          [],
+          {
+            "visible": "Show right icon#23:228",
+            "mainComponent": "Right icon#23:266"
+          },
+          [
+            "23:684",
+            "PlusCircle",
+            "Format=Outline, Weight=Light",
+            true
+          ],
+          null,
+          null
+        ],
+        [
+          "Vector",
+          "VECTOR",
+          "I1040:157;8899:53829",
+          "1040:157",
+          true,
+          12.75000286102295,
+          12.75000286102295,
+          [
+            [
+              "SOLID",
+              true,
+              1,
+              "VariableID:1040:76",
+              null
+            ]
+          ],
+          [],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "r": []
+    }
+  ],
+  "variables": [
+    [
+      "VariableID:1040:71",
+      "button/color/icon/inverse-brand",
+      "VariableCollectionId:6:22",
+      "bdb98ea580db32c9a14e28f1dae19796b5e2ea3a",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-icon-inverse-brand)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:178"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:188"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:202"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:207"
+        }
+      }
+    ],
+    [
+      "VariableID:8:178",
+      "brand-accent",
+      "VariableCollectionId:6:21",
+      "403661aff79d4abf0118612e85324abcf124b1c1",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--brand-accent)"
+      },
+      "Alias semántico normalizado a blue-200. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:18"
+        }
+      }
+    ],
+    [
+      "VariableID:11:18",
+      "blue/200",
+      "VariableCollectionId:10:2",
+      "c48fa315538fb0db07ff6aeac63fbc113d355064",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-blue-200)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.7490196228027344,
+          "g": 0.8078431487083435,
+          "b": 0.9960784316062927,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:8:188",
+      "brand-administrativo-accent",
+      "VariableCollectionId:6:21",
+      "f7a9400f140284d8d278db24eb6b6c0bf1fd3e8d",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--brand-administrativo-accent)"
+      },
+      "Alias semántico normalizado a green-200. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:73"
+        }
+      }
+    ],
+    [
+      "VariableID:11:73",
+      "green/200",
+      "VariableCollectionId:10:2",
+      "2730441948ccd06e363587b9204706de83cc3442",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-green-200)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.5764706134796143,
+          "g": 0.8274509906768799,
+          "b": 0.7490196228027344,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:8:202",
+      "brand-servicios-accent",
+      "VariableCollectionId:6:21",
+      "4ad94d0303eca1cb27e35bc6ddf0dfdd62303ff5",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--brand-servicios-accent)"
+      },
+      "Alias semántico normalizado a orange-200. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:92"
+        }
+      }
+    ],
+    [
+      "VariableID:11:92",
+      "orange/200",
+      "VariableCollectionId:10:2",
+      "fd59d26f15e638d8822555aba50e7bd49793f10a",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-orange-200)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 1,
+          "g": 0.8470588326454163,
+          "b": 0.7843137383460999,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:8:207",
+      "brand-personas-accent",
+      "VariableCollectionId:6:21",
+      "2061e3ac665595eaed9183622d4198e71fa47c78",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--brand-personas-accent)"
+      },
+      "Alias semántico normalizado a purple-200. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:101"
+        }
+      }
+    ],
+    [
+      "VariableID:11:101",
+      "purple/200",
+      "VariableCollectionId:10:2",
+      "fd33d6a0373dd0750960b08797970e08c480dd98",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-purple-200)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.8784313797950745,
+          "g": 0.7921568751335144,
+          "b": 0.9882352948188782,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:1040:72",
+      "button/color/text/inverse-brand",
+      "VariableCollectionId:6:22",
+      "905e3a2b7ee7fd2aa347b3525ce0e911568cb1a7",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-text-inverse-brand)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:178"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:188"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:202"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:207"
+        }
+      }
+    ],
+    [
+      "VariableID:1040:73",
+      "button/color/bg/inverse-hover",
+      "VariableCollectionId:6:22",
+      "f4c4e3e4fce82d20db79e697cec5167ed20470ce",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-bg-inverse-hover)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:198"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:198"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:198"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:198"
+        }
+      }
+    ],
+    [
+      "VariableID:8:198",
+      "neutral-intense",
+      "VariableCollectionId:6:21",
+      "43c2bf1c62a249e563c741a89da3afad35c4abfd",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--neutral-intense)"
+      },
+      "Alias semántico normalizado a neutral-700. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:83"
+        }
+      }
+    ],
+    [
+      "VariableID:11:83",
+      "neutral/700",
+      "VariableCollectionId:10:2",
+      "c20b35b6d123c7615ecd0df6749f14dcaf07de6e",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-neutral-700)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.20000000298023224,
+          "g": 0.2549019753932953,
+          "b": 0.3333333432674408,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:1040:74",
+      "button/color/bg/inverse-pressed",
+      "VariableCollectionId:6:22",
+      "c59c746963b4e967d815218d47c261eb3ef94c9a",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-bg-inverse-pressed)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:197"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:197"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:197"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:197"
+        }
+      }
+    ],
+    [
+      "VariableID:8:197",
+      "neutral-strong",
+      "VariableCollectionId:6:21",
+      "30711b230a00a5d6fb53b3aa17a8e9de670cc5bc",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--neutral-strong)"
+      },
+      "Alias semántico normalizado a neutral-600. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:82"
+        }
+      }
+    ],
+    [
+      "VariableID:11:82",
+      "neutral/600",
+      "VariableCollectionId:10:2",
+      "9037e4711a7eab37b794a45fbedd87d82795faec",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-neutral-600)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.27843138575553894,
+          "g": 0.3333333432674408,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:1040:75",
+      "button/color/stroke/inverse-focus",
+      "VariableCollectionId:6:22",
+      "1e53d351c34c709a00be8fd38a4dbd3da687c91c",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-stroke-inverse-focus)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:178"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:188"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:202"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:207"
+        }
+      }
+    ],
+    [
+      "VariableID:1040:76",
+      "button/color/icon/inverse-disabled",
+      "VariableCollectionId:6:22",
+      "39b7736dbb34bab6c467ab1619879c1f90c6085e",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-icon-inverse-disabled)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        }
+      }
+    ],
+    [
+      "VariableID:8:196",
+      "neutral-medium",
+      "VariableCollectionId:6:21",
+      "5c3bc25c564af22e6829a6b09a079f9c3db31b13",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--neutral-medium)"
+      },
+      "Alias semántico normalizado a neutral-500. Sin scopes de aplicación.",
+      false,
+      false,
+      {
+        "6:19": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:11:89"
+        }
+      }
+    ],
+    [
+      "VariableID:11:89",
+      "neutral/500",
+      "VariableCollectionId:10:2",
+      "0fd4de8ec73bc9361a1b5f6cad3759d7c35a267d",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--primitive-neutral-500)"
+      },
+      "Primitiva normalizada; valor y tipo preservados del inventario de origen.",
+      false,
+      false,
+      {
+        "10:0": {
+          "r": 0.3921568691730499,
+          "g": 0.45490196347236633,
+          "b": 0.545098066329956,
+          "a": 1
+        }
+      }
+    ],
+    [
+      "VariableID:1040:77",
+      "button/color/text/inverse-disabled",
+      "VariableCollectionId:6:22",
+      "52f22fdf2daa81f1eea842977030aca6f0b9e5d7",
+      [],
+      "COLOR",
+      {
+        "WEB": "var(--button-color-text-inverse-disabled)"
+      },
+      "",
+      false,
+      false,
+      {
+        "6:20": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:21": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:22": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        },
+        "6:23": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8:196"
+        }
+      }
+    ]
+  ],
+  "defaultRows": [
+    [
+      "23:959",
+      "size=large, state=default, surface=default",
+      24,
+      24,
+      67,
+      48,
+      [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "23:977",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "23:977",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ]
+    ],
+    [
+      "23:965",
+      "size=medium, state=default, surface=default",
+      184,
+      24,
+      60,
+      40,
+      [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "23:983",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "23:983",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ]
+    ],
+    [
+      "23:971",
+      "size=small, state=default, surface=default",
+      344,
+      24,
+      52,
+      32,
+      [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "23:989",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "23:989",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ]
+    ],
+    [
+      "23:977",
+      "size=large, state=hover, surface=default",
+      24,
+      100,
+      67,
+      48,
+      []
+    ],
+    [
+      "23:983",
+      "size=medium, state=hover, surface=default",
+      184,
+      100,
+      60,
+      40,
+      []
+    ],
+    [
+      "23:989",
+      "size=small, state=hover, surface=default",
+      344,
+      100,
+      52,
+      32,
+      []
+    ],
+    [
+      "23:995",
+      "size=large, state=pressed, surface=default",
+      24,
+      176,
+      67,
+      48,
+      []
+    ],
+    [
+      "23:1001",
+      "size=medium, state=pressed, surface=default",
+      184,
+      176,
+      60,
+      40,
+      []
+    ],
+    [
+      "23:1007",
+      "size=small, state=pressed, surface=default",
+      344,
+      176,
+      52,
+      32,
+      []
+    ],
+    [
+      "23:1013",
+      "size=large, state=focus, surface=default",
+      24,
+      252,
+      67,
+      48,
+      []
+    ],
+    [
+      "23:1020",
+      "size=medium, state=focus, surface=default",
+      184,
+      252,
+      60,
+      40,
+      []
+    ],
+    [
+      "23:1027",
+      "size=small, state=focus, surface=default",
+      344,
+      252,
+      52,
+      32,
+      []
+    ],
+    [
+      "23:1034",
+      "size=large, state=loading, surface=default",
+      24,
+      328,
+      99,
+      48,
+      []
+    ],
+    [
+      "23:1040",
+      "size=medium, state=loading, surface=default",
+      184,
+      328,
+      88,
+      40,
+      []
+    ],
+    [
+      "23:1046",
+      "size=small, state=loading, surface=default",
+      344,
+      328,
+      72,
+      32,
+      []
+    ],
+    [
+      "23:1052",
+      "size=large, state=disabled, surface=default",
+      24,
+      404,
+      67,
+      48,
+      []
+    ],
+    [
+      "23:1058",
+      "size=medium, state=disabled, surface=default",
+      184,
+      404,
+      60,
+      40,
+      []
+    ],
+    [
+      "23:1064",
+      "size=small, state=disabled, surface=default",
+      344,
+      404,
+      52,
+      32,
+      []
+    ]
+  ],
+  "peers": [
+    [
+      "23:835",
+      "Button/primary",
+      0,
+      0,
+      459,
+      476
+    ],
+    [
+      "880:33795",
+      "Button/primary",
+      -542,
+      -601,
+      85,
+      48
+    ],
+    [
+      "23:952",
+      "Button/secondary",
+      760,
+      0,
+      459,
+      476
+    ],
+    [
+      "880:33799",
+      "Button/secondary",
+      -347,
+      -601,
+      85,
+      48
+    ],
+    [
+      "23:1070",
+      "Button/text",
+      1520,
+      0,
+      440,
+      976
+    ],
+    [
+      "23:1185",
+      "Button/link",
+      2280,
+      0,
+      443,
+      476
+    ],
+    [
+      "23:1306",
+      "Button/danger",
+      3040,
+      0,
+      459,
+      476
+    ]
+  ]
+}

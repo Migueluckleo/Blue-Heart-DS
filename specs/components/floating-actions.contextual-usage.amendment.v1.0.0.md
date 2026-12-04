@@ -3,7 +3,7 @@ contract_schema: sdd-project/0.2
 contract_id: FLOATING-ACTIONS-001
 amendment_id: FLOATING-ACTIONS-CONTEXTUAL-USAGE-001
 name: Floating Actions · Uso contextual en selección de tablas
-type: component-amendment
+type: amendment
 version: 1.0.0
 status: APPROVED
 last_updated: 2026-11-25
@@ -16,6 +16,7 @@ approval_ref: sources/inventories/tables-contextual-usage.approval.2026-11-25.js
 supersedes_scope: Añade uso en tablas con umbral 2+, anclaje y cierre adoptado del PDF; conserva selector de alcance vigente, Slot, datos, tokens y API
 user_audit: NOT_REQUIRED
 human_review_policy: OPTIONAL_NON_BLOCKING
+base_contract_id: FLOATING-ACTIONS-001
 ---
 
 # Floating Actions · Guía contextual

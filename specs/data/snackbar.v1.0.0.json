@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "contract": "SNACKBAR-001",
+  "version": "1.0.0",
+  "source": {
+    "fileKey": "M7R0yrVYgJYGKB7JvJMd1C",
+    "id": "2055:45",
+    "snapshot": "sources/figma-snapshots/snackbar-2026-12-04/source.json"
+  },
+  "layout": {
+    "variants": [
+      "inline",
+      "stacked"
+    ],
+    "default": "inline",
+    "referenceWidth": 440,
+    "minWidth": 320,
+    "maxWidth": 616,
+    "maxMessageLines": 2,
+    "viewportInset": 24
+  },
+  "props": {
+    "message": {
+      "default": "Póliza P-0042 guardada como borrador."
+    },
+    "showIcon": {
+      "default": false
+    },
+    "icon": {
+      "name": "CheckCircle",
+      "sourceWeight": "Fill",
+      "size": 20
+    },
+    "showAction": {
+      "default": true,
+      "labels": {
+        "inline": "Deshacer",
+        "stacked": "Ver estado"
+      }
+    },
+    "showDismiss": {
+      "default": true,
+      "label": "Cerrar notificación"
+    }
+  },
+  "interaction": {
+    "durationMs": 6000,
+    "withActionDurationMs": 10000,
+    "actionRequiresDismiss": true,
+    "pauseOn": [
+      "pointer",
+      "focus"
+    ],
+    "replacement": "latest",
+    "dismissKey": "Escape",
+    "announcement": "polite",
+    "dismissOnAction": "host"
+  },
+  "dependencies": {
+    "action": {
+      "contract": "BUTTON-001",
+      "name": "Button/text",
+      "size": "small",
+      "surface": "inverse",
+      "state": "default",
+      "target": "1040:94"
+    },
+    "dismiss": {
+      "contract": "ICON-BUTTON-001",
+      "name": "Icon Button/ghost",
+      "size": "small",
+      "surface": "inverse",
+      "state": "default",
+      "selected": false,
+      "target": "1033:132",
+      "icon": "X Light"
+    }
+  }
+}

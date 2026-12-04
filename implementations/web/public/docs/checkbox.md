@@ -159,10 +159,10 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [checkbox.contract.v1.0.0.md](../../../../specs/components/checkbox.contract.v1.0.0.md) · SHA-256 `fd1bf81cba70bac10fdd8069c963734ac506db7b4d8cf763d768250303794c56`.
-- [checkbox.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/checkbox.contextual-usage.amendment.v1.0.1.md) · SHA-256 `25f0ae5152cb7fe3496b5720521d1408537af4e77817ead61aad2c30bdd11019`.
-- [selection-controls.decisions.amendment.v1.0.0.md](../../../../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · SHA-256 `475cbf939a69291170f79eece14cf88848d0fd4bec4268de9c7f5b9a6486dcbc`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `0981d971c7e675b226c79a31f7f64b4ed434c7133d5af86ad347a1f11177bda9`.
-- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `581fa2d5311abea2a85ff738e0beeeb606f73d45689eaa030f0530c0c833c287`.
+- [checkbox.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/checkbox.contextual-usage.amendment.v1.0.1.md) · SHA-256 `70e692fad1e14bf7a5a41fac592c03b49015b4011c1bf2235c84778ab81dac5f`.
+- [selection-controls.decisions.amendment.v1.0.0.md](../../../../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · SHA-256 `0c46c291e023e88dc791d1d828748e03477d32f345096a3e08e3f00b4e22b23c`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

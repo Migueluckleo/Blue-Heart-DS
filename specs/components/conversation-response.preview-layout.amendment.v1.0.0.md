@@ -19,6 +19,8 @@ source_data_ref: specs/data/conversation-response.preview-layout.v1.0.0.json
 source_data_digest_sha256: 380474480ca64ef1e329121841de5e349dd829154e625a2992f93aa332e4af80
 data_refs: [specs/data/conversation-response.preview-layout.v1.0.0.json, specs/data/conversation-response.v1.0.0.json]
 dependencies: [CONVERSATION-RESPONSE-001, BADGE-001, FOUNDATIONS-BLUEHEART-VARIABLES-001]
+amendment_id: CONVERSATION-RESPONSE-001-PREVIEW-LAYOUT
+base_contract_id: CONVERSATION-RESPONSE-001
 ---
 
 # Conversation Response · Preview con título y Badge en fila
@@ -31,7 +33,7 @@ La [lectura MD](../../sources/figma-snapshots/conversation-preview-2026-11-24/co
 
 ## Cambio observado y referencia anterior
 
-`Preview details` 222:113 ahora es HORIZONTAL y contiene Title seguido del Badge «Tabla» en la misma fila. El título llena el ancho disponible y el Badge conserva su ancho de contenido. La referencia histórica del 12 de noviembre muestra `Preview details` VERTICAL en el origen remoto 218:1228; la implementación web también conserva esa disposición vertical. La evidencia histórica corresponde a otro ID: su caja de 544×115 no se presenta como una medición inmediatamente anterior del maestro local 222:111. La caja actual leída sí es 544×82.
+`Preview details` 222:113 ahora es HORIZONTAL y contiene Title seguido del Badge «Tabla» en la misma fila. El título llena el ancho disponible y el Badge conserva su ancho de contenido. La referencia histórica del 12 de noviembre muestra `Preview details` VERTICAL en el origen remoto 218:1228; la implementación web histórica también conservaba esa disposición vertical. La evidencia histórica corresponde a otro ID: su caja de 544×115 no se presenta como una medición inmediatamente anterior del maestro local 222:111. La caja actual leída sí es 544×82.
 
 ## Anatomía, layout y tamaños
 
@@ -67,10 +69,12 @@ El auxiliar sigue siendo una tarjeta informativa sin foco ni navegación conform
 
 ## Mapeo web, QA y cierre
 
-La API `ConversationResponsePreview({title})` no necesita nuevos props para representar esta revisión. **STALE en el alcance de layout:** [conversation-response.tsx](../../implementations/web/src/components/conversation-response.tsx) todavía usa `flex-col` para el contenedor de título y Badge. La actualización de código y su QA quedan pendientes de una tarea de implementación; este encargo documenta el cambio y no afirma paridad visual web. El QA histórico del componente conserva su alcance anterior.
+La API `ConversationResponsePreview({title})` representa la fila en React. El título crece y puede partir líneas dentro del ancho que deja el Badge; Badge conserva su ancho intrínseco y alineación superior. La tarjeta es informativa y se mantiene fuera del orden de foco.
 
-Aceptación documental: verificar los ocho requisitos contra la lectura real, reconciliar MD/YAML y datos, inventario de 11 nodos sin pendientes, cuatro instancias/tres dependencias, 73 variables/un estilo, aliases por cuatro modos y herencia de los dos agentes. Preservar snapshots originales, versiones y funciones. Registrar por separado la diferencia web y las limitaciones de responsive/accesibilidad. Mantener contratos, registros, ficha técnica, catálogo e índice Graphify del mismo corte local; los lanzadores conservan versión. No se instalan paquetes ni se publica desde esta tarea documental.
+El [QA documental de Figma](../../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md) conserva su alcance. El [QA web de esta revisión](../../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md) registra las comprobaciones de fila, sizing, tema y visibilidad de Previews. Los cinco Slots del anfitrión conservan su comportamiento y la tarjeta mantiene su API.
 
 ## Historial
 
 2026-11-24 · Enmienda documental sobre v1.0.0: título y Badge en fila, sizing y geometría observada, herencia BENI/NAVI, bindings y diferencia web registrados. Figma se inspeccionó sin escrituras.
+
+2026-12-04 · Se sincroniza el layout del auxiliar en web con la fila delegada del 24 de noviembre.

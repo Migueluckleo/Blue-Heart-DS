@@ -14,6 +14,7 @@ import * as Example_chat_tool_item from '../examples/chat-tool-item';
 import * as Example_conversation_composer from '../examples/conversation-composer';
 import * as Example_conversation_response from '../examples/conversation-response';
 import * as Example_floating_actions from '../examples/floating-actions';
+import * as Example_snackbar from '../examples/snackbar';
 import * as Example_user_message from '../examples/user-message';
 import type { ComponentType } from 'react';
 export const examples: Record<string, ComponentType> = {
@@ -59,6 +60,7 @@ export const examples: Record<string, ComponentType> = {
   "search": Examples.SearchExample,
   "section-header": Examples.SectionHeaderExample,
   "sidebar": Examples.SidebarExample,
+  "snackbar": Example_snackbar.SnackbarExample,
   "stepper": Examples.StepperExample,
   "tab": Examples.TabExample,
   "table": Examples.TableExample,

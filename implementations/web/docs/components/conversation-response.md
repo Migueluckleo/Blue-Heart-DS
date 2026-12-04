@@ -19,7 +19,7 @@ Usa Conversation Response para la respuesta de un agente en el historial. Usa Co
 
 ## Uso sin backend
 
-Alterna BENI y NAVI, muestra u oculta regiones y acciona los controles de resultado y valoración. Revisión Figma 2026-11-24: Preview details coloca título y Badge en una fila (Title Fill, Badge Hug). La web conserva la disposición vertical; sincronización de ese layout pendiente, documentada en la enmienda.
+Alterna BENI y NAVI y acciona los controles de resultado y valoración. Preview presenta título y Badge en una fila. El título ocupa el ancho restante y puede crecer en altura.
 
 ```tsx
 'use client';
@@ -130,11 +130,11 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [conversation-response.contract.v1.0.0.md](../../../../specs/components/conversation-response.contract.v1.0.0.md) · SHA-256 `3555c152c8048b25b9b4f7699b1653d89f207dd60aeecf14e9cb0bc5b47d126e`.
-- [conversation-response.preview-layout.amendment.v1.0.0.md](../../../../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md) · SHA-256 `db7b913e4e9d6865dcde0ff2bc792ed5ed834755307fe21bd7fff1c14d443ed7`.
+- [conversation-response.contract.v1.0.0.md](../../../../specs/components/conversation-response.contract.v1.0.0.md) · SHA-256 `69e6d5e10cd51bd302459ba53711fc1802fdbbadee8093214c1d105336863c04`.
+- [conversation-response.preview-layout.amendment.v1.0.0.md](../../../../specs/components/conversation-response.preview-layout.amendment.v1.0.0.md) · SHA-256 `f6afc30c9a91ffbd89522cc76180e44500c050dc087fc86a2dd76cf21309569e`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 
 ## Verificación
 
-`pnpm verify` comprueba generación/cobertura, TypeScript, pruebas y build estático. `pnpm test:browser` valida los recorridos locales. [Evidencia de QA](../../../../qa/implementations/conversation-response.v1.0.0.review.md) identifica alcance, resultados y límites; una demo visible por sí sola no es un PASS visual.
+`pnpm verify` comprueba generación/cobertura, TypeScript, pruebas y build estático. `pnpm test:browser` valida los recorridos locales. [Evidencia de QA](../../../../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md) identifica alcance, resultados y límites; una demo visible por sí sola no es un PASS visual.

@@ -209,9 +209,9 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [input.contract.v1.0.0.md](../../../../specs/components/input.contract.v1.0.0.md) · SHA-256 `38943f5018664f4353163bc990d049e08fbbd247cf9d858a35ca2666681bddaa`.
-- [input.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/input.contextual-usage.amendment.v1.0.1.md) · SHA-256 `aff1f6c99b555acb2962c04badd878776f3a3642f34dcd648b01841c90b27fdc`.
-- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `5523f57bfd8ea56fc98cb79bd6afb257a89010935eba879bf94d112f7bcc150b`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `0981d971c7e675b226c79a31f7f64b4ed434c7133d5af86ad347a1f11177bda9`.
+- [input.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/input.contextual-usage.amendment.v1.0.1.md) · SHA-256 `8b6fb46b29975aee964bf45d404db81c0a48c0006246d24e2db9e249d1032794`.
+- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

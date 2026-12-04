@@ -14,6 +14,7 @@ import { SirenIcon } from '@phosphor-icons/react/dist/csr/Siren';
 import { TableIcon } from '@phosphor-icons/react/dist/csr/Table';
 import { XIcon } from '@phosphor-icons/react/dist/csr/X';
 import { IconButton } from './icon-button';
+import { Dot } from './dot';
 import { ChatRailItem, type ChatRailItemProps } from './chat-rail-item';
 
 const views = [
@@ -49,17 +50,19 @@ export interface ChatHistoryItemProps {
   title: string;
   updated?: string;
   selected?: boolean;
+  showNotification?: boolean;
   onSelect?: () => void;
   actions?: ReactNode;
 }
 
-export function ChatHistoryItem({title, updated, selected = false, onSelect, actions}: ChatHistoryItemProps) {
+export function ChatHistoryItem({title, updated, selected = false, showNotification = false, onSelect, actions}: ChatHistoryItemProps) {
   return <div className="bh-chat-history-item" data-blueheart="chat-history-item" data-selected={selected}>
     <button type="button" title={title} aria-current={selected ? 'true' : undefined} onClick={onSelect} disabled={!onSelect}>
       <span>{title}</span>
     </button>
     {updated && <span className="bh-chat-history-updated">{updated}</span>}
     {actions && <div className="bh-chat-history-actions">{actions}</div>}
+    {showNotification && <span className="bh-chat-history-notification"><Dot type="notification" size="small"/></span>}
   </div>;
 }
 

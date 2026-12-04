@@ -9,6 +9,7 @@ import { length, Loader, loaderKeyById, loaderRecipes, token, type LoaderColor, 
 export const buttonVariants = ['primary', 'secondary', 'text', 'link', 'danger'] as const;
 export const buttonSizes = ['large', 'medium', 'small'] as const;
 export type ButtonVariant = typeof buttonVariants[number];
+export type ButtonSurface = 'default' | 'inverse';
 export type ButtonSize = typeof buttonSizes[number];
 export type ButtonInteraction = 'default' | 'hover' | 'pressed' | 'focus';
 export type ButtonState = ButtonInteraction | 'loading' | 'disabled';
@@ -21,6 +22,8 @@ export interface ButtonIcon {
 
 export interface ButtonCommonProps extends Pick<AriaAttributes, "aria-haspopup" | "aria-expanded" | "aria-controls"> {
   size?: ButtonSize;
+  /** Text can use inverse on dark surfaces. Other variants use default. */
+  surface?: ButtonSurface;
   label?: string;
   loadingLabel?: string;
   loading?: boolean;
@@ -51,7 +54,8 @@ type Recipe = {
   loader: string | null;
   underline: boolean;
 };
-const recipes: Record<`${ButtonVariant}/${ButtonSize}/${ButtonState}`, Recipe> = data;
+type RecipeKey = `${ButtonVariant}/${ButtonSize}/${ButtonState}` | `text/${ButtonSize}/${ButtonState}/inverse`;
+const recipes: Record<RecipeKey, Recipe> = data;
 const defaultIcon = {component: PlusCircleIcon, weight: 'light'} as const;
 
 function Glyph({icon, spec}: {icon: ButtonIcon; spec?: Recipe['icons'][number]}) {
@@ -63,7 +67,7 @@ function Glyph({icon, spec}: {icon: ButtonIcon; spec?: Recipe['icons'][number]})
 }
 
 export function Button(props: ButtonProps) {
-  const {variant = 'primary', size = 'large', label = 'Button', loadingLabel = 'Cargando…',
+  const {variant = 'primary', surface = 'default', size = 'large', label = 'Button', loadingLabel = 'Cargando…',
     loading = false, disabled = false, showLeftIcon = false, showRightIcon = false,
     leftIcon = defaultIcon, rightIcon = defaultIcon, describedBy, id, className, previewState} = props;
   const [hover, setHover] = useState(false);
@@ -73,10 +77,15 @@ export function Button(props: ButtonProps) {
   const blocked = disabled || pending;
   const interaction = previewState ?? (pressed ? 'pressed' : hover ? 'hover' : focus ? 'focus' : 'default');
   const state = disabled ? 'disabled' : pending ? 'loading' : interaction;
-  const recipe = recipes[`${variant}/${size}/${state}`];
-  const resting = recipes[`${variant}/${size}/default`];
-  const busy = recipes[`${variant}/${size}/loading`];
-  const focusRecipe = recipes[`${variant}/${size}/focus`].focus;
+  const effectiveSurface = variant === 'text' ? surface : 'default';
+  const recipeFor = (state: ButtonState) => {
+    const key: RecipeKey = effectiveSurface === 'inverse' ? `text/${size}/${state}/inverse` : `${variant}/${size}/${state}`;
+    return recipes[key];
+  };
+  const recipe = recipeFor(state);
+  const resting = recipeFor('default');
+  const busy = recipeFor('loading');
+  const focusRecipe = recipeFor('focus').focus;
   const ring = !disabled && (focus || previewState === 'focus') && focusRecipe;
   const dimension = (key: string) => recipe.root[key] ? length(recipe.root[key]) : undefined;
   const textValue = (key: string) => token(recipe.label[key]);
@@ -112,7 +121,7 @@ export function Button(props: ButtonProps) {
   </span>;
   const common = {
     id, style, className: ['bh-button', className].filter(Boolean).join(' '),
-    'data-blueheart': 'button', 'data-variant': variant, 'data-size': size, 'data-state': state,
+    'data-blueheart': 'button', 'data-variant': variant, 'data-size': size, 'data-state': state, 'data-surface': effectiveSurface,
     'data-focus': ring ? 'true' : undefined, 'aria-busy': pending || undefined,
     'aria-disabled': blocked || undefined, 'aria-describedby': describedBy,
     'aria-haspopup': props['aria-haspopup'], 'aria-expanded': props['aria-expanded'], 'aria-controls': props['aria-controls'],

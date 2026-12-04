@@ -130,11 +130,11 @@ TOKEN-QA-01 se probó en seis maestros y auxiliares corregidos. Leyó 1.326 bind
 
 ## Conversation Response · Preview en fila · 2026-11-24
 
-[QA documental PASS](../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md), con [evidencia y digests](../sources/figma-snapshots/conversation-preview-2026-11-24/validation.json). 11 nodos, cuatro instancias/tres componentes, 29 variables directas y 44 de alias, un estilo; cero referencias pendientes, cuatro modos resueltos. Title/Badge en fila heredada por BENI/NAVI, límites de comparación histórica explícitos. TOKEN-QA-01/03 acotados a lectura; resize, navegador y nuevos gestos NOT_EXECUTED. Web STALE en el layout del auxiliar; el QA del 12 de noviembre conserva su alcance histórico. Figma y código sin modificaciones.
+[QA documental PASS](../qa/contracts/conversation-response.preview-layout.v1.0.0.review.md), con [evidencia y digests](../sources/figma-snapshots/conversation-preview-2026-11-24/validation.json). 11 nodos, cuatro instancias/tres componentes, 29 variables directas y 44 de alias, un estilo; cero referencias pendientes, cuatro modos resueltos. Title/Badge en fila heredada por BENI/NAVI, límites de comparación histórica explícitos. TOKEN-QA-01/03 acotados a lectura; resize, navegador y nuevos gestos NOT_EXECUTED. En el corte documental del 24 de noviembre, el web seguía vertical. La [revisión web del 4 de diciembre](../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md) cubre la fila en los dos agentes.
 
 ## Chat History Item · Notificación · 2026-11-24
 
-[QA documental PASS](../qa/contracts/chat-history-item.notification.v1.0.0.review.md) y [modelo/validación](../sources/figma-snapshots/chat-history-item-2026-11-24/validation.json): seis props, cuatro refs booleanas, 65 nodos, 28 instancias/cuatro mains, 84 variables, 104 cadenas por cuatro modos y cero pendientes; siete instancias consumidoras en Fill. MD/YAML/JSON concordantes. Lectura únicamente; activación true, edición Slots, responsive y QA web NOT_EXECUTED. Web STALE_FOR_NOTIFICATION y descriptions v0.1.0 registradas, sin modificar.
+[QA documental PASS](../qa/contracts/chat-history-item.notification.v1.0.0.review.md) y [modelo/validación](../sources/figma-snapshots/chat-history-item-2026-11-24/validation.json): seis props, cuatro refs booleanas, 65 nodos, 28 instancias/cuatro mains, 84 variables, 104 cadenas por cuatro modos y cero pendientes; siete instancias consumidoras en Fill. MD/YAML/JSON concordantes. Lectura únicamente; activación true, edición Slots, responsive y QA web NOT_EXECUTED. El [QA web del 4 de diciembre](../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md) cubre la nueva opción. Las descriptions Figma v0.1.0 siguen fuera de alcance.
 
 ## Header y App Shell · Espaciado propio · 2026-11-24
 
@@ -181,3 +181,25 @@ El mismo [QA](../qa/implementations/composition-spacing.v1.0.0.review.md#aclarac
 ### Chat Sidebar V1 · Lectura documental · 2026-11-26
 
 Lectura de los dos maestros V1 y cotejo de 46 capas de referencia. Se verificó el orden de Header `711:329` en Figma y se registró la diferencia con React. [Ficha y evidencias de QA](../sources/figma-snapshots/chat-sidebar-v1-2026-11-26/component-contract.md).
+
+## Ghost Inverse · ICON-BUTTON-GHOST-INVERSE-001 · 2026-12-04
+
+[QA documental](../qa/contracts/icon-button.ghost-inverse.v1.0.0.review.md) · [QA de implementación](../qa/implementations/icon-button.ghost-inverse.v1.0.0.review.md). Control obligatorio de tokens contrastado con los cuatro temas, scopes internos y cadenas de alias.
+
+## Button Text Inverse · BUTTON-TEXT-INVERSE-001 · 2026-12-04
+
+[QA documental](../qa/contracts/button.text-inverse.v1.0.0.review.md) · [QA de implementación](../qa/implementations/button.text-inverse.v1.0.0.review.md). El contraste de texto de pressed en Administrativo queda registrado como un hallazgo de la paleta de origen.
+
+## Dot e Icon Button · Uso contextual · 2026-12-04
+
+[QA documental contextual de Dot e Icon Button](../qa/contracts/dot-icon-button.contextual-usage.v1.0.0.review.md). Evidencia del PDF y recuperación del nuevo corte se mantienen separadas.
+
+## Buttons Text Inverse · Uso contextual · 2026-12-04
+
+[QA documental Buttons Text Inverse](../qa/contracts/buttons.contextual-usage.v1.0.3.review.md). No se alteró el componente, tokens ni Figma; consumo y paquetes tienen comprobantes separados.
+
+## QA-AMENDMENT-MIGRATION-2026-12-04
+
+Alcance: metadatos, lectores compatibles, dependencias, catálogo y consumidores portables. La repetición de fase 2 pasó 18 pruebas del normalizador, 7 de GitHub, 9 de revisión Portable y 30/37 casos de grafos PO/Portable; las puertas del piloto y de las 53 cabeceras pasaron la comparación funcional sin alterar su contrato de comparación. Se preserva el fallo inicial del candidato PO y la corrección de identidad autorizada.
+
+El QA final exhaustivo, los cinco data_refs adicionales y la integridad/consultas de las dos skills se verifican mediante los [comprobantes de este cierre](../output/amendment-migration/), que distinguen PASS/FAIL y pruebas locales de uso real. Este registro no atribuye QA Figma en vivo ni autoriza publicación o instalación.

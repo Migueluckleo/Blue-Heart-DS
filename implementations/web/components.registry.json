@@ -9,7 +9,7 @@
       "AppShellGridItem"
     ],
     "category": "navegación",
-    "notes": "Grid, Flex, Conversación o Conversación con preview del documento. En preview, Chat conserva 374 px y el documento llena el espacio restante. Revisión 2026-11-24: Header–Content gap 0, Content con padding top 0 y laterales/bottom 32; conversación usa gap 32. Todas las medidas propias consumen tokens Header/App Shell. header.logo y header.logoHeight heredados de Header controlan la marca y su altura.",
+    "notes": "Grid, Flex, Conversación o Conversación con preview del documento. En preview, Chat conserva 374 px y el documento llena el espacio restante. Gap raíz Header–Content de 0. Content aporta un único inset superior de 32 px, con laterales e inferior de 32. Conversación usa gap de 32. Todas las medidas propias consumen tokens Header/App Shell. header.logo y header.logoHeight heredados de Header controlan la marca y su altura.",
     "base": "specs/components/app-shell.contract.v1.0.0.md",
     "amendments": [
       "specs/components/app-shell.document-preview.amendment.v1.0.0.md",
@@ -76,7 +76,8 @@
     "amendments": [
       "specs/components/badge.contextual-usage.amendment.v1.0.1.md",
       "specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md",
-      "specs/foundations/caution.amendment.v1.0.0.md"
+      "specs/foundations/caution.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -130,22 +131,23 @@
       "Button"
     ],
     "category": "acción",
-    "notes": "Activa una acción local y usa Terminar demo para salir de loading.",
+    "notes": "Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface=\"inverse\" sobre fondos oscuros.",
     "base": "specs/components/buttons.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/buttons.usage.amendment.v1.0.1.md",
-      "specs/components/buttons.contextual-usage.amendment.v1.0.2.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.0.md",
+      "specs/components/buttons.contextual-usage.amendment.v1.0.3.md",
+      "specs/components/button.text-inverse.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Label, visibilidad y swaps son propiedades acotadas"
     },
     "qa": "qa/implementations/buttons-loader.v1.0.0.review.md",
-    "usage_guide": "specs/components/buttons.contextual-usage.amendment.v1.0.2.md"
+    "usage_guide": "specs/components/buttons.contextual-usage.amendment.v1.0.3.md"
   },
   {
     "id": "CHARACTERS-001",
@@ -235,7 +237,7 @@
       "ChatHistoryItem"
     ],
     "category": "conversación",
-    "notes": "Composición y acciones de muestra del panel lateral. Revisión Figma 2026-11-24: show notification=false controla Dot notification/small/default, absoluto 8×8 con inset top/right 4. La API web todavía no incluye esta opción; paridad pendiente documentada.",
+    "notes": "Composición y acciones del panel lateral. showNotification activa el Dot notification/small/default en la esquina superior final. El indicador inicia apagado y no cambia el layout de la fila.",
     "base": "specs/components/chat-history-item.contract.v1.0.0.md",
     "amendments": [
       "specs/components/chat-history-item.notification.amendment.v1.0.0.md"
@@ -244,7 +246,7 @@
       "status": "REQUIRED",
       "reason": "Región de contenido reemplazable"
     },
-    "qa": "qa/implementations/chat-sidebar.v1.0.0.review.md",
+    "qa": "qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md",
     "example_source": "separate"
   },
   {
@@ -277,7 +279,9 @@
     "category": "conversación",
     "notes": "Cambia la vista del panel lateral. Selección neutral, foco visible por teclado y Dot medium cuando la vista tiene novedades.",
     "base": "specs/components/chat-rail-item.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Icono intercambiable y Dot fijo opcional"
@@ -384,7 +388,8 @@
       "specs/components/chip.contextual-usage.amendment.v1.0.1.md",
       "specs/patterns/badges-chips.status-filters.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -441,7 +446,7 @@
       "ConversationResponseCopyIcon"
     ],
     "category": "conversación",
-    "notes": "Alterna BENI y NAVI, muestra u oculta regiones y acciona los controles de resultado y valoración. Revisión Figma 2026-11-24: Preview details coloca título y Badge en una fila (Title Fill, Badge Hug). La web conserva la disposición vertical; sincronización de ese layout pendiente, documentada en la enmienda.",
+    "notes": "Alterna BENI y NAVI y acciona los controles de resultado y valoración. Preview presenta título y Badge en una fila. El título ocupa el ancho restante y puede crecer en altura.",
     "base": "specs/components/conversation-response.contract.v1.0.0.md",
     "amendments": [
       "specs/components/conversation-response.preview-layout.amendment.v1.0.0.md"
@@ -450,7 +455,7 @@
       "status": "REQUIRED",
       "reason": "Cinco Slots nativos editables desde una instancia vinculada"
     },
-    "qa": "qa/implementations/conversation-response.v1.0.0.review.md",
+    "qa": "qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md",
     "example_source": "separate"
   },
   {
@@ -467,13 +472,16 @@
     "amendments": [
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
       "specs/components/dot.count-multi.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/components/dot.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Count y Max count son propiedades acotadas de texto"
     },
-    "qa": "qa/implementations/floating-actions.selection-scope.v1.0.0.review.md"
+    "qa": "qa/implementations/floating-actions.selection-scope.v1.0.0.review.md",
+    "usage_guide": "specs/components/dot.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "DROPDOWN-ITEM-001",
@@ -515,7 +523,8 @@
       "specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md",
       "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md",
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
-      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md"
+      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
     ],
     "slots": {
       "status": "REQUIRED",
@@ -556,7 +565,8 @@
     "amendments": [
       "specs/components/floating-actions.selection-scope.amendment.v1.0.0.md",
       "specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
@@ -575,7 +585,7 @@
       "Header"
     ],
     "category": "navegación",
-    "notes": "Compone el logo oficial, la versión y las opciones locales de empresa y cuenta. Revisión 2026-11-24: padding exterior 32 con token propio, interior 24, versión/Badge agrupados con gap 8 y bloques separados por sus divisores. logo admite src y alt. logoHeight selecciona 40, 44 o 48 px de alto con ancho proporcional. La galería permite probar las cuatro marcas.",
+    "notes": "Compone el logo oficial, la versión y las opciones locales de empresa y cuenta. Padding del contenedor con tokens propios: 32 px arriba y a ambos lados, 0 px abajo. Los grupos internos conservan sus 24 px y la versión con Badge conserva gap de 8. logo admite src y alt. logoHeight selecciona 40, 44 o 48 px de alto con ancho proporcional. La galería permite probar las cuatro marcas.",
     "base": "specs/components/header.contract.v1.0.0.md",
     "amendments": [
       "specs/components/header-app-shell.spacing.amendment.v1.0.0.md",
@@ -598,7 +608,9 @@
     "category": "acción",
     "notes": "Compara el conjunto de cuatro y activa la demostración de notificaciones.",
     "base": "specs/components/header-actions.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Cinco conjuntos fijos por variante"
@@ -614,16 +626,21 @@
       "IconButton"
     ],
     "category": "acción",
-    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible.",
+    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface=\"inverse\" y verifica los cinco estados.",
     "base": "specs/components/icon-button.contract.v1.0.0.md",
     "amendments": [
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md",
+      "specs/components/icon-button.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Glyph intercambiable y Dot son partes fijas"
     },
-    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/icon-button.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "INLINE-NOTIFICATION-001",
@@ -702,7 +719,9 @@
     "notes": "Indicador indeterminado con tamaños y roles observados.",
     "base": "specs/components/loader.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/loader.usage.amendment.v1.0.1.md"
+      "specs/components/loader.usage.amendment.v1.0.1.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -883,6 +902,25 @@
     "usage_guide": "specs/components/sidebar.secondary-control.amendment.v1.0.1.md"
   },
   {
+    "id": "SNACKBAR-001",
+    "slug": "snackbar",
+    "name": "Snackbar",
+    "module": "snackbar",
+    "exports": [
+      "Snackbar"
+    ],
+    "category": "retroalimentación",
+    "notes": "Confirmación breve de una acción reciente. Variantes inline y stacked, anuncio cortés, cierre y acción opcional.",
+    "base": "specs/components/snackbar.contract.v1.0.0.md",
+    "amendments": [],
+    "slots": {
+      "status": "NOT_APPLICABLE",
+      "reason": "Mensaje y controles con anatomía fija. Ícono intercambiable y un solo CTA tipado."
+    },
+    "qa": "qa/implementations/snackbar.v1.0.0.review.md",
+    "example_source": "separate"
+  },
+  {
     "id": "STEPPER-001",
     "slug": "stepper",
     "name": "Stepper",
@@ -896,7 +934,8 @@
     "base": "specs/components/stepper.contract.v1.0.0.md",
     "amendments": [
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
-      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md"
+      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -917,7 +956,8 @@
     "base": "specs/components/tab.contract.v1.0.0.md",
     "amendments": [
       "specs/components/tab.contextual-usage.amendment.v1.0.0.md",
-      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md"
+      "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -943,7 +983,9 @@
     "base": "specs/components/table.contract.v1.0.0.md",
     "amendments": [
       "specs/components/table.contextual-usage.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
     ],
     "qa": "qa/implementations/table-chain.v1.0.0.review.md",
     "usage_guide": "specs/components/table.contextual-usage.amendment.v1.0.0.md"
@@ -966,7 +1008,8 @@
     "base": "specs/components/table-cell.contract.v1.0.0.md",
     "amendments": [
       "specs/components/table-cell.contextual-usage.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
     ],
     "qa": "qa/implementations/table-chain.v1.0.0.review.md",
     "usage_guide": "specs/components/table-cell.contextual-usage.amendment.v1.0.0.md"

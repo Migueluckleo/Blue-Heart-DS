@@ -16,6 +16,8 @@ source_data_ref: specs/data/floating-actions.selection-scope.v1.0.0.json
 source_data_digest_sha256: 495e4bac71f9e28436b0b4803061b341f015dd3eaf63d99453f7f3ea2bf23de0
 data_refs: [specs/data/floating-actions.selection-scope.v1.0.0.json, specs/tokens/floating-actions.selection-scope.v1.0.0.json]
 dependencies: [FLOATING-ACTIONS-001, DOT-001, BUTTON-001, ICON-BUTTON-001]
+amendment_id: FLOATING-ACTIONS-001-SELECTION-SCOPE
+base_contract_id: FLOATING-ACTIONS-001
 ---
 
 # Floating Actions · Alcance de selección

@@ -169,7 +169,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [chat-document-viewer.contract.v1.0.0.md](../../../../specs/components/chat-document-viewer.contract.v1.0.0.md) · SHA-256 `9c55f655d521dbeaec4e2f88f282d488b290b8b4be8fca99047da95c6cc1679e`.
-- [chat-document-viewer.actions.amendment.v1.0.0.md](../../../../specs/components/chat-document-viewer.actions.amendment.v1.0.0.md) · SHA-256 `36897ddbdee0a18fdd60292b161fdc658ad73b25884368d3fc7cfac6101db533`.
+- [chat-document-viewer.actions.amendment.v1.0.0.md](../../../../specs/components/chat-document-viewer.actions.amendment.v1.0.0.md) · SHA-256 `a5a405c4225fec149becfdf226ccf7e52331be39a161430de9e2dca644735f8a`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

@@ -19,6 +19,8 @@ source_data_ref: specs/data/chat-history-item.notification.v1.0.0.json
 source_data_digest_sha256: 4dd414b3c9f634929eaffdb5a1b9367124ad95575c1fe0e850f992b53ee72fe9
 data_refs: [specs/data/chat-history-item.notification.v1.0.0.json, specs/tokens/chat-sidebar.v1.0.0.json]
 dependencies: [CHAT-HISTORY-ITEM-001, DOT-001, ICON-BUTTON-001, FOUNDATIONS-BLUEHEART-VARIABLES-001]
+amendment_id: CHAT-HISTORY-ITEM-001-NOTIFICATION
+base_contract_id: CHAT-HISTORY-ITEM-001
 ---
 
 # Chat History Item · Indicador opcional de notificación
@@ -66,7 +68,7 @@ CHI-N05: se leyeron siete instancias con nombre exacto Chat History Item en el s
 
 El anfitrión decide cuándo encender/apagar el indicador y qué evento de producto representa. No se define una nueva notificación de servicio, conteo de mensajes no leídos, descarte automático o una acción al hacer click. Mantener accesible el título completo y definir el anuncio de la información si resulta necesario en el producto; esta lectura no acredita ARIA, teclado, foco o WCAG.
 
-**Web STALE_FOR_NOTIFICATION:** [ChatHistoryItem](../../implementations/web/src/components/chat-sidebar.tsx) conserva title/updated/selected/onSelect/actions, sin la nueva booleana ni instancia Dot. Se registra esa diferencia; la documentación no presenta una prop web nueva como existente ni ejecuta su implementación. El catálogo técnico debe mostrar el estado y enlazar esta enmienda.
+En web, `showNotification?: boolean` activa el Dot oficial `notification/small/default`. El valor por defecto es `false`. El Dot está fuera del flujo, con 4 px de inset superior y final; su caja, color, borde y radio consumen el componente Dot. La posición absoluta reproduce la medida observada del indicador. Se conserva la etiqueta accesible de la fila y el Dot es decorativo. El anfitrión resuelve el anuncio y el estado de producto cuando corresponda. El [QA web del cambio](../../qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md) revisa visibilidad, toggle, foco, geometría y selección.
 
 La Description del set sigue explicando su propósito. Las cuatro variantes todavía contienen la etiqueta v0.1.0, aunque el contrato vigente sea v1.0.0. Es metadata observada pendiente de armonización, no un cambio de versión; se conserva sin escritura Figma en este alcance documental.
 
@@ -74,8 +76,10 @@ La Description del set sigue explicando su propósito. Las cuatro variantes toda
 
 CHI-N06: reconciliar MD/YAML/JSON, seis props, cuatro bindings booleanos, cuatro variantes, 65 nodos incluidos invisibles y vectores, 28 instancias, cuatro componentes únicos, 84 variables locales (26 directas + 58 transitivas), cero estilos nombrados y 104 cadenas directas por cuatro modos. Verificar namespaces y scopes internos, keys, glyphs activos y el mapa de consumidores. La metadata externa de biblioteca/archivo/versión de los iconos no es expuesta por MCP: NOT_EXPOSED_BY_FIGMA_MCP.
 
-La activación true, cambio de variantes, operaciones Slots y responsive no se ejecutaron por tratarse de documentación de solo lectura. El QA histórico conserva el alcance que probó. Mantener catálogo, registros y Graphify del mismo corte local, sin publicar, instalar o modificar código de esta familia.
+La activación true, cambio de variantes, operaciones Slots y responsive no se ejecutaron por tratarse de documentación de solo lectura. El QA histórico conserva el alcance que probó. Mantener catálogo, registros y Graphify del mismo corte local, según el alcance de cada revisión.
 
 ## Historial
 
 2026-11-24 · v1.0.0 · Se documenta show notification y Dot oficial opcional; defaults, herencia, tokens, metadata antigua y diferencia web quedan registrados.
+
+2026-12-04 · React incorpora `showNotification` y el Dot oficial conforme al alcance CHI-N01–04. La metadata v0.1.0 de las variantes Figma continúa como antecedente observado.
