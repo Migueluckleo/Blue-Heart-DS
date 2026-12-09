@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "contract": "TOAST-001",
+  "version": "1.0.0",
+  "source": {
+    "file_key": "M7R0yrVYgJYGKB7JvJMd1C",
+    "node_id": "2057:135",
+    "capture": "sources/figma-snapshots/toast-2026-12-08/source.json"
+  },
+  "properties": {
+    "Show title": true,
+    "Title": "Título breve",
+    "Description": "Explica qué pasó y, si aplica, qué puede hacer la persona.",
+    "Show icon": true,
+    "Show action": false,
+    "Show dismiss": true,
+    "type": "neutral"
+  },
+  "types": {
+    "neutral": {
+      "source_node_id": "2057:2",
+      "icon": "Confetti",
+      "weight": "regular",
+      "source_icon_key": "27962798645349b2b27ba120b6bb1db551e4c8a3",
+      "liveRole": "status",
+      "durationMs": 6000
+    },
+    "info": {
+      "source_node_id": "2057:26",
+      "icon": "Info",
+      "weight": "fill",
+      "source_icon_key": "4b8a12b3aa942823e8f1ecea2a3b8af2759cd7cc",
+      "liveRole": "status",
+      "durationMs": 6000
+    },
+    "success": {
+      "source_node_id": "2057:47",
+      "icon": "CheckCircle",
+      "weight": "fill",
+      "source_icon_key": "c05dcb9e418a4827e9999640903ed093e850fdc0",
+      "liveRole": "status",
+      "durationMs": 6000
+    },
+    "warning": {
+      "source_node_id": "2057:68",
+      "icon": "Warning",
+      "weight": "fill",
+      "source_icon_key": "75ba7898c02f2522c78786982ea96e00a557bec0",
+      "liveRole": "alert",
+      "durationMs": null
+    },
+    "error": {
+      "source_node_id": "2057:89",
+      "icon": "XCircle",
+      "weight": "fill",
+      "source_icon_key": "a553df531f5cbc790fbf9481e2d13c0a39c6d540",
+      "liveRole": "alert",
+      "durationMs": null
+    },
+    "loading": {
+      "source_node_id": "2057:110",
+      "icon": "Loader",
+      "weight": "brand",
+      "source_icon_key": "1d3ea475b124d2862499a11d59c48faf4bb04b67",
+      "liveRole": "status",
+      "durationMs": null
+    }
+  },
+  "controls": {
+    "action": {
+      "variant": "secondary",
+      "size": "small",
+      "defaultLabel": "Ver detalle"
+    },
+    "dismiss": {
+      "variant": "ghost",
+      "size": "small",
+      "surface": "default",
+      "icon": "X",
+      "weight": "light",
+      "label": "Cerrar notificación"
+    }
+  },
+  "layout": {
+    "widthPx": 374,
+    "paddingPx": 16,
+    "gapPx": 12,
+    "bodyGapPx": 8,
+    "textGapPx": 4,
+    "radiusPx": 8,
+    "borderPx": 1,
+    "accentPx": 4,
+    "iconPx": 24,
+    "descriptionMaxLines": 3,
+    "viewportInsetPx": 24,
+    "stackGapPx": 8
+  },
+  "interaction": {
+    "maxVisible": 3,
+    "order": "newest-first",
+    "pauses": [
+      "pointer",
+      "focus"
+    ],
+    "persistentUntilDismissOrStatusChange": [
+      "warning",
+      "error",
+      "loading"
+    ]
+  }
+}

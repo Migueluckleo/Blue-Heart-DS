@@ -15,6 +15,7 @@ import * as Example_conversation_composer from '../examples/conversation-compose
 import * as Example_conversation_response from '../examples/conversation-response';
 import * as Example_floating_actions from '../examples/floating-actions';
 import * as Example_snackbar from '../examples/snackbar';
+import * as Example_toast from '../examples/toast';
 import * as Example_user_message from '../examples/user-message';
 import type { ComponentType } from 'react';
 export const examples: Record<string, ComponentType> = {
@@ -67,6 +68,7 @@ export const examples: Record<string, ComponentType> = {
   "table-cell": Examples.TableCellExample,
   "tabs": Examples.TabsExample,
   "text-area": Examples.TextAreaExample,
+  "toast": Example_toast.ToastExample,
   "toggle": Examples.ToggleExample,
   "tooltip": Examples.TooltipExample,
   "top-bar": Examples.TopBarExample,

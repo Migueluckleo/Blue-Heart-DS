@@ -149,3 +149,7 @@ Las cinco variantes y React colocan el Secondary small entre Content y Dismiss. 
 ## Snackbar · SNACKBAR-001 v1.0.0
 
 [Set oficial 1061:2](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=1061-2), página Snackbar 1060:24. Figma implementado para las dos variantes y cuatro modos de producto acreditados. [Bindings y pruebas por instancia](../implementations/figma/snackbar-2026-12-04/readback.json) · [Ficha técnica web](../implementations/web/docs/components/snackbar.md) · [QA de implementación](../qa/implementations/snackbar.v1.0.0.review.md). Superficie clara para app oscura UNRESOLVED por falta de referencia.
+
+## Toast · TOAST-001 v1.0.0
+
+La página Toast aloja el set oficial 1098:2 y la ficha 1098:116. El export React y el ejemplo del catálogo usan la misma anatomía y el inventario canónico de tokens. [Oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=1098-2) · [Lectura](../implementations/figma/toast-2026-12-08/readback.json) · [Ficha web](../implementations/web/docs/components/toast.md) · [Comprobantes](../qa/implementations/toast.v1.0.0.review.md)

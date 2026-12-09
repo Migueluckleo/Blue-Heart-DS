@@ -59,7 +59,7 @@ Fuente: [guía del contrato](../../../../specs/components/icon-button.contextual
 
 ## Uso sin backend
 
-Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface="inverse" y verifica los cinco estados.
+Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface="inverse" y verifica los cinco estados. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
 
 ```tsx
 'use client';
@@ -153,6 +153,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [icon-button.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) · SHA-256 `aee8d4b0e392b8205e931f5317b8ba65b2f2f309128071e3a8fc1d49052e6a2b`.
 - [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
 - [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
+- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

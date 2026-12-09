@@ -273,3 +273,11 @@ Las cinco bases ya citadas en la decisión incorporan `specs/tokens/component-la
 ## Snackbar · SNACKBAR-001 v1.0.0
 
 DELEGATED_FOR_BUILD · Slots NOT_APPLICABLE, anatomía fija con controles tipados. [Contrato](../specs/components/snackbar.contract.v1.0.0.md) · [Datos](../specs/data/snackbar.v1.0.0.json) · [Tokens](../specs/tokens/snackbar.v1.0.0.json) · [QA documental](../qa/contracts/snackbar.v1.0.0.review.md).
+
+## Toast · TOAST-001 v1.0.0
+
+DELEGATED_FOR_BUILD · Slots NOT_APPLICABLE por anatomía fija. [Contrato](../specs/components/toast.contract.v1.0.0.md) · [Datos](../specs/data/toast.v1.0.0.json) · [Tokens](../specs/tokens/toast.v1.0.0.json) · [QA documental](../qa/contracts/toast.v1.0.0.review.md)
+
+## DESKTOP-CONTROL-SIZING-001
+
+[Composición desktop v1.0.0](../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · DELEGATED_FOR_BUILD · BUTTON-001, ICON-BUTTON-001, INPUT-001 y SEARCH-001. Medium por defecto. Small situacional para controles locales de menor jerarquía. Conserva las recetas específicas y los datos delegados de cada familia. P-SLOTS `NOT_APPLICABLE`. [QA documental](../qa/contracts/desktop-control-sizing.v1.0.0.review.md).

@@ -165,7 +165,7 @@ Cada instancia se asocia a `BUTTON-001`; cada patrón conserva su ID en [composi
 
 ## Uso sin backend
 
-Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface="inverse" sobre fondos oscuros.
+Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface="inverse" sobre fondos oscuros. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
 
 ```tsx
 'use client';
@@ -307,6 +307,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
 - [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
 - [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
+- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

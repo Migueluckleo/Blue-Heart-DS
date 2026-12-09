@@ -22,7 +22,7 @@ El anfitrión controla el tamaño de toque y la región de resultados. El contra
 
 ## Uso sin backend
 
-Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo.
+Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
 
 ```tsx
 'use client';
@@ -99,6 +99,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [search.contract.v1.0.0.md](../../../../specs/components/search.contract.v1.0.0.md) · SHA-256 `1bb4091cdfe677eb2b2757ab90d3043fbcdf3048b5ef84249838b238e591e90c`.
+- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

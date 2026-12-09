@@ -94,7 +94,7 @@ Los 11 controles de contenido/visibilidad de cada set se suman a size/status. La
 
 ## Uso sin backend
 
-Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad.
+Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
 
 ```tsx
 'use client';
@@ -212,6 +212,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [input.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/input.contextual-usage.amendment.v1.0.1.md) · SHA-256 `8b6fb46b29975aee964bf45d404db81c0a48c0006246d24e2db9e249d1032794`.
 - [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
 - [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

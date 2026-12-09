@@ -131,7 +131,7 @@
       "Button"
     ],
     "category": "acción",
-    "notes": "Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface=\"inverse\" sobre fondos oscuros.",
+    "notes": "Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface=\"inverse\" sobre fondos oscuros. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
     "base": "specs/components/buttons.contract.v1.0.0.md",
     "amendments": [
       "specs/components/buttons.contextual-usage.amendment.v1.0.3.md",
@@ -140,7 +140,8 @@
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
-      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -626,14 +627,15 @@
       "IconButton"
     ],
     "category": "acción",
-    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface=\"inverse\" y verifica los cinco estados.",
+    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface=\"inverse\" y verifica los cinco estados. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
     "base": "specs/components/icon-button.contract.v1.0.0.md",
     "amendments": [
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
       "specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md",
       "specs/components/icon-button.contextual-usage.amendment.v1.0.0.md",
       "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
+      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -673,12 +675,13 @@
       "Input"
     ],
     "category": "formularios",
-    "notes": "Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad.",
+    "notes": "Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
     "base": "specs/components/input.contract.v1.0.0.md",
     "amendments": [
       "specs/components/input.contextual-usage.amendment.v1.0.1.md",
       "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md",
-      "specs/patterns/forms.app-shell.amendment.v1.0.0.md"
+      "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
+      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
@@ -849,9 +852,11 @@
       "Search"
     ],
     "category": "búsqueda",
-    "notes": "Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo.",
+    "notes": "Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
     "base": "specs/components/search.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Label, control y X forman una anatomía fija"
@@ -1056,6 +1061,25 @@
       "reason": "Etiqueta, campo, ayuda, contador y muesca tienen anatomía fija"
     },
     "qa": "qa/implementations/text-area.v1.0.0.review.md"
+  },
+  {
+    "id": "TOAST-001",
+    "slug": "toast",
+    "name": "Toast",
+    "module": "toast",
+    "exports": [
+      "Toast"
+    ],
+    "category": "retroalimentación",
+    "notes": "Aviso flotante de sistema con seis tipos, pila de hasta tres y controles opcionales.",
+    "base": "specs/components/toast.contract.v1.0.0.md",
+    "amendments": [],
+    "slots": {
+      "status": "NOT_APPLICABLE",
+      "reason": "Título, descripción, indicador y controles con anatomía y propiedades tipadas."
+    },
+    "qa": "qa/implementations/toast.v1.0.0.review.md",
+    "example_source": "separate"
   },
   {
     "id": "TOGGLE-001",

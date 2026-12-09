@@ -1,0 +1,1614 @@
+{
+  "status": "PASS",
+  "fileKey": "yZsIpXywybsPDytjolwcP4",
+  "page": "1097:5",
+  "set": "1098:2",
+  "description": "TOAST-001 · Aviso flotante sobre un proceso o evento del sistema que no está junto al contenido afectado, como el resultado de un timbrado masivo o un certificado por vencer. Aparece arriba a la derecha (24 px de los bordes), se apila hacia abajo con 8 px de separación y máximo 3 visibles; los nuevos entran arriba. type comunica el estado con franja, ícono y color a la vez: neutral, info, success, warning, error y loading (proceso en curso con Loader). Title es opcional; Description explica qué pasó y qué sigue, en máximo 3 líneas. Show action muestra Button/secondary small para una sola acción («Ver detalle», «Reintentar», «Renovar»); la etiqueta se edita desde Action. success, info y neutral se cierran a los 6 s; warning, error y loading permanecen hasta cerrarse o terminar el proceso; el tiempo se pausa con puntero o foco. Usa role=&quot;status&quot; para neutral, info, success y loading, y role=&quot;alert&quot; para warning y error. Show dismiss usa Icon Button/ghost con nombre accesible «Cerrar notificación». Si el mensaje pertenece a una sección concreta, usa Inline Notification; si es una confirmación rápida con Deshacer, usa Snackbar. Ficha Toast / TOAST-001.",
+  "properties": {
+    "Title#1098:0": {
+      "type": "TEXT",
+      "defaultValue": "Título breve"
+    },
+    "Show title#1098:7": {
+      "type": "BOOLEAN",
+      "defaultValue": true
+    },
+    "Description#1098:14": {
+      "type": "TEXT",
+      "defaultValue": "Explica qué pasó y, si aplica, qué puede hacer la persona."
+    },
+    "Show action#1098:21": {
+      "type": "BOOLEAN",
+      "defaultValue": false
+    },
+    "Show dismiss#1098:28": {
+      "type": "BOOLEAN",
+      "defaultValue": true
+    },
+    "Show icon#1098:35": {
+      "type": "BOOLEAN",
+      "defaultValue": true
+    },
+    "type": {
+      "type": "VARIANT",
+      "defaultValue": "neutral",
+      "variantOptions": [
+        "neutral",
+        "info",
+        "success",
+        "warning",
+        "error",
+        "loading"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "id": "1098:3",
+      "type": "neutral",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:10",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:11",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "122:56"
+      ],
+      "icon": "Confetti Format=Outline, Weight=Regular",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    },
+    {
+      "id": "1098:22",
+      "type": "info",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:29",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:30",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "122:139"
+      ],
+      "icon": "Info Format=Outline, Weight=Fill",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    },
+    {
+      "id": "1098:40",
+      "type": "success",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:47",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:48",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "43:227"
+      ],
+      "icon": "CheckCircle Format=Outline, Weight=Fill",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    },
+    {
+      "id": "1098:58",
+      "type": "warning",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:65",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:66",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "122:210"
+      ],
+      "icon": "Warning Format=Outline, Weight=Fill",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    },
+    {
+      "id": "1098:76",
+      "type": "error",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:83",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:84",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "43:168"
+      ],
+      "icon": "XCircle Format=Outline, Weight=Fill",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    },
+    {
+      "id": "1098:94",
+      "type": "loading",
+      "width": 374,
+      "height": 98,
+      "text": [
+        {
+          "id": "1098:105",
+          "name": "Title",
+          "styleId": "S:7ff657d99aa37484b0d93065a3464a7d14059b11,",
+          "style": "toast/title",
+          "font": "SemiBold",
+          "props": {
+            "visible": "Show title#1098:7",
+            "characters": "Title#1098:0"
+          }
+        },
+        {
+          "id": "1098:106",
+          "name": "Description",
+          "styleId": "S:313ffb3edaecb2ba2d70dcfffe075811e3dafb4f,",
+          "style": "toast/description",
+          "font": "Regular",
+          "props": {
+            "characters": "Description#1098:14"
+          }
+        }
+      ],
+      "accent": [
+        4,
+        96
+      ],
+      "inputs": [
+        {
+          "visible": "Show action#1098:21"
+        },
+        {
+          "visible": "Show dismiss#1098:28"
+        },
+        {
+          "visible": "Show icon#1098:35"
+        }
+      ],
+      "masters": [
+        "23:853",
+        "59:154",
+        "23:616"
+      ],
+      "icon": "Loader",
+      "dismissKey": "4046be769b352c4e707a75fd12c03a00eb63f3f4"
+    }
+  ],
+  "vars": [
+    {
+      "name": "toast/color/bg/surface",
+      "id": "VariableID:1096:2",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-bg-surface)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-base",
+          "semanticId": "VariableID:8:192",
+          "primitive": "neutral/100",
+          "primitiveId": "VariableID:11:86"
+        },
+        "Administrativo": {
+          "semantic": "neutral-base",
+          "semanticId": "VariableID:8:192",
+          "primitive": "neutral/100",
+          "primitiveId": "VariableID:11:86"
+        },
+        "Servicios": {
+          "semantic": "neutral-base",
+          "semanticId": "VariableID:8:192",
+          "primitive": "neutral/100",
+          "primitiveId": "VariableID:11:86"
+        },
+        "Personas": {
+          "semantic": "neutral-base",
+          "semanticId": "VariableID:8:192",
+          "primitive": "neutral/100",
+          "primitiveId": "VariableID:11:86"
+        }
+      }
+    },
+    {
+      "name": "toast/color/stroke/container",
+      "id": "VariableID:1096:3",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-stroke-container)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-muted",
+          "semanticId": "VariableID:8:194",
+          "primitive": "neutral/300",
+          "primitiveId": "VariableID:11:81"
+        },
+        "Administrativo": {
+          "semantic": "neutral-muted",
+          "semanticId": "VariableID:8:194",
+          "primitive": "neutral/300",
+          "primitiveId": "VariableID:11:81"
+        },
+        "Servicios": {
+          "semantic": "neutral-muted",
+          "semanticId": "VariableID:8:194",
+          "primitive": "neutral/300",
+          "primitiveId": "VariableID:11:81"
+        },
+        "Personas": {
+          "semantic": "neutral-muted",
+          "semanticId": "VariableID:8:194",
+          "primitive": "neutral/300",
+          "primitiveId": "VariableID:11:81"
+        }
+      }
+    },
+    {
+      "name": "toast/color/text/title",
+      "id": "VariableID:1096:4",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-text-title)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Administrativo": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Servicios": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Personas": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        }
+      }
+    },
+    {
+      "name": "toast/color/text/description",
+      "id": "VariableID:1096:5",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-text-description)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-strong",
+          "semanticId": "VariableID:8:197",
+          "primitive": "neutral/600",
+          "primitiveId": "VariableID:11:82"
+        },
+        "Administrativo": {
+          "semantic": "neutral-strong",
+          "semanticId": "VariableID:8:197",
+          "primitive": "neutral/600",
+          "primitiveId": "VariableID:11:82"
+        },
+        "Servicios": {
+          "semantic": "neutral-strong",
+          "semanticId": "VariableID:8:197",
+          "primitive": "neutral/600",
+          "primitiveId": "VariableID:11:82"
+        },
+        "Personas": {
+          "semantic": "neutral-strong",
+          "semanticId": "VariableID:8:197",
+          "primitive": "neutral/600",
+          "primitiveId": "VariableID:11:82"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/neutral",
+      "id": "VariableID:1096:6",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-neutral)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-medium",
+          "semanticId": "VariableID:8:196",
+          "primitive": "neutral/500",
+          "primitiveId": "VariableID:11:89"
+        },
+        "Administrativo": {
+          "semantic": "neutral-medium",
+          "semanticId": "VariableID:8:196",
+          "primitive": "neutral/500",
+          "primitiveId": "VariableID:11:89"
+        },
+        "Servicios": {
+          "semantic": "neutral-medium",
+          "semanticId": "VariableID:8:196",
+          "primitive": "neutral/500",
+          "primitiveId": "VariableID:11:89"
+        },
+        "Personas": {
+          "semantic": "neutral-medium",
+          "semanticId": "VariableID:8:196",
+          "primitive": "neutral/500",
+          "primitiveId": "VariableID:11:89"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/info",
+      "id": "VariableID:1096:7",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-info)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Administrativo": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Servicios": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Personas": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/success",
+      "id": "VariableID:1096:8",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-success)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Administrativo": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Servicios": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Personas": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/warning",
+      "id": "VariableID:1096:9",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-warning)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Administrativo": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Servicios": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Personas": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/error",
+      "id": "VariableID:1096:10",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-error)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Administrativo": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Servicios": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Personas": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        }
+      }
+    },
+    {
+      "name": "toast/color/accent/loading",
+      "id": "VariableID:1096:11",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-accent-loading)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "brand-default",
+          "semanticId": "VariableID:8:180",
+          "primitive": "blue/400",
+          "primitiveId": "VariableID:11:16"
+        },
+        "Administrativo": {
+          "semantic": "brand-administrativo-default",
+          "semanticId": "VariableID:8:189",
+          "primitive": "green/500",
+          "primitiveId": "VariableID:11:76"
+        },
+        "Servicios": {
+          "semantic": "brand-servicios-default",
+          "semanticId": "VariableID:8:203",
+          "primitive": "orange/600",
+          "primitiveId": "VariableID:11:96"
+        },
+        "Personas": {
+          "semantic": "brand-personas-default",
+          "semanticId": "VariableID:8:210",
+          "primitive": "purple/500",
+          "primitiveId": "VariableID:11:104"
+        }
+      }
+    },
+    {
+      "name": "toast/color/icon/neutral",
+      "id": "VariableID:1096:12",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-icon-neutral)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Administrativo": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Servicios": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        },
+        "Personas": {
+          "semantic": "neutral-maximum",
+          "semanticId": "VariableID:8:200",
+          "primitive": "neutral/900",
+          "primitiveId": "VariableID:11:85"
+        }
+      }
+    },
+    {
+      "name": "toast/color/icon/info",
+      "id": "VariableID:1096:13",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-icon-info)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Administrativo": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Servicios": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        },
+        "Personas": {
+          "semantic": "information-default",
+          "semanticId": "VariableID:8:184",
+          "primitive": "cyan/600",
+          "primitiveId": "VariableID:11:22"
+        }
+      }
+    },
+    {
+      "name": "toast/color/icon/success",
+      "id": "VariableID:1096:14",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-icon-success)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Administrativo": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Servicios": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        },
+        "Personas": {
+          "semantic": "positive-default",
+          "semanticId": "VariableID:8:186",
+          "primitive": "emerald/600",
+          "primitiveId": "VariableID:11:31"
+        }
+      }
+    },
+    {
+      "name": "toast/color/icon/warning",
+      "id": "VariableID:1096:15",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-icon-warning)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Administrativo": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Servicios": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        },
+        "Personas": {
+          "semantic": "warning-default",
+          "semanticId": "VariableID:8:176",
+          "primitive": "amber/600",
+          "primitiveId": "VariableID:11:4"
+        }
+      }
+    },
+    {
+      "name": "toast/color/icon/error",
+      "id": "VariableID:1096:16",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-icon-error)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Administrativo": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Servicios": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        },
+        "Personas": {
+          "semantic": "danger-default",
+          "semanticId": "VariableID:8:214",
+          "primitive": "red/600",
+          "primitiveId": "VariableID:11:120"
+        }
+      }
+    },
+    {
+      "name": "toast/color/effect/shadow",
+      "id": "VariableID:1096:17",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-color-effect-shadow)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "shadow-md",
+          "semanticId": "VariableID:8:289",
+          "primitive": "shadow/md",
+          "primitiveId": "VariableID:11:127"
+        },
+        "Administrativo": {
+          "semantic": "shadow-md",
+          "semanticId": "VariableID:8:289",
+          "primitive": "shadow/md",
+          "primitiveId": "VariableID:11:127"
+        },
+        "Servicios": {
+          "semantic": "shadow-md",
+          "semanticId": "VariableID:8:289",
+          "primitive": "shadow/md",
+          "primitiveId": "VariableID:11:127"
+        },
+        "Personas": {
+          "semantic": "shadow-md",
+          "semanticId": "VariableID:8:289",
+          "primitive": "shadow/md",
+          "primitiveId": "VariableID:11:127"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/none",
+      "id": "VariableID:1096:18",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-none)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-none",
+          "semanticId": "VariableID:8:217",
+          "primitive": "spacing/0",
+          "primitiveId": "VariableID:11:153"
+        },
+        "Administrativo": {
+          "semantic": "spacing-none",
+          "semanticId": "VariableID:8:217",
+          "primitive": "spacing/0",
+          "primitiveId": "VariableID:11:153"
+        },
+        "Servicios": {
+          "semantic": "spacing-none",
+          "semanticId": "VariableID:8:217",
+          "primitive": "spacing/0",
+          "primitiveId": "VariableID:11:153"
+        },
+        "Personas": {
+          "semantic": "spacing-none",
+          "semanticId": "VariableID:8:217",
+          "primitive": "spacing/0",
+          "primitiveId": "VariableID:11:153"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/lg",
+      "id": "VariableID:1096:19",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-lg)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-lg",
+          "semanticId": "VariableID:8:255",
+          "primitive": "spacing/16",
+          "primitiveId": "VariableID:11:159"
+        },
+        "Administrativo": {
+          "semantic": "spacing-lg",
+          "semanticId": "VariableID:8:255",
+          "primitive": "spacing/16",
+          "primitiveId": "VariableID:11:159"
+        },
+        "Servicios": {
+          "semantic": "spacing-lg",
+          "semanticId": "VariableID:8:255",
+          "primitive": "spacing/16",
+          "primitiveId": "VariableID:11:159"
+        },
+        "Personas": {
+          "semantic": "spacing-lg",
+          "semanticId": "VariableID:8:255",
+          "primitive": "spacing/16",
+          "primitiveId": "VariableID:11:159"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/md",
+      "id": "VariableID:1096:20",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-md)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-md",
+          "semanticId": "VariableID:8:246",
+          "primitive": "spacing/12",
+          "primitiveId": "VariableID:11:156"
+        },
+        "Administrativo": {
+          "semantic": "spacing-md",
+          "semanticId": "VariableID:8:246",
+          "primitive": "spacing/12",
+          "primitiveId": "VariableID:11:156"
+        },
+        "Servicios": {
+          "semantic": "spacing-md",
+          "semanticId": "VariableID:8:246",
+          "primitive": "spacing/12",
+          "primitiveId": "VariableID:11:156"
+        },
+        "Personas": {
+          "semantic": "spacing-md",
+          "semanticId": "VariableID:8:246",
+          "primitive": "spacing/12",
+          "primitiveId": "VariableID:11:156"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/xs",
+      "id": "VariableID:1096:21",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-xs)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-xs",
+          "semanticId": "VariableID:8:253",
+          "primitive": "spacing/4",
+          "primitiveId": "VariableID:11:157"
+        },
+        "Administrativo": {
+          "semantic": "spacing-xs",
+          "semanticId": "VariableID:8:253",
+          "primitive": "spacing/4",
+          "primitiveId": "VariableID:11:157"
+        },
+        "Servicios": {
+          "semantic": "spacing-xs",
+          "semanticId": "VariableID:8:253",
+          "primitive": "spacing/4",
+          "primitiveId": "VariableID:11:157"
+        },
+        "Personas": {
+          "semantic": "spacing-xs",
+          "semanticId": "VariableID:8:253",
+          "primitive": "spacing/4",
+          "primitiveId": "VariableID:11:157"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/sm",
+      "id": "VariableID:1096:22",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-sm)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Administrativo": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Servicios": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Personas": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        }
+      }
+    },
+    {
+      "name": "toast/radius/container",
+      "id": "VariableID:1096:23",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-radius-container)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "radius-md",
+          "semanticId": "VariableID:8:271",
+          "primitive": "radius/8",
+          "primitiveId": "VariableID:11:113"
+        },
+        "Administrativo": {
+          "semantic": "radius-md",
+          "semanticId": "VariableID:8:271",
+          "primitive": "radius/8",
+          "primitiveId": "VariableID:11:113"
+        },
+        "Servicios": {
+          "semantic": "radius-md",
+          "semanticId": "VariableID:8:271",
+          "primitive": "radius/8",
+          "primitiveId": "VariableID:11:113"
+        },
+        "Personas": {
+          "semantic": "radius-md",
+          "semanticId": "VariableID:8:271",
+          "primitive": "radius/8",
+          "primitiveId": "VariableID:11:113"
+        }
+      }
+    },
+    {
+      "name": "toast/size/width",
+      "id": "VariableID:1096:24",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-width)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "size-374",
+          "semanticId": "VariableID:451:4",
+          "primitive": "size/374",
+          "primitiveId": "VariableID:451:2"
+        },
+        "Administrativo": {
+          "semantic": "size-374",
+          "semanticId": "VariableID:451:4",
+          "primitive": "size/374",
+          "primitiveId": "VariableID:451:2"
+        },
+        "Servicios": {
+          "semantic": "size-374",
+          "semanticId": "VariableID:451:4",
+          "primitive": "size/374",
+          "primitiveId": "VariableID:451:2"
+        },
+        "Personas": {
+          "semantic": "size-374",
+          "semanticId": "VariableID:451:4",
+          "primitive": "size/374",
+          "primitiveId": "VariableID:451:2"
+        }
+      }
+    },
+    {
+      "name": "toast/size/icon",
+      "id": "VariableID:1096:25",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-icon)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "size-2xl",
+          "semanticId": "VariableID:8:264",
+          "primitive": "size/2xl",
+          "primitiveId": "VariableID:11:131"
+        },
+        "Administrativo": {
+          "semantic": "size-2xl",
+          "semanticId": "VariableID:8:264",
+          "primitive": "size/2xl",
+          "primitiveId": "VariableID:11:131"
+        },
+        "Servicios": {
+          "semantic": "size-2xl",
+          "semanticId": "VariableID:8:264",
+          "primitive": "size/2xl",
+          "primitiveId": "VariableID:11:131"
+        },
+        "Personas": {
+          "semantic": "size-2xl",
+          "semanticId": "VariableID:8:264",
+          "primitive": "size/2xl",
+          "primitiveId": "VariableID:11:131"
+        }
+      }
+    },
+    {
+      "name": "toast/size/accent-width",
+      "id": "VariableID:1096:26",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-accent-width)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "size-xs",
+          "semanticId": "VariableID:8:260",
+          "primitive": "size/xs",
+          "primitiveId": "VariableID:11:137"
+        },
+        "Administrativo": {
+          "semantic": "size-xs",
+          "semanticId": "VariableID:8:260",
+          "primitive": "size/xs",
+          "primitiveId": "VariableID:11:137"
+        },
+        "Servicios": {
+          "semantic": "size-xs",
+          "semanticId": "VariableID:8:260",
+          "primitive": "size/xs",
+          "primitiveId": "VariableID:11:137"
+        },
+        "Personas": {
+          "semantic": "size-xs",
+          "semanticId": "VariableID:8:260",
+          "primitive": "size/xs",
+          "primitiveId": "VariableID:11:137"
+        }
+      }
+    },
+    {
+      "name": "toast/border/width-regular",
+      "id": "VariableID:1096:27",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-border-width-regular)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "stroke-xs",
+          "semanticId": "VariableID:8:250",
+          "primitive": "stroke/1",
+          "primitiveId": "VariableID:11:169"
+        },
+        "Administrativo": {
+          "semantic": "stroke-xs",
+          "semanticId": "VariableID:8:250",
+          "primitive": "stroke/1",
+          "primitiveId": "VariableID:11:169"
+        },
+        "Servicios": {
+          "semantic": "stroke-xs",
+          "semanticId": "VariableID:8:250",
+          "primitive": "stroke/1",
+          "primitiveId": "VariableID:11:169"
+        },
+        "Personas": {
+          "semantic": "stroke-xs",
+          "semanticId": "VariableID:8:250",
+          "primitive": "stroke/1",
+          "primitiveId": "VariableID:11:169"
+        }
+      }
+    },
+    {
+      "name": "toast/font/family",
+      "id": "VariableID:1096:28",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-family)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-family-base",
+          "semanticId": "VariableID:8:220",
+          "primitive": "font-family/manrope",
+          "primitiveId": "VariableID:11:38"
+        },
+        "Administrativo": {
+          "semantic": "font-family-base",
+          "semanticId": "VariableID:8:220",
+          "primitive": "font-family/manrope",
+          "primitiveId": "VariableID:11:38"
+        },
+        "Servicios": {
+          "semantic": "font-family-base",
+          "semanticId": "VariableID:8:220",
+          "primitive": "font-family/manrope",
+          "primitiveId": "VariableID:11:38"
+        },
+        "Personas": {
+          "semantic": "font-family-base",
+          "semanticId": "VariableID:8:220",
+          "primitive": "font-family/manrope",
+          "primitiveId": "VariableID:11:38"
+        }
+      }
+    },
+    {
+      "name": "toast/font/size-title",
+      "id": "VariableID:1096:29",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-size-title)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Administrativo": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Servicios": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Personas": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        }
+      }
+    },
+    {
+      "name": "toast/font/size-description",
+      "id": "VariableID:1096:30",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-size-description)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Administrativo": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Servicios": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        },
+        "Personas": {
+          "semantic": "font-size-sm",
+          "semanticId": "VariableID:8:226",
+          "primitive": "font-size/14",
+          "primitiveId": "VariableID:11:59"
+        }
+      }
+    },
+    {
+      "name": "toast/font/line-height",
+      "id": "VariableID:1096:31",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-line-height)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-line-height-sm",
+          "semanticId": "VariableID:8:235",
+          "primitive": "font-line-height/20",
+          "primitiveId": "VariableID:11:48"
+        },
+        "Administrativo": {
+          "semantic": "font-line-height-sm",
+          "semanticId": "VariableID:8:235",
+          "primitive": "font-line-height/20",
+          "primitiveId": "VariableID:11:48"
+        },
+        "Servicios": {
+          "semantic": "font-line-height-sm",
+          "semanticId": "VariableID:8:235",
+          "primitive": "font-line-height/20",
+          "primitiveId": "VariableID:11:48"
+        },
+        "Personas": {
+          "semantic": "font-line-height-sm",
+          "semanticId": "VariableID:8:235",
+          "primitive": "font-line-height/20",
+          "primitiveId": "VariableID:11:48"
+        }
+      }
+    },
+    {
+      "name": "toast/font/semibold",
+      "id": "VariableID:1096:32",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-semibold)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-weight-semibold",
+          "semanticId": "VariableID:8:223",
+          "primitive": "font-weight/semibold",
+          "primitiveId": "VariableID:11:68"
+        },
+        "Administrativo": {
+          "semantic": "font-weight-semibold",
+          "semanticId": "VariableID:8:223",
+          "primitive": "font-weight/semibold",
+          "primitiveId": "VariableID:11:68"
+        },
+        "Servicios": {
+          "semantic": "font-weight-semibold",
+          "semanticId": "VariableID:8:223",
+          "primitive": "font-weight/semibold",
+          "primitiveId": "VariableID:11:68"
+        },
+        "Personas": {
+          "semantic": "font-weight-semibold",
+          "semanticId": "VariableID:8:223",
+          "primitive": "font-weight/semibold",
+          "primitiveId": "VariableID:11:68"
+        }
+      }
+    },
+    {
+      "name": "toast/font/regular",
+      "id": "VariableID:1096:33",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-regular)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-weight-regular",
+          "semanticId": "VariableID:8:221",
+          "primitive": "font-weight/regular",
+          "primitiveId": "VariableID:11:69"
+        },
+        "Administrativo": {
+          "semantic": "font-weight-regular",
+          "semanticId": "VariableID:8:221",
+          "primitive": "font-weight/regular",
+          "primitiveId": "VariableID:11:69"
+        },
+        "Servicios": {
+          "semantic": "font-weight-regular",
+          "semanticId": "VariableID:8:221",
+          "primitive": "font-weight/regular",
+          "primitiveId": "VariableID:11:69"
+        },
+        "Personas": {
+          "semantic": "font-weight-regular",
+          "semanticId": "VariableID:8:221",
+          "primitive": "font-weight/regular",
+          "primitiveId": "VariableID:11:69"
+        }
+      }
+    },
+    {
+      "name": "toast/font/tracking",
+      "id": "VariableID:1096:34",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-font-tracking)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "font-letter-spacing-normal",
+          "semanticId": "VariableID:8:243",
+          "primitive": "font-letter-spacing/normal",
+          "primitiveId": "VariableID:11:41"
+        },
+        "Administrativo": {
+          "semantic": "font-letter-spacing-normal",
+          "semanticId": "VariableID:8:243",
+          "primitive": "font-letter-spacing/normal",
+          "primitiveId": "VariableID:11:41"
+        },
+        "Servicios": {
+          "semantic": "font-letter-spacing-normal",
+          "semanticId": "VariableID:8:243",
+          "primitive": "font-letter-spacing/normal",
+          "primitiveId": "VariableID:11:41"
+        },
+        "Personas": {
+          "semantic": "font-letter-spacing-normal",
+          "semanticId": "VariableID:8:243",
+          "primitive": "font-letter-spacing/normal",
+          "primitiveId": "VariableID:11:41"
+        }
+      }
+    },
+    {
+      "name": "toast/size/shadow-offset-y",
+      "id": "VariableID:1096:35",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-shadow-offset-y)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Administrativo": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Servicios": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        },
+        "Personas": {
+          "semantic": "spacing-sm",
+          "semanticId": "VariableID:8:254",
+          "primitive": "spacing/8",
+          "primitiveId": "VariableID:11:158"
+        }
+      }
+    },
+    {
+      "name": "toast/size/shadow-blur",
+      "id": "VariableID:1096:36",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-shadow-blur)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Administrativo": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Servicios": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Personas": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        }
+      }
+    },
+    {
+      "name": "toast/size/shadow-spread",
+      "id": "VariableID:1096:37",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-size-shadow-spread)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-negative-2",
+          "semanticId": "VariableID:8:291",
+          "primitive": "spacing/negative-2",
+          "primitiveId": "VariableID:11:167"
+        },
+        "Administrativo": {
+          "semantic": "spacing-negative-2",
+          "semanticId": "VariableID:8:291",
+          "primitive": "spacing/negative-2",
+          "primitiveId": "VariableID:11:167"
+        },
+        "Servicios": {
+          "semantic": "spacing-negative-2",
+          "semanticId": "VariableID:8:291",
+          "primitive": "spacing/negative-2",
+          "primitiveId": "VariableID:11:167"
+        },
+        "Personas": {
+          "semantic": "spacing-negative-2",
+          "semanticId": "VariableID:8:291",
+          "primitive": "spacing/negative-2",
+          "primitiveId": "VariableID:11:167"
+        }
+      }
+    },
+    {
+      "name": "toast/spacing/viewport-inset",
+      "id": "VariableID:1096:38",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--toast-spacing-viewport-inset)"
+      },
+      "modes": {
+        "Contable": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Administrativo": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Servicios": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        },
+        "Personas": {
+          "semantic": "spacing-xl",
+          "semanticId": "VariableID:8:256",
+          "primitive": "spacing/24",
+          "primitiveId": "VariableID:11:160"
+        }
+      }
+    }
+  ],
+  "doc": "1098:116"
+}

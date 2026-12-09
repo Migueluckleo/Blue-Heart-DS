@@ -63,6 +63,16 @@ def build():
             'dismissLabel': snackbar['props']['showDismiss']['label'],
         }
         output['src/generated/snackbar-behavior.json'] = json.dumps(behavior, ensure_ascii=False, indent=2) + '\n'
+    if 'TOAST-001' in active:
+        toast = json.loads((ROOT/'specs/data/toast.v1.0.0.json').read_text())
+        behavior = {
+            'maxVisible': toast['interaction']['maxVisible'],
+            'descriptionMaxLines': toast['layout']['descriptionMaxLines'],
+            'dismissLabel': toast['controls']['dismiss']['label'],
+            'types': {name: {key: row[key] for key in ('durationMs', 'liveRole')}
+                      for name, row in toast['types'].items()},
+        }
+        output['src/generated/toast-behavior.json'] = json.dumps(behavior, ensure_ascii=False, indent=2) + '\n'
     if 'CHARACTERS-001' in active:
         import characters
         output.update(characters.build(ROOT))

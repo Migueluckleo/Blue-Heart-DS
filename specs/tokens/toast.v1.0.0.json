@@ -1,0 +1,1104 @@
+{
+  "schema_version": 1,
+  "contract": "TOAST-001",
+  "version": "1.0.0",
+  "source_file_key": "M7R0yrVYgJYGKB7JvJMd1C",
+  "source_node_id": "2057:135",
+  "collections": [
+    {
+      "name": "component",
+      "modes": [
+        {
+          "name": "Contable",
+          "modeId": "Contable"
+        },
+        {
+          "name": "Administrativo",
+          "modeId": "Administrativo"
+        },
+        {
+          "name": "Servicios",
+          "modeId": "Servicios"
+        },
+        {
+          "name": "Personas",
+          "modeId": "Personas"
+        }
+      ],
+      "variables": [
+        {
+          "id": "toast:component:toast/color/bg/surface",
+          "name": "toast/color/bg/surface",
+          "resolvedType": "COLOR",
+          "description": "Toast · color bg surface.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-bg-surface)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:37"
+        },
+        {
+          "id": "toast:component:toast/color/stroke/container",
+          "name": "toast/color/stroke/container",
+          "resolvedType": "COLOR",
+          "description": "Toast · color stroke container.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-stroke-container)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:168"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:38"
+        },
+        {
+          "id": "toast:component:toast/color/text/title",
+          "name": "toast/color/text/title",
+          "resolvedType": "COLOR",
+          "description": "Toast · color text title.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-text-title)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:39"
+        },
+        {
+          "id": "toast:component:toast/color/text/description",
+          "name": "toast/color/text/description",
+          "resolvedType": "COLOR",
+          "description": "Toast · color text description.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-text-description)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:171"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:40"
+        },
+        {
+          "id": "toast:component:toast/color/accent/neutral",
+          "name": "toast/color/accent/neutral",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent neutral.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-neutral)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:170"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:41"
+        },
+        {
+          "id": "toast:component:toast/color/accent/info",
+          "name": "toast/color/accent/info",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent info.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-info)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:42"
+        },
+        {
+          "id": "toast:component:toast/color/accent/success",
+          "name": "toast/color/accent/success",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent success.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-success)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:43"
+        },
+        {
+          "id": "toast:component:toast/color/accent/warning",
+          "name": "toast/color/accent/warning",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent warning.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-warning)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:44"
+        },
+        {
+          "id": "toast:component:toast/color/accent/error",
+          "name": "toast/color/accent/error",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent error.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-error)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:45"
+        },
+        {
+          "id": "toast:component:toast/color/accent/loading",
+          "name": "toast/color/accent/loading",
+          "resolvedType": "COLOR",
+          "description": "Toast · color accent loading.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-accent-loading)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:154"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:163"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:177"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:184"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:46"
+        },
+        {
+          "id": "toast:component:toast/color/icon/neutral",
+          "name": "toast/color/icon/neutral",
+          "resolvedType": "COLOR",
+          "description": "Toast · color icon neutral.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-icon-neutral)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:174"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:47"
+        },
+        {
+          "id": "toast:component:toast/color/icon/info",
+          "name": "toast/color/icon/info",
+          "resolvedType": "COLOR",
+          "description": "Toast · color icon info.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-icon-info)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:158"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:48"
+        },
+        {
+          "id": "toast:component:toast/color/icon/success",
+          "name": "toast/color/icon/success",
+          "resolvedType": "COLOR",
+          "description": "Toast · color icon success.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-icon-success)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:160"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:49"
+        },
+        {
+          "id": "toast:component:toast/color/icon/warning",
+          "name": "toast/color/icon/warning",
+          "resolvedType": "COLOR",
+          "description": "Toast · color icon warning.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-icon-warning)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:150"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:50"
+        },
+        {
+          "id": "toast:component:toast/color/icon/error",
+          "name": "toast/color/icon/error",
+          "resolvedType": "COLOR",
+          "description": "Toast · color icon error.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-icon-error)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:188"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:51"
+        },
+        {
+          "id": "toast:component:toast/color/effect/shadow",
+          "name": "toast/color/effect/shadow",
+          "resolvedType": "COLOR",
+          "description": "Toast · color effect shadow.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-color-effect-shadow)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:3"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:52"
+        },
+        {
+          "id": "toast:component:toast/spacing/none",
+          "name": "toast/spacing/none",
+          "resolvedType": "FLOAT",
+          "description": "Toast · spacing none.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-none)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:53"
+        },
+        {
+          "id": "toast:component:toast/spacing/lg",
+          "name": "toast/spacing/lg",
+          "resolvedType": "FLOAT",
+          "description": "Toast · spacing lg.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-lg)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:229"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:54"
+        },
+        {
+          "id": "toast:component:toast/spacing/md",
+          "name": "toast/spacing/md",
+          "resolvedType": "FLOAT",
+          "description": "Toast · spacing md.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-md)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:55"
+        },
+        {
+          "id": "toast:component:toast/spacing/xs",
+          "name": "toast/spacing/xs",
+          "resolvedType": "FLOAT",
+          "description": "Toast · spacing xs.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-xs)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:56"
+        },
+        {
+          "id": "toast:component:toast/spacing/sm",
+          "name": "toast/spacing/sm",
+          "resolvedType": "FLOAT",
+          "description": "Toast · spacing sm.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-sm)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:57"
+        },
+        {
+          "id": "toast:component:toast/radius/container",
+          "name": "toast/radius/container",
+          "resolvedType": "FLOAT",
+          "description": "Toast · radius container.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-radius-container)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:245"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:58"
+        },
+        {
+          "id": "toast:component:toast/size/width",
+          "name": "toast/size/width",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size width.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "document-viewer:semantic:size-374"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "document-viewer:semantic:size-374"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "document-viewer:semantic:size-374"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "document-viewer:semantic:size-374"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:59"
+        },
+        {
+          "id": "toast:component:toast/size/icon",
+          "name": "toast/size/icon",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size icon.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-icon)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:60"
+        },
+        {
+          "id": "toast:component:toast/size/accent-width",
+          "name": "toast/size/accent-width",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size accent-width.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-accent-width)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:234"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:234"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:234"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:234"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:61"
+        },
+        {
+          "id": "toast:component:toast/border/width-regular",
+          "name": "toast/border/width-regular",
+          "resolvedType": "FLOAT",
+          "description": "Toast · border width-regular.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-border-width-regular)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:224"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:62"
+        },
+        {
+          "id": "toast:component:toast/font/family",
+          "name": "toast/font/family",
+          "resolvedType": "STRING",
+          "description": "Toast · font family.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-family)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:63"
+        },
+        {
+          "id": "toast:component:toast/font/size-title",
+          "name": "toast/font/size-title",
+          "resolvedType": "FLOAT",
+          "description": "Toast · font size-title.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-size-title)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:64"
+        },
+        {
+          "id": "toast:component:toast/font/size-description",
+          "name": "toast/font/size-description",
+          "resolvedType": "FLOAT",
+          "description": "Toast · font size-description.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-size-description)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:65"
+        },
+        {
+          "id": "toast:component:toast/font/line-height",
+          "name": "toast/font/line-height",
+          "resolvedType": "FLOAT",
+          "description": "Toast · font line-height.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-line-height)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:66"
+        },
+        {
+          "id": "toast:component:toast/font/semibold",
+          "name": "toast/font/semibold",
+          "resolvedType": "STRING",
+          "description": "Toast · font semibold.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-semibold)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:197"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:67"
+        },
+        {
+          "id": "toast:component:toast/font/regular",
+          "name": "toast/font/regular",
+          "resolvedType": "STRING",
+          "description": "Toast · font regular.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-regular)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:195"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:68"
+        },
+        {
+          "id": "toast:component:toast/font/tracking",
+          "name": "toast/font/tracking",
+          "resolvedType": "FLOAT",
+          "description": "Toast · font tracking.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-font-tracking)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:69"
+        },
+        {
+          "id": "toast:component:toast/size/shadow-offset-y",
+          "name": "toast/size/shadow-offset-y",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size shadow-offset-y.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-shadow-offset-y)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:71"
+        },
+        {
+          "id": "toast:component:toast/size/shadow-blur",
+          "name": "toast/size/shadow-blur",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size shadow-blur.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-shadow-blur)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:72"
+        },
+        {
+          "id": "toast:component:toast/size/shadow-spread",
+          "name": "toast/size/shadow-spread",
+          "resolvedType": "FLOAT",
+          "description": "Toast · size shadow-spread.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-size-shadow-spread)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:393:7"
+            }
+          },
+          "sourceFigmaId": "VariableID:2054:73"
+        },
+        {
+          "id": "toast:component:toast/spacing/viewport-inset",
+          "name": "toast/spacing/viewport-inset",
+          "resolvedType": "FLOAT",
+          "description": "Separación de 24 px desde los bordes superior y final de la ventana.",
+          "scopes": [],
+          "codeSyntax": {
+            "WEB": "var(--toast-spacing-viewport-inset)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:230"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

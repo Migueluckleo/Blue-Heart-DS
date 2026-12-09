@@ -51,6 +51,7 @@
 - [Table cell](table-cell.md) · TABLE-CELL-001
 - [Tabs](tabs.md) · TABS-001
 - [Text Area](text-area.md) · TEXT-AREA-001
+- [Toast](toast.md) · TOAST-001
 - [Toggle](toggle.md) · TOGGLE-001
 - [Tooltip](tooltip.md) · TOOLTIP-001
 - [Top bar](top-bar.md) · TOP-BAR-001
