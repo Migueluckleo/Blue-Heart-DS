@@ -2,7 +2,7 @@
 contract_schema: sdd-project/0.2
 amendment_id: CHARACTERS-IDENTITY-CHAIN-001
 base_contract_id: FOUNDATIONS-BLUEHEART-VARIABLES-001
-base_contract: specs/foundations/blueheart-variables.contract.v0.1.2.md
+base_contract: specs/foundations/blueheart-variables.contract.v0.1.3.md
 type: amendment
 status: DELEGATED_FOR_BUILD
 version: 1.0.0

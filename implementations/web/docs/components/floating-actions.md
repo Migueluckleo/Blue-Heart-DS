@@ -65,9 +65,9 @@ export function FloatingActionsExample() {
           onSelect:scope=>setCount(scope==='page'?50:2600),
         }}
         actions={<>
-          <Button variant="text" label="Descargar XML" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
+          <Button variant="text" size="large" label="Descargar XML" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
             onClick={()=>setMessage(`Selección de muestra para XML: ${countLabel} comprobantes.`)}/>
-          <Button variant="text" label="Descargar PDF" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
+          <Button variant="text" size="large" label="Descargar PDF" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
             onClick={()=>setMessage(`Selección de muestra para PDF: ${countLabel} comprobantes.`)}/>
         </>}
         onDismiss={()=>{setCount(0);document.getElementById('demo-floating-open')?.focus();}}/>
@@ -138,7 +138,8 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [floating-actions.selection-scope.amendment.v1.0.0.md](../../../../specs/components/floating-actions.selection-scope.amendment.v1.0.0.md) · SHA-256 `f213b87b9dccc7f079c42a887b46b6c122913962f90307ecb538b96e3014013b`.
 - [floating-actions.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md) · SHA-256 `d8db4f9a247f5c790381dcf7620b8feba23c5500a7e561eab9bf2d5ed5a0c2ee`.
 - [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
-- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `467f7395b693f09b9afc4d4f26acb7f0a086de04b5496bc7647be75c7d4e39e6`.
+- [feedback.contextual-temporary.amendment.v1.0.0.md](../../../../specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md) · SHA-256 `cc41018c107b8c934a9057ffabc7405735537c365746d050e0914d5a3d9a4127`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

@@ -206,3 +206,20 @@ SRC-SNACKBAR-001 · Selección solicitada por el usuario del [Área de trabajo 2
 ## Toast · 2026-12-08
 
 SRC-TOAST-001 · [Área de trabajo 2057:135](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=2057-135). [Snapshot](../sources/figma-snapshots/toast-2026-12-08/source.json) SHA-256 92b5805e4f7c7731ba6ee3ba4e1302a4419aaa61cd8dd0eaafe35e578ee351ca. Destino AI Blueheart DS Oficial.
+
+## Beta · BETA-001
+
+[Set de origen 2340:263](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=2340-263) · [Captura](../sources/figma-snapshots/beta-2026-12-10/source.json) · [Muestra de navegación](../sources/figma-snapshots/beta-2026-12-10/sidebar-example.json).
+
+
+## SRC-INLINE-SNACKBAR-CONTEXTUAL-USAGE-2026-12-11
+
+Petición «vuelvelo md», posterior al PDF de Inline Notification/Snackbar de 20 páginas entregado en este chat. Adopción de guías y patrones de uso, incluida coexistencia con selección. [Registro, SHA-256, fuentes revisadas y evidencia previa](../sources/inventories/inline-snackbar-contextual-usage.approval.2026-12-11.json). No es autorización de escritura Figma, instalación ni publicación; Toast se referencia desde su contrato posterior existente.
+
+## SRC-CONTEXTUAL-GUIDES-APPROVAL-2026-12-17
+
+[Aprobación del usuario y huellas del PDF, Markdown y evidencias](../sources/inventories/contextual-guides.approval.2026-12-17.json). Fecha 2026-12-17. Autoridad sobre el uso contextual dentro de los contratos vigentes.
+
+## Section Header · 2026-12-22
+
+SRC-SECTION-HEADER-20261222 · [Selección 1404:39799](https://www.figma.com/design/9joCtnaaFn4M9SUabOjdBz/Anticipa-%7C-Blue-heart?node-id=1404-39799) del archivo Anticipa, fuente de solo lectura para sustituir el maestro. [Lectura estructurada](../sources/figma-snapshots/section-header-2026-12-22/selection.json).

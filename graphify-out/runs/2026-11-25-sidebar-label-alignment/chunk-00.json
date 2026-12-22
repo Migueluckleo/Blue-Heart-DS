@@ -1,0 +1,378 @@
+{
+  "nodes": [
+    {
+      "id": "implementations_web_src_styles_expanded_navigation_item_geometry",
+      "label": "Expanded navigation item owns its internal padding and gap",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L948-L952",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The vertical expanded target overrides generic item spacing with medium block padding, leading start padding, and content gap. Sidebar spacing is not used to supply these insets."
+    },
+    {
+      "id": "implementations_web_src_styles_menu_item_spacing_roles",
+      "label": "Menu item medium, leading, and content spacing roles",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L948-L952",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The expanded item uses menu-item component variables for the three independent spacing responsibilities."
+    },
+    {
+      "id": "implementations_web_src_styles_navigation_label_truncation",
+      "label": "Navigation label absorbs available width and truncates to one line",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L982",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Flex growth plus min-inline-size zero, hidden overflow, ellipsis and nowrap preserve a fixed item width while its label fits the remaining space."
+    },
+    {
+      "id": "implementations_web_src_styles_active_navigation_shape_layering",
+      "label": "Active navigation shape is isolated behind the item content",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L925-L962",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The item target creates an isolated stacking context and the active background pseudo-element is absolutely positioned with negative z-index and a clipped source path, so it does not contribute to content layout."
+    },
+    {
+      "id": "implementations_web_src_styles_component_owned_token_styling",
+      "label": "Component-owned token styling",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L905-L952",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Component styles express dimensions, typography and spacing with variables from their own component namespace rather than product-content tokens."
+    },
+    {
+      "id": "implementations_web_src_styles_keyboard_focus_visibility",
+      "label": "Keyboard focus visibility",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L126-L129;L175-L184;L969-L972",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Focus-visible selectors and the button data-focus state determine where focus treatment is drawn; hover does not itself activate those selectors."
+    },
+    {
+      "id": "implementations_web_src_styles_focus_cues_preserve_control_geometry",
+      "label": "Focus cues preserve control geometry",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L126-L129;L175-L184;L969-L972",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Chip uses an outline, Button draws a pointer-transparent absolute pseudo-element, and Menu item uses an outline with offset; these cues do not allocate a new flow box."
+    },
+    {
+      "id": "implementations_web_src_styles_button_loading_geometry_reservation",
+      "label": "Button loading layers reserve their geometry",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L185-L193",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The reserve is an inline grid, layers share grid area 1/1, and inactive layers use visibility hidden rather than display none. This retains their geometry when the visible layer changes."
+    },
+    {
+      "id": "implementations_web_src_styles_loader_reduced_motion",
+      "label": "Loader reduced-motion adaptation",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L200-L210",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The spinner keeps its stepped rotation but changes animation duration from 0.8 seconds to 1.6 seconds under prefers-reduced-motion reduce."
+    },
+    {
+      "id": "implementations_web_src_styles_appshell_content_insets",
+      "label": "App Shell Content owns navigation and main-region insets",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L1520-L1549",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Shell gap uses the none role. Content uses its component content gap for inter-region separation and lateral/bottom padding while its top inset uses none. Main is a shrinking flex column with the same content gap."
+    },
+    {
+      "id": "implementations_web_src_styles_body_product_composition",
+      "label": "Body tokens style product-specific compositions",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L2830-L2862",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Body product containers and demonstration cards use body-prefixed spacing, surface and typography. Outer demo rows use xl gaps; card interiors use lg padding and md gap, preserving different outer and inner responsibilities."
+    },
+    {
+      "id": "implementations_web_src_styles_viewer_style_ownership_boundary",
+      "label": "Document Viewer internal styles and delivered-product styles have separate token ownership",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L2951-L3067",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The source comment explicitly distinguishes internal Viewer tokens from Body tokens in example content. Viewer structure uses chat-document-viewer tokens, while delivered document toolbar and visualization content use Body tokens."
+    },
+    {
+      "id": "implementations_web_src_styles_viewport_owned_scrolling",
+      "label": "Scrollable viewports own overflow without forcing flex children wider",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L18;L1817-L1824;L3007-L3038",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Table viewport, Dropdown options and document preview own overflow. Shrinking flex children use min-inline-size or min-block-size zero where needed; the conversation example constrains its region so history can scroll."
+    },
+    {
+      "id": "implementations_web_src_styles_sticky_table_actions",
+      "label": "Sticky last-column table actions remain at the viewport edge",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L29-L40",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The last cell of each row becomes right-sticky with z-index and tokenized shadow when sticky actions are enabled, while body action-cell contents remain centered."
+    },
+    {
+      "id": "implementations_web_src_styles_conversation_document_allocation",
+      "label": "Conversation preview allocates fixed chat space and flexible document space",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L3017-L3038",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The preview row uses flex and Shell gap, conversation uses its component width without growing or shrinking, the document flexes, and an expanded document hides the conversation region."
+    },
+    {
+      "id": "implementations_web_src_styles_navigation_label_logical_start_alignment",
+      "label": "Navigation label text aligns to logical start",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L982",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "The .bh-menu-item-label rule explicitly sets text-align to start on the visible title. The rule keeps flex growth, a zero minimum inline size, hidden overflow, ellipsis, and no wrapping."
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementations_web_src_styles_expanded_navigation_item_geometry",
+      "target": "implementations_web_src_styles_menu_item_spacing_roles",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L948-L952",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_expanded_navigation_item_geometry",
+      "target": "implementations_web_src_styles_component_owned_token_styling",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L948-L952",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_expanded_navigation_item_geometry",
+      "target": "implementations_web_src_styles_navigation_label_truncation",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L948-L952;L982",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_active_navigation_shape_layering",
+      "target": "implementations_web_src_styles_expanded_navigation_item_geometry",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L954-L962",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_focus_cues_preserve_control_geometry",
+      "target": "implementations_web_src_styles_keyboard_focus_visibility",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L126-L129;L175-L184;L969-L972",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_focus_cues_preserve_control_geometry",
+      "target": "implementations_web_src_styles_component_owned_token_styling",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L969-L972",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_appshell_content_insets",
+      "target": "implementations_web_src_styles_component_owned_token_styling",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L1520-L1549",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_body_product_composition",
+      "target": "implementations_web_src_styles_component_owned_token_styling",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L2830-L2862",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_viewer_style_ownership_boundary",
+      "target": "implementations_web_src_styles_component_owned_token_styling",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L2951-L3067",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_viewer_style_ownership_boundary",
+      "target": "implementations_web_src_styles_body_product_composition",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L2951;L3039-L3067",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_conversation_document_allocation",
+      "target": "implementations_web_src_styles_viewer_style_ownership_boundary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L3027-L3028",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_conversation_document_allocation",
+      "target": "implementations_web_src_styles_appshell_content_insets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L3017-L3020",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_conversation_document_allocation",
+      "target": "implementations_web_src_styles_viewport_owned_scrolling",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L3029-L3038",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_sticky_table_actions",
+      "target": "implementations_web_src_styles_viewport_owned_scrolling",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L18-L40",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_loader_reduced_motion",
+      "target": "implementations_web_src_styles_button_loading_geometry_reservation",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L185-L210",
+      "weight": 1.0
+    },
+    {
+      "source": "implementations_web_src_styles_navigation_label_logical_start_alignment",
+      "target": "implementations_web_src_styles_navigation_label_truncation",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css",
+      "source_location": "L982",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "implementations_web_src_styles_conversation_document_viewport_layout",
+      "label": "Conversation/document preview couples allocation, scroll containment and token ownership",
+      "nodes": [
+        "implementations_web_src_styles_conversation_document_allocation",
+        "implementations_web_src_styles_viewer_style_ownership_boundary",
+        "implementations_web_src_styles_viewport_owned_scrolling",
+        "implementations_web_src_styles_appshell_content_insets"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/implementations/web/src/styles.css"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "usage_status": "UNAVAILABLE",
+  "usage_note": "Host-side semantic extraction. Prior single-file fragment verified against the exact inverse CSS delta and unchanged prompt. Token usage unavailable."
+}

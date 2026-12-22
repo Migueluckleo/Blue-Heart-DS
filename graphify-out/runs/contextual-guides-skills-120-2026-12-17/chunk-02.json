@@ -1,0 +1,1473 @@
+{
+  "nodes": [
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "label": "CTX-FEEDBACK-AYUDA-2026-12-16-PATTERNS · Feedback, espera y ayuda · Patrones de uso",
+      "file_type": "document",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L4-L16",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Enmienda aprobada que adopta la coordinación contextual y enlaza las recetas completas de sus familias. Las regiones, operaciones y Slots de cada instancia se rigen por su contrato y sus enmiendas vigentes."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "label": "CTX-FEEDBACK-AYUDA-2026-12-16 · Feedback, espera y ayuda",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L25-L35",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "La actividad, el avance medido, los avisos y la ayuda opcional se eligen por la información que necesita la persona y por el contexto donde se presenta."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_actividad_y_medida",
+      "label": "Actividad de Loader y avance medido de Linear Progress",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Loader indica actividad cuando el porcentaje es desconocido. Linear Progress determinado presenta avance medido e indeterminado comunica una espera con total desconocido. Un porcentaje requiere datos de avance fiables."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_resultado_y_permanencia",
+      "label": "Resultado y permanencia de Inline Notification, Snackbar y Toast",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Inline Notification explica una condición junto al contenido. Snackbar confirma brevemente una acción reciente cuya lectura es prescindible. Toast comunica un evento o proceso del sistema a través de contextos."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_duracion_y_cierre_propios",
+      "label": "Duración, cola y cierre de Snackbar y Toast",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Snackbar usa 6 o 10 segundos y una ocurrencia aislada. Toast gestiona una lista con hasta tres avisos visibles y duración por tipo. Warning y error persisten y el host controla loading. Escape, cola y severidad se aplican según la familia. La operación del servidor se controla por separado del cierre del aviso."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ayuda_opcional",
+      "label": "Tooltip y ayuda opcional del anfitrión",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Tooltip amplía un disparador identificable con una burbuja informativa de contenido pasivo. El foco permanece fuera de la burbuja y la información indispensable para continuar o corregir queda visible. El anfitrión controla anclaje, apertura, cierre y colisiones."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_capas_inferiores",
+      "label": "Capas de Floating Actions, Snackbar y Toast",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Floating Actions se centra a 32 px inferiores a partir de dos IDs de tabla seleccionados. Snackbar se centra a 24 px inferiores. El contexto o la secuencia resuelven colisiones con esos offsets. Toast ocupa su posición superior/final propia."
+    },
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_registro_de_instancia",
+      "label": "Registro de instancia, resultado y recuperación en feedback",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L35",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Registrar familia, intención, variante, tamaño, anfitrión, texto, iconos, estado, foco, Slots, datos, tema, resultado y recuperación. Conservar las regiones y operaciones del contrato y las enmiendas de cada familia."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "label": "CTX-IDENTIDAD-MARCA-2026-12-16-PATTERNS · Identidad y marca · Patrones de uso",
+      "file_type": "document",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L4-L16",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Enmienda aprobada que adopta la coordinación contextual y enlaza las recetas completas de sus familias. Las regiones, operaciones y Slots de cada instancia se rigen por su contrato y sus enmiendas vigentes."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "label": "CTX-IDENTIDAD-MARCA-2026-12-16 · Identidad y marca",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L25-L35",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "La representación de identidades, las señales y el arte conservan sus significados y alcances. El control anfitrión aporta la interacción cuando el contexto la requiere."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_identidad_y_accion_del_anfitrion",
+      "label": "Identidad visual e interacción del anfitrión",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Avatar, Avatar Group, Logos y Characters representan identidades. Cuando corresponde, el control anfitrión aporta navegación, nombre y área de interacción."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_senales_distintas",
+      "label": "Disponibilidad, novedades, etapa Beta y atributo Badge",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Presencia indica disponibilidad. Dot de novedades indica novedades. Beta identifica la etapa del módulo y Badge describe el estado o atributo de un dato. La cantidad, los permisos y la urgencia requieren semánticas propias."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_tamano_y_agrupacion",
+      "label": "Tamaño uniforme y cálculo de +N en Avatar Group",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Avatar Group muestra de dos a cuatro avatares o tres y +N cuando hay más de cuatro. Aplica un tamaño uniforme y presenta identidades sin indicadores de presencia. N sale del total real y la consulta de la lista completa requiere un patrón del anfitrión."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_arte_preservado",
+      "label": "Alcance Figma y preservación del arte de Logos",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Logos usa combinaciones reales y colores propios con cero bindings de arte. Se preservan proporciones y variantes autorizadas, con sus isotipos y fondos correspondientes. El alcance general es Figma con excepciones concretas para Header e Inline Notification."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_movimiento_de_characters",
+      "label": "Movimiento de BENI y NAVI y estado textual del anfitrión",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "BENI y NAVI acompañan el estado textual del anfitrión. El estado del proceso aporta avance, disponibilidad de respuesta y éxito. Respetar movimiento reducido y permitir detener un bucle continuo."
+    },
+    {
+      "id": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_registro_de_instancia",
+      "label": "Registro de instancia, resultado y recuperación en identidad",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L35",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Registrar familia, intención, variante, tamaño, anfitrión, texto, iconos, estado, foco, Slots, datos, tema, resultado y recuperación. Conservar las regiones y operaciones del contrato y las enmiendas de cada familia."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "label": "CTX-ESTRUCTURA-NAVEGACION-2026-12-16-PATTERNS · Estructura y navegación · Patrones de uso",
+      "file_type": "document",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L4-L16",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Enmienda aprobada que adopta la coordinación contextual y enlaza las recetas completas de sus familias. Las regiones, operaciones y Slots de cada instancia se rigen por su contrato y sus enmiendas vigentes."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "label": "CTX-ESTRUCTURA-NAVEGACION-2026-12-16 · Estructura y navegación",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L25-L36",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Coordina identidad global, organización de destinos y orientación local con la jerarquía y las operaciones de cada familia. El producto resuelve las transiciones de empresa o cuenta y recupera el foco."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "label": "Tres niveles de estructura y navegación",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Header identifica producto, empresa y cuenta. Sidebar y TopBar organizan destinos. Section Header orienta dentro de la sección y agrupa controles locales. Las acciones globales se ofrecen en el nivel global."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_primer_resultado_completo",
+      "label": "Primer resultado completo del Header",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Una plataforma o función nueva incluye Version, Actions, Company y User interaction en el Header, salvo retirada expresa autorizada en el encargo. Cada zona visible requiere sus objetos de datos o configuración junto a las booleanas."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_espaciado_unico",
+      "label": "Espaciado único de Header, Content y Body",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Header aporta 32 px arriba y a los lados y 0 px abajo. Content aporta una sola separación de 32 px entre Header y cuerpo. Las regiones usan las reglas de Body y los ejemplos de altura se conservan como ejemplos."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ruta_panel_filtro_y_accion",
+      "label": "Ruta, panel, filtro y acción",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Menu Item, TopBar y Sidebar llevan a destinos o expanden ramas. Tabs abre paneles de un mismo contexto, Chip filtra o selecciona y Button ejecuta acciones. Breadcrumb representa la cadena de ancestros."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ubicacion_y_foco",
+      "label": "Ubicación, selección y foco de navegación o edición",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Active, current y selected expresan ubicación o selección según la familia. Focus corresponde a teclado y los controles editables mantienen su foco de edición por clic. La selección y la apertura requieren su interacción prevista."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_empresa_y_cuenta",
+      "label": "Empresa y cuenta, cambios pendientes y recuperación del foco",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Company Selector y User Selector piden al anfitrión que abra una lista o un menú. Open indica el estado de apertura. El producto gestiona datos pendientes, permisos, confirmación del cambio de empresa o sesión y retorno de foco."
+    },
+    {
+      "id": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_registro_de_instancia",
+      "label": "Registro de instancia, resultado y recuperación en navegación",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L36",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Registrar familia, intención, variante, tamaño, anfitrión, texto, iconos, estado, foco, Slots, datos, tema, resultado y recuperación. Conservar las regiones y operaciones del contrato y las enmiendas de cada familia."
+    }
+  ],
+  "edges": [
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "target": "specs_components_loader_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "target": "specs_components_linear_progress_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "target": "specs_components_toast_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16_patterns",
+      "target": "specs_components_tooltip_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_actividad_y_medida",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_resultado_y_permanencia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_duracion_y_cierre_propios",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ayuda_opcional",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_capas_inferiores",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_registro_de_instancia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_loader_contextual_usage_amendment_v1_0_0_loader_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_loader_contextual_usage_amendment_v1_0_0_loader_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_linear_progress_contextual_usage_amendment_v1_0_0_linear_progress_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_linear_progress_contextual_usage_amendment_v1_0_0_linear_progress_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_toast_contextual_usage_amendment_v1_0_0_toast_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_toast_contextual_usage_amendment_v1_0_0_toast_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_tooltip_contextual_usage_amendment_v1_0_0_tooltip_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_components_tooltip_contextual_usage_amendment_v1_0_0_tooltip_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ctx_feedback_ayuda_2026_12_16",
+      "target": "specs_patterns_feedback_contextual_temporary_amendment_v1_0_0_feedback_contextual_temporary_patterns_001",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_actividad_y_medida",
+      "target": "specs_components_loader_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_actividad_y_medida",
+      "target": "specs_components_linear_progress_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_resultado_y_permanencia",
+      "target": "specs_components_inline_notification_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_resultado_y_permanencia",
+      "target": "specs_components_snackbar_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_resultado_y_permanencia",
+      "target": "specs_components_toast_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_ayuda_opcional",
+      "target": "specs_components_tooltip_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_capas_inferiores",
+      "target": "specs_components_floating_actions_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_components_avatar_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_components_avatar_group_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_components_beta_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_components_characters_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16_patterns",
+      "target": "specs_components_logos_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_identidad_y_accion_del_anfitrion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_senales_distintas",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_tamano_y_agrupacion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_arte_preservado",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_movimiento_de_characters",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_registro_de_instancia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_avatar_contextual_usage_amendment_v1_0_0_avatar_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_avatar_contextual_usage_amendment_v1_0_0_avatar_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_avatar_group_contextual_usage_amendment_v1_0_0_avatar_group_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_avatar_group_contextual_usage_amendment_v1_0_0_avatar_group_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_beta_contextual_usage_amendment_v1_0_0_beta_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_beta_contextual_usage_amendment_v1_0_0_beta_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_characters_contextual_usage_amendment_v1_0_0_characters_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_characters_contextual_usage_amendment_v1_0_0_characters_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_logos_contextual_usage_amendment_v1_0_0_logos_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_logos_contextual_usage_amendment_v1_0_0_logos_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_dot_contextual_usage_amendment_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_badge_contextual_usage_amendment_v1_0_1_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_logos_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_sidebar_beta_amendment_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_ctx_identidad_marca_2026_12_16",
+      "target": "specs_components_characters_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_tamano_y_agrupacion",
+      "target": "specs_components_avatar_group_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_arte_preservado",
+      "target": "specs_components_header_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_arte_preservado",
+      "target": "specs_components_inline_notification_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_movimiento_de_characters",
+      "target": "specs_components_characters_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_app_shell_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_header_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_header_actions_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_section_header_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_top_bar_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_sidebar_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_menu_item_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_breadcrumb_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_breadcrumb_item_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_company_selector_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16_patterns",
+      "target": "specs_components_user_selector_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_primer_resultado_completo",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_espaciado_unico",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ruta_panel_filtro_y_accion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ubicacion_y_foco",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_empresa_y_cuenta",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_registro_de_instancia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_app_shell_contextual_usage_amendment_v1_0_0_app_shell_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_app_shell_contextual_usage_amendment_v1_0_0_app_shell_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_app_shell_contextual_usage_amendment_v1_0_0_app_shell_001_pattern_03",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_contextual_usage_amendment_v1_0_0_header_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_contextual_usage_amendment_v1_0_0_header_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_actions_contextual_usage_amendment_v1_0_0_header_actions_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_actions_contextual_usage_amendment_v1_0_0_header_actions_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_section_header_contextual_usage_amendment_v1_0_0_section_header_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_section_header_contextual_usage_amendment_v1_0_0_section_header_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_top_bar_contextual_usage_amendment_v1_0_0_top_bar_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_top_bar_contextual_usage_amendment_v1_0_0_top_bar_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_sidebar_contextual_usage_amendment_v1_0_0_sidebar_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_sidebar_contextual_usage_amendment_v1_0_0_sidebar_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_menu_item_contextual_usage_amendment_v1_0_0_menu_item_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_menu_item_contextual_usage_amendment_v1_0_0_menu_item_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_breadcrumb_contextual_usage_amendment_v1_0_0_breadcrumb_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_breadcrumb_contextual_usage_amendment_v1_0_0_breadcrumb_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_breadcrumb_item_contextual_usage_amendment_v1_0_0_breadcrumb_item_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_breadcrumb_item_contextual_usage_amendment_v1_0_0_breadcrumb_item_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_company_selector_contextual_usage_amendment_v1_0_0_company_selector_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_company_selector_contextual_usage_amendment_v1_0_0_company_selector_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_user_selector_contextual_usage_amendment_v1_0_0_user_selector_001_pattern_01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_user_selector_contextual_usage_amendment_v1_0_0_user_selector_001_pattern_02",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_app_shell_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_contract_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_header_app_shell_spacing_amendment_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_tabs_contextual_usage_amendment_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_components_chip_contextual_usage_amendment_v1_0_1_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_ctx_estructura_navegacion_2026_12_16",
+      "target": "specs_patterns_tabs_local_navigation_amendment_v1_0_0_artifact_md",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "target": "specs_components_header_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "target": "specs_components_sidebar_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "target": "specs_components_top_bar_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_tres_niveles",
+      "target": "specs_components_section_header_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_espaciado_unico",
+      "target": "specs_foundations_body_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_empresa_y_cuenta",
+      "target": "specs_components_company_selector_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_empresa_y_cuenta",
+      "target": "specs_components_user_selector_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_movimiento_de_characters",
+      "target": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_actividad_y_medida",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_identidad_y_accion_del_anfitrion",
+      "target": "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_empresa_y_cuenta",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "source_location": "L27",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_registro_comun_de_instancia",
+      "label": "Registro común de instancia, resultado y recuperación",
+      "nodes": [
+        "specs_patterns_contextual_use_feedback_and_help_amendment_v1_0_0_registro_de_instancia",
+        "specs_patterns_contextual_use_identity_and_brand_amendment_v1_0_0_registro_de_instancia",
+        "specs_patterns_contextual_use_structure_and_navigation_amendment_v1_0_0_registro_de_instancia"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md"
+    }
+  ],
+  "input_tokens": null,
+  "output_tokens": null
+}

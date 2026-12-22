@@ -1,6 +1,7 @@
 'use client';
 import * as Examples from '../examples';
 import * as Example_app_shell from '../examples/app-shell';
+import * as Example_beta from '../examples/beta';
 import * as Example_characters from '../examples/characters';
 import * as Example_chart from '../examples/chart';
 import * as Example_chat from '../examples/chat';
@@ -23,6 +24,7 @@ export const examples: Record<string, ComponentType> = {
   "avatar": Examples.AvatarExample,
   "avatar-group": Examples.AvatarGroupExample,
   "badge": Examples.BadgeExample,
+  "beta": Example_beta.BetaExample,
   "breadcrumb": Examples.BreadcrumbExample,
   "breadcrumb-item": Examples.BreadcrumbItemExample,
   "buttons": Examples.ButtonsExample,

@@ -32,6 +32,10 @@ App Shell, Conversation Composer, Conversation Response y Stepper consumen los a
 
 ## User message · USER-MESSAGE-001
 
+[Fondos sutiles de marca v1.0.2](../implementations/figma/user-message-brand-subtle-2026-12-10/readback.json) · PASS en el maestro y en la instancia dentro de Chat.
+
+[Corrección de acento por tema v1.0.1](../implementations/figma/user-message-brand-2026-12-10/readback.json) · PASS. Mantiene el maestro y el token enlazado en Chat.
+
 [Maestro 237:19](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=237-19) en la página 237:20. [Lectura y QA de bindings](../implementations/figma/user-message-2026-11-13/readback.json) · [Ficha web](../implementations/web/docs/components/user-message.md).
 
 ## Chat · CHAT-001
@@ -153,3 +157,19 @@ Las cinco variantes y React colocan el Secondary small entre Content y Dismiss. 
 ## Toast · TOAST-001 v1.0.0
 
 La página Toast aloja el set oficial 1098:2 y la ficha 1098:116. El export React y el ejemplo del catálogo usan la misma anatomía y el inventario canónico de tokens. [Oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=1098-2) · [Lectura](../implementations/figma/toast-2026-12-08/readback.json) · [Ficha web](../implementations/web/docs/components/toast.md) · [Comprobantes](../qa/implementations/toast.v1.0.0.review.md)
+
+## Beta · BETA-001
+
+[Set oficial 1144:157](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=1144-157) · [Bindings y Sidebar](../implementations/figma/beta-2026-12-10/readback.json). Ocho variantes y doce instancias enlazadas en Menu item.
+
+## Section Header · SECTION-HEADER-001 v2.0.0
+
+[Maestro único 96:5](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=96-5) · [Lectura, Slots y migración](../implementations/figma/section-header-2026-12-22/readback.json) · [Ficha web](../implementations/web/docs/components/section-header.md) · [QA](../qa/implementations/section-header.v2.0.0.review.md). Retira el set 287:461 y la variante 287:151 tras migrar sus instancias.
+
+## Tamaño predeterminado medium · DESKTOP-CONTROL-SIZING-002
+
+Trece sets del maestro con default medium, mismos IDs y keys. [Lectura Figma](../implementations/figma/control-sizing-default-2026-12-22/readback.json) · [QA](../qa/implementations/desktop-control-sizing.v2.0.0.review.md).
+
+## FOUNDATIONS-BLUEHEART-VARIABLES-001 v0.1.3
+
+Dos aliases de Section Header unificados en el inventario. [QA](../qa/implementations/blueheart-variables.v0.1.3.review.md). El mapa de IDs y la lectura de la v0.1.2 siguen siendo la evidencia de las demás variables.

@@ -107,3 +107,5 @@ export { Snackbar } from './components/snackbar';
 export type { SnackbarDismissReason, SnackbarLayout, SnackbarNotification, SnackbarProps } from './components/snackbar';
 export { Toast } from './components/toast';
 export type { ToastDismissReason, ToastNotification, ToastProps, ToastType } from './components/toast';
+
+export { Beta, type BetaProps } from './components/beta';

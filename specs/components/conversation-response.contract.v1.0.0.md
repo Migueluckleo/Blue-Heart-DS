@@ -26,7 +26,7 @@ Presenta el contenido de una respuesta de BENI o NAVI dentro de una conversació
 
 ## Contrato
 
-Se oficializa el set provisional 218:1236 conservando la propuesta de Playground. Se asigna CONVERSATION-RESPONSE-001 para distinguir su contrato del de Conversation Composer, que ya usa CONVERSATION-001. Los [datos delegados](../data/conversation-response.v1.0.0.json) rigen variantes, Slots, muestra, localizadores, bindings y Description. Las [foundations](../tokens/blueheart-variables.v0.1.2.json) rigen los valores de tokens.
+Se oficializa el set provisional 218:1236 conservando la propuesta de Playground. Se asigna CONVERSATION-RESPONSE-001 para distinguir su contrato del de Conversation Composer, que ya usa CONVERSATION-001. Los [datos delegados](../data/conversation-response.v1.0.0.json) rigen variantes, Slots, muestra, localizadores, bindings y Description. Las [foundations](../tokens/blueheart-variables.v0.1.3.json) rigen los valores de tokens.
 
 ## Anatomía
 

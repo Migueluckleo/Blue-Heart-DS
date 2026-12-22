@@ -24,7 +24,7 @@ dependencies: ['FOUNDATIONS-BLUEHEART-VARIABLES-001']
 
 # Loader · LOADER-001
 
-Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-11/manifest.json) y recetario delegado de [bindings, geometría y reacciones](../data/loader.v1.0.0.json). La implementación usa el mapa verificado de [variables del maestro](../foundations/blueheart-variables.contract.v0.1.2.md). La captura registra versiones de origen y hashes. Construcción en la página Loader, reservada a los principales y sus variantes. P-SLOTS: `NOT_APPLICABLE` por composición acotada.
+Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-11/manifest.json) y recetario delegado de [bindings, geometría y reacciones](../data/loader.v1.0.0.json). La implementación usa el mapa verificado de [variables del maestro](../foundations/blueheart-variables.contract.v0.1.3.md). La captura registra versiones de origen y hashes. Construcción en la página Loader, reservada a los principales y sus variantes. P-SLOTS: `NOT_APPLICABLE` por composición acotada.
 
 ## Cobertura y comportamiento
 

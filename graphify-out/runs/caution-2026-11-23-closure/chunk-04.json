@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "id": "qa_implementations_caution_2026_11_23_progress_image",
+      "label": "Indicador de capacidad con Precaución de muestra",
+      "file_type": "image",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "description": "Captura de una barra horizontal naranja con 75% visible y una nota debajo. No demuestra bindings ni ejecución de QA."
+    },
+    {
+      "id": "qa_implementations_caution_2026_11_23_progress_progress",
+      "label": "Progreso",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "visible_value": "75%",
+      "observed_appearance": "Barra horizontal con relleno naranja y pista clara."
+    },
+    {
+      "id": "qa_implementations_caution_2026_11_23_progress_available_capacity",
+      "label": "Revisar capacidad disponible",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "qa_implementations_caution_2026_11_23_progress_caution",
+      "label": "Precaución de muestra",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "visible_text": "Precaución de muestra · El anfitrión aporta el significado de dominio."
+    },
+    {
+      "id": "qa_implementations_caution_2026_11_23_progress_domain_meaning",
+      "label": "Significado de dominio aportado por el anfitrión",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "El anfitrión aporta el significado de dominio."
+    }
+  ],
+  "edges": [
+    {
+      "source": "qa_implementations_caution_2026_11_23_progress_image",
+      "target": "qa_implementations_caution_2026_11_23_progress_progress",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "qa_implementations_caution_2026_11_23_progress_progress",
+      "target": "qa_implementations_caution_2026_11_23_progress_available_capacity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "qa_implementations_caution_2026_11_23_progress_image",
+      "target": "qa_implementations_caution_2026_11_23_progress_caution",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "qa_implementations_caution_2026_11_23_progress_domain_meaning",
+      "target": "qa_implementations_caution_2026_11_23_progress_caution",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/qa/implementations/caution-2026-11-23/progress.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

@@ -22,7 +22,7 @@ base_contract_id: BUTTON-001
 
 # Buttons · Patrones de composición de acciones
 
-Este documento complementa [la guía contextual de BUTTON-001](../components/buttons.contextual-usage.amendment.v1.0.3.md). Los patrones son composiciones de producto, no nuevas familias atómicas ni variantes. Su asociación como enmienda de BUTTON-001 permite incluir sus reglas completas en consultas e interfaces de traspaso autocontenidas. Los componentes vecinos se resuelven con su propia identidad cuando realmente se utilizan.
+Este documento complementa [la guía contextual de BUTTON-001](../components/buttons.contextual-usage.amendment.v1.0.4.md). Los patrones son composiciones de producto, no nuevas familias atómicas ni variantes. Su asociación como enmienda de BUTTON-001 permite incluir sus reglas completas en consultas e interfaces de traspaso autocontenidas. Los componentes vecinos se resuelven con su propia identidad cuando realmente se utilizan.
 
 ## Guía semántica normativa
 

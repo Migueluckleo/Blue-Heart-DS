@@ -34,7 +34,7 @@ export function DeliveredDocumentPreview({onAction}: {onAction: (message: string
   </Table>;
   return <>
     <div className="bh-delivered-document-toolbar">
-      <Search label="Buscar facturas del documento" placeholder="Buscar por nombre, UUID y RFC" value={search} onValueChange={setSearch}/>
+      <Search size="large" label="Buscar facturas del documento" placeholder="Buscar por nombre, UUID y RFC" value={search} onValueChange={setSearch}/>
       <IconButton variant="ghost" size="large" label="Configurar vista del documento" icon={GearIcon}
         onClick={() => onAction('Solicitud local: configurar vista')}/>
       <IconButton variant="primary" size="large" label="Solicitar descarga de la tabla" icon={DownloadSimpleIcon}

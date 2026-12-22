@@ -53,7 +53,7 @@ En conversation, Body ocupa 1161 con Rail de 79 y gap de 32 en la referencia col
 
 ## Tokens y mapa de bindings
 
-H-AS-07 MUST: conservar los dos FLOAT internos en la colección component, con scopes=[], codeSyntax WEB y aliases semánticos por los cuatro modos. El token `header/spacing/container-padding` recupera el alias `spacing-2xl`. El padding inferior usa el token existente `header/spacing/none`. La [enmienda de datos](../tokens/header-app-shell.spacing.v1.0.0.json) delega los dos FLOAT internos. El fondo `header/color/bg/default` conserva su ID y el alias del [inventario base](../tokens/blueheart-variables.v0.1.2.json). Los [datos delegados del cambio](../data/header-app-shell.spacing.v1.0.0.json) rigen las 62 propiedades exactas, valores esperados, propietarios y mapa de IDs origen/destino; sus IDs lógicos no son IDs Figma.
+H-AS-07 MUST: conservar los dos FLOAT internos en la colección component, con scopes=[], codeSyntax WEB y aliases semánticos por los cuatro modos. El token `header/spacing/container-padding` recupera el alias `spacing-2xl`. El padding inferior usa el token existente `header/spacing/none`. La [enmienda de datos](../tokens/header-app-shell.spacing.v1.0.0.json) delega los dos FLOAT internos. El fondo `header/color/bg/default` conserva su ID y el alias del [inventario base](../tokens/blueheart-variables.v0.1.3.json). Los [datos delegados del cambio](../data/header-app-shell.spacing.v1.0.0.json) rigen las 62 propiedades exactas, valores esperados, propietarios y mapa de IDs origen/destino; sus IDs lógicos no son IDs Figma.
 
 | Token propio | Rol y alias | Campos solicitados |
 |---|---|---|

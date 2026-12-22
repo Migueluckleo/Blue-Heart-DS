@@ -20,7 +20,9 @@ El corte inicial cubre documentación, catálogo React/Next vacío, integridad d
 
 [Input](../qa/implementations/input.v1.0.0.review.md) · PASS en 42 variantes Figma, edición nativa y Chrome. Contraste del borde vacío heredado 2.564:1.
 
-[Section Header](../qa/implementations/section-header.v1.0.0.review.md) · PASS en lectura, Slots y Chrome a 640 px. La excepción de Updated queda registrada. La sustitución del título por el logo pasó en Figma y Chrome. [Evidencia](../implementations/figma/section-header-logo-replacement/readback.json).
+[Section Header v2.0.0](../qa/implementations/section-header.v2.0.0.review.md) · Resultado y límites en su informe. [Lectura Figma](../implementations/figma/section-header-2026-12-22/readback.json).
+
+[Section Header v1.0.0, sustituida](../qa/implementations/section-header.v1.0.0.review.md) · PASS en lectura, Slots y Chrome a 640 px. La excepción de Updated queda registrada. La sustitución del título por el logo pasó en Figma y Chrome. [Evidencia](../implementations/figma/section-header-logo-replacement/readback.json).
 
 [App Shell](../qa/implementations/app-shell.v1.0.0.review.md) · PASS en cuatro variantes, rejilla nativa, edición de Body y Chrome.
 
@@ -63,6 +65,10 @@ El corte inicial cubre documentación, catálogo React/Next vacío, integridad d
 TOKEN-QA-01 se probó en seis maestros y auxiliares corregidos. Leyó 1.326 bindings y 86 registros de overrides sin hallazgos. TOKEN-QA-02 pasa en el catálogo y rechaza una receta con consumo directo de neutral-medium. El listado guardado de Figma termina en Toggle, Tooltip, separador y Playground. [Lectura Figma](../implementations/figma/qa/token-gate-and-page-order.readback.json).
 
 ## User message · USER-MESSAGE-001
+
+[QA de tonos sutiles v1.0.2](../qa/implementations/user-message.v1.0.2.review.md) · PASS Figma y web en cuatro temas.
+
+[QA de la corrección de acento v1.0.1](../qa/implementations/user-message.v1.0.1.review.md) · PASS Figma y web en cuatro temas.
 
 [QA documental](../qa/contracts/user-message.v1.0.0.review.md) y [QA Figma y web](../qa/implementations/user-message.v1.0.0.review.md) · PASS.
 
@@ -207,3 +213,22 @@ El QA final exhaustivo, los cinco data_refs adicionales y la integridad/consulta
 ## Toast · TOAST-001 v1.0.0
 
 Figma y web PASS dentro del alcance documentado. Se verificaron 37 tokens en cuatro modos, seis variantes, propiedades editables y 24 combinaciones de navegador. [QA documental](../qa/contracts/toast.v1.0.0.review.md) · [QA de implementación](../qa/implementations/toast.v1.0.0.review.md)
+
+## Beta · BETA-001
+
+[QA documental](../qa/contracts/beta.v1.0.0.review.md) · [QA de implementación](../qa/implementations/beta-sidebar.v1.0.0.review.md).
+
+
+## Inline Notification / Snackbar contextual · 11 dic 2026
+
+[QA documental v1.0.0](../qa/contracts/inline-snackbar.contextual-usage.v1.0.0.review.md): 41 checks de enlaces, mapeos, hash del PDF y conservación de fuentes. Evidencia previa separada: 20 capturas nativas y 50 checks durante la producción del PDF del 4 dic; no se reetiqueta como QA Figma/browser nuevo. Cierre local: `output/closures/inline-snackbar-contextual-2026-12-11.json`.
+
+- 2026-12-17 · PASS documental de [36 guías contextuales y 76 patrones](../qa/contracts/contextual-guides.v1.0.0.review.md).
+
+[Tamaño predeterminado medium](../qa/implementations/desktop-control-sizing.v2.0.0.review.md) · Resultado y límites en su informe.
+
+[Grafos de Graphify · 2026-12-22](../qa/tooling/graph-closure.2026-12-22.review.md) · Cierre `graph-closure-2026-12-22-verificado`. Diagnóstico, inconsistencias y límites en su informe; estado en `output/closures/graph-closure-2026-12-22-verificado.json`.
+
+[Variables v0.1.3](../qa/implementations/blueheart-variables.v0.1.3.review.md) · Resultado y límites en su informe. Cierre `variables-v013-2026-12-22`; estado en `output/closures/variables-v013-2026-12-22.json`.
+
+Límite de consulta y citas vigentes · 2026-12-22 · [Resultado y alcance](../qa/tooling/graph-closure.2026-12-22.review.md#límite-de-consulta-y-citas--2026-12-22). Cierre `limite-y-citas-2026-12-22`; estado en `output/closures/limite-y-citas-2026-12-22.json`.

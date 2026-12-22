@@ -26,7 +26,7 @@ Agrupa la redacción de un mensaje, el contexto inmediato y las acciones que aco
 
 ## Contrato
 
-La instrucción de oficializar `206:1182` autoriza construir un maestro dedicado en la página **Conversation Composer** y preservar la propuesta en Playground. El [JSON delegado](../data/conversation-composer.v1.0.0.json) rige nombres, defaults, dependencias, geometría de referencia, correspondencias de bindings y texto exacto de Description. El [inventario de foundations](../tokens/blueheart-variables.v0.1.2.json) rige los valores.
+La instrucción de oficializar `206:1182` autoriza construir un maestro dedicado en la página **Conversation Composer** y preservar la propuesta en Playground. El [JSON delegado](../data/conversation-composer.v1.0.0.json) rige nombres, defaults, dependencias, geometría de referencia, correspondencias de bindings y texto exacto de Description. El [inventario de foundations](../tokens/blueheart-variables.v0.1.3.json) rige los valores.
 
 ## Anatomía
 

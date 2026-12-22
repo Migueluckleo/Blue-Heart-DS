@@ -6,7 +6,7 @@ Familia `BUTTON-001` · API local 0.1.0 · categoría acción.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.4.md#guía-semántica-normativa).
 
 ### Propósito y elección del control
 
@@ -38,7 +38,7 @@ En la confirmación destructiva, Danger representa la decisión crítica. No agr
 
 **BUTTON-SURFACE-01.** Elegir por el fondo inmediato del control: Text default sobre claro y Text Inverse sobre oscuro, aunque el resto de la pantalla sea claro. Inverse conserva intención local terciaria y Label visible. No lo elijas como acción principal, por preferencia estética, para elevar prioridad o solo por tener un tema global oscuro. No usar sobre blanco ni cualquier color de marca sin revisar la superficie concreta.
 
-**BUTTON-SURFACE-02.** En Figma, el set Text expone `surface=default|inverse`; en React, `variant="text" surface="inverse"`. Surface inicia default y solo se aplica a Text; primary, secondary, link y danger conservan superficie base. No inventar `variant="inverse"`, no convertir Text en Link ni trasladar esta propiedad automáticamente a otra familia. Ghost Inverse pertenece a [Icon Button](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md), sin Label visible y con sus reglas propias. No repintar Label, iconos, relleno o anillo para simular Inverse.
+**BUTTON-SURFACE-02.** En Figma, el set Text expone `surface=default|inverse`; en React, `variant="text" surface="inverse"`. Surface inicia default y solo se aplica a Text; primary, secondary, link y danger conservan superficie base. No inventar `variant="inverse"`, no convertir Text en Link ni trasladar esta propiedad automáticamente a otra familia. Ghost Inverse pertenece a [Icon Button](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.1.md), sin Label visible y con sus reglas propias. No repintar Label, iconos, relleno o anillo para simular Inverse.
 
 | Situación | Haz | Evita |
 |---|---|---|
@@ -62,10 +62,10 @@ Los nombres técnicos son `small`, `medium` y `large`. Normaliza «middle» a `m
 | Regla | `size` | Contexto apropiado | Evita |
 |---|---|---|---|
 | P-SIZE-01 | `small`, 32 px de alto | Acciones locales repetidas en tablas o herramientas densas de escritorio, cuando contexto y puntero permiten distinguir cada objetivo. | Reducirlo solo para que quepan más acciones o para resolver una etiqueta larga. |
-| P-SIZE-02 | `medium`, 40 px de alto | Punto de partida contextual para formularios y barras de acciones de escritorio de densidad normal; acompaña controles de escala equivalente. | Aplicarlo universalmente sin revisar el área de interacción real. |
+| P-SIZE-02 | `medium`, 40 px de alto | **Tamaño predeterminado** en Figma y React. Formularios y barras de acciones de escritorio de densidad normal; acompaña controles de escala equivalente. | Aplicarlo universalmente sin revisar el área de interacción real. |
 | P-SIZE-03 | `large`, 48 px de alto | Flujos breves y focalizados, baja densidad o contextos táctiles que necesitan un objetivo más cómodo. | Usarlo para expresar prioridad, que ya corresponde a la variante. |
 
-**BUTTON-SIZE-COHERENCE-01.** Mantén el tamaño dentro del grupo. Si falta espacio, reorganiza o apila las acciones antes de mezclar tamaños. El default web sigue siendo `large`; el criterio contextual de `medium` no cambia ese default. Verifica ancho, alto y separación del objetivo en la pantalla. La altura por sí sola no demuestra conformidad de accesibilidad.
+**BUTTON-SIZE-COHERENCE-01.** Mantén el tamaño dentro del grupo. Si falta espacio, reorganiza o apila las acciones antes de mezclar tamaños. El tamaño predeterminado en Figma y React es `medium`; declara `small` o `large` solo cuando el contexto o una receta lo pidan. Verifica ancho, alto y separación del objetivo en la pantalla. La altura por sí sola no demuestra conformidad de accesibilidad.
 
 ### Texto e iconos
 
@@ -165,7 +165,7 @@ Cada instancia se asocia a `BUTTON-001`; cada patrón conserva su ID en [composi
 
 ## Uso sin backend
 
-Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface="inverse" sobre fondos oscuros. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
+Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface="inverse" sobre fondos oscuros. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.
 
 ```tsx
 'use client';
@@ -299,15 +299,15 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [buttons.contract.v1.0.0.md](../../../../specs/components/buttons.contract.v1.0.0.md) · SHA-256 `13577326a98e1f15d72ba569c3c8f2b282f9f3ae70876926488335576633e199`.
-- [buttons.contextual-usage.amendment.v1.0.3.md](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) · SHA-256 `f725a3fac7572cb05d6b5dcaf5401a2abf0546e54e4116ee4343079ceb3f8f21`.
-- [button.text-inverse.amendment.v1.0.0.md](../../../../specs/components/button.text-inverse.amendment.v1.0.0.md) · SHA-256 `2893cf069afc24abb90038f3b9bafb77fa88d91e41d980e5927e9bf64dc82a36`.
-- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [buttons.contract.v1.0.0.md](../../../../specs/components/buttons.contract.v1.0.0.md) · SHA-256 `599a0477652f2d20775d69cfff5a2ef4c7413e3270bfea1c9224445a75ac4b3f`.
+- [buttons.contextual-usage.amendment.v1.0.4.md](../../../../specs/components/buttons.contextual-usage.amendment.v1.0.4.md) · SHA-256 `6a18dea9dd06c8eef37212433688539eab382161061f2bc2987cc6fd4c445392`.
+- [button.text-inverse.amendment.v1.0.0.md](../../../../specs/components/button.text-inverse.amendment.v1.0.0.md) · SHA-256 `c3e311e0313f4370a7a76fc2ce8cbcba44dd3fdbcf93bcc5d8b53faec553c549`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `7046096b361910dc684abff60a20f3b7f823a86210957bc981be2c1d92016816`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b7fdfdfacfff174dfb024e9bd397300aa5f48ea7fcae35977f05f3bc68b36788`.
 - [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
 - [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
-- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
-- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `467f7395b693f09b9afc4d4f26acb7f0a086de04b5496bc7647be75c7d4e39e6`.
+- [desktop-control-sizing.amendment.v2.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · SHA-256 `4dbfcebf2b244558135330e934e7604fd13e9f5754e6c7b4ec9648da380835ce`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

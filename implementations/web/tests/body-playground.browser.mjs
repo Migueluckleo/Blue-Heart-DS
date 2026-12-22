@@ -143,7 +143,7 @@ try{
     assert.equal(byId.get(headerAlias.id).name,'neutral-base');
     assert.deepEqual(value(headerBackground,mode),{r:1,g:1,b:1,a:1});
     assert.equal(surfaces.header,'rgb(255, 255, 255)');
-    assert.equal(surfaces.sectionPadding,'24px');
+    assert.equal(surfaces.sectionPadding,'0px 0px 32px');
     for(const {role} of iconsOnWhite){
       const token=bodyByName.get('body/color/shape/'+role);
       const icon=page.locator(`[data-color-role="${role}"] > svg`);

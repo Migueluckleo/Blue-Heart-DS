@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "label": "Isotipo oficial de Contabilidad",
+      "file_type": "image",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "SVG viewBox 0 0 112 115",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "intrinsic_width": 112,
+      "intrinsic_height": 115,
+      "aspect_ratio": 0.9739130434782609,
+      "sha256": "6f58781251fc5995dae32c00bd5089d8bddd6dbea7c794c38ec1eba48274b1e7",
+      "figma_source_node_id": "171:1574",
+      "provenance_manifest": "specs/data/inline-notification.indicator.assets.v1.0.0.json",
+      "visual_description": "Composición azul y cian con calculadora redondeada, signos +, − e igual, flecha ascendente hacia la derecha y moneda circular con letra C."
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_contabilidad_calculator",
+      "label": "Calculadora azul con signos aritméticos",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "SVG viewBox 0 0 112 115",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_contabilidad_ascending_arrow",
+      "label": "Flecha cian ascendente hacia la derecha",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "SVG viewBox 0 0 112 115",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_contabilidad_coin_c",
+      "label": "Moneda circular azul con letra C",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "SVG viewBox 0 0 112 115",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_contabilidad_embedded_indicator",
+      "label": "Isotipo de Contabilidad como indicador embebido de Inline Notification",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "SVG viewBox 0 0 112 115",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "El manifiesto vincula el asset al Isotipo oficial 171:1574. La enmienda layout-isotipo autoriza su uso embebido en Notification y limita ambas dimensiones a 32 sin deformación. El SVG conserva su relación natural 112:115.",
+      "evidence_refs": [
+        "specs/data/inline-notification.indicator.assets.v1.0.0.json",
+        "specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md"
+      ],
+      "fit_within_32": {
+        "width": 31.16521739130435,
+        "height": 32
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "target": "sources_assets_inline_notification_isotipo_contabilidad_calculator",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Inspección visual del SVG y geometría viewBox",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "target": "sources_assets_inline_notification_isotipo_contabilidad_ascending_arrow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Inspección visual del SVG y geometría viewBox",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "target": "sources_assets_inline_notification_isotipo_contabilidad_coin_c",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Inspección visual del SVG y geometría viewBox",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "target": "sources_assets_inline_notification_isotipo_contabilidad_embedded_indicator",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Manifiesto indicator.assets y enmienda layout-isotipo; procedencia y uso contextual del SVG",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_asset",
+      "target": "specs_data_logos_v1_0_0_artifact_json",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Manifiesto de assets vincula SVG a Isotipo oficial de Logos 171:1574",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_contabilidad_embedded_indicator",
+      "target": "specs_components_inline_notification_contract_v1_0_0_artifact_md",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-contabilidad.svg",
+      "source_location": "Enmienda layout-isotipo permite el asset como indicador embebido",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": null,
+  "output_tokens": null,
+  "usage": "UNAVAILABLE",
+  "visual_inspection": {
+    "render": "/private/tmp/bh-isotipo-contabilidad-review.png",
+    "method": "Chrome headless render SVG a PNG temporal; view_image",
+    "observed": true
+  }
+}

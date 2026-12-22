@@ -14,16 +14,22 @@ export async function verifyUserMessage(page) {
     return [el.offsetWidth, el.offsetHeight, css.paddingTop, css.borderRadius, css.backgroundColor,
       type.color, type.fontSize, type.lineHeight, type.fontWeight, type.fontFamily];
   });
-  assert.deepEqual(metrics.slice(0, 9), [494, 52, '16px', '8px', 'rgb(191, 206, 254)',
+  assert.deepEqual(metrics.slice(0, 9), [494, 52, '16px', '8px', 'rgb(239, 243, 255)',
     'rgb(15, 23, 42)', '14px', '20px', '400']);
   assert.match(metrics[9], /Manrope Variable/);
   const edge = box => box.x + box.width;
   assert.equal(edge(await root.boundingBox()), edge(await bubble.boundingBox()));
   assert.equal(await root.locator('a, button, [tabindex]').count(), 0);
   const theme = page.getByRole('combobox', {name: 'Tema'});
-  for (const mode of ['Contable', 'Administrativo', 'Servicios', 'Personas']) {
+  const backgroundsByTheme = {
+    Contable: 'rgb(239, 243, 255)',
+    Administrativo: 'rgb(236, 253, 245)',
+    Servicios: 'rgb(255, 247, 236)',
+    Personas: 'rgb(245, 240, 255)',
+  };
+  for (const [mode, background] of Object.entries(backgroundsByTheme)) {
     await theme.selectOption(mode);
-    assert.equal(await bubble.evaluate(el => getComputedStyle(el).backgroundColor), metrics[4]);
+    assert.equal(await bubble.evaluate(el => getComputedStyle(el).backgroundColor), background, mode);
     assert.equal(await message.evaluate(el => getComputedStyle(el).color), metrics[5]);
   }
   const viewport = page.viewportSize();

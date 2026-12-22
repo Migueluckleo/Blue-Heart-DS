@@ -20,7 +20,7 @@ base_contract_id: INPUT-001
 
 # Inputs y Dropdowns · Patrones de captura y selección
 
-Composiciones de producto aprobadas en el PDF contextual. No son altas de familias atómicas ni nuevas variantes. Se asocian explícitamente a las tres familias para que sus consultas y traspasos incluyan las reglas completas. [Input](../components/input.contextual-usage.amendment.v1.0.1.md), [Dropdown menu](../components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) y [Dropdown item](../components/dropdown-item.contextual-usage.amendment.v1.0.1.md) gobiernan sus partes.
+Composiciones de producto aprobadas en el PDF contextual. No son altas de familias atómicas ni nuevas variantes. Se asocian explícitamente a las tres familias para que sus consultas y traspasos incluyan las reglas completas. [Input](../components/input.contextual-usage.amendment.v1.0.2.md), [Dropdown menu](../components/dropdown-menu.contextual-usage.amendment.v1.0.2.md) y [Dropdown item](../components/dropdown-item.contextual-usage.amendment.v1.0.2.md) gobiernan sus partes.
 
 ## Guía semántica normativa
 

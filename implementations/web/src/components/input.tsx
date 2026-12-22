@@ -41,7 +41,7 @@ function InputSurface({children, icon: Glyph}: {children: ReactNode; icon?: Icon
   </div>;
 }
 
-export function Input({id, name, type = 'text', size = 'large', status = 'default', label,
+export function Input({id, name, type = 'text', size = 'medium', status = 'default', label,
   placeholder, helperText, value, defaultValue = '', onValueChange, onBlur, required = true,
   showLabel = true, showPlaceholder = true, showHelper = true, showTooltip = false,
   showIcon = true, icon: Glyph = CaretDownIcon, showBadge = false, badgeLabel = 'MXN', className}: InputProps) {

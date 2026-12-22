@@ -2,11 +2,13 @@
 
 import { CaretDownIcon } from '@phosphor-icons/react/dist/csr/CaretDown';
 import { HouseLineIcon } from '@phosphor-icons/react/dist/csr/HouseLine';
+import { SparkleIcon } from '@phosphor-icons/react/dist/csr/Sparkle';
 import type { Icon } from '@phosphor-icons/react';
 import { useId, useState, type CSSProperties, type FocusEvent } from 'react';
 import recipes from '../generated/menu-item-recipes.json';
 import { length, token } from './loader';
 import { Tooltip } from './tooltip';
+import { Beta } from './beta';
 
 export type MenuItemPresentation =
   | { orientation?: 'vertical'; type?: 'collapsed' | 'expanded' | 'sub-menu' }
@@ -27,7 +29,7 @@ export type MenuItemProps = MenuItemPresentation & MenuItemAction & {
 };
 
 export function MenuItem({label, orientation = 'vertical', type = 'collapsed', active = true,
-  showRightIcon = true, showBeta = true, fillIcon = HouseLineIcon, lightIcon = HouseLineIcon,
+  showRightIcon = true, showBeta, fillIcon = HouseLineIcon, lightIcon = HouseLineIcon,
   tooltipLabel = label, href, current, expanded, controls, onActivate}: MenuItemProps) {
   const id = useId();
   const [hovered, setHovered] = useState(false);
@@ -35,6 +37,9 @@ export function MenuItem({label, orientation = 'vertical', type = 'collapsed', a
   const [focused, setFocused] = useState(false);
   const iconOnly = orientation === 'vertical' && type === 'collapsed';
   const subMenu = type === 'sub-menu';
+  const inlineBeta = orientation === 'vertical' && type === 'expanded' && (showBeta ?? active);
+  const compactBeta = iconOnly && showBeta === true;
+  const resolvedTooltip = compactBeta ? `${tooltipLabel} · Beta` : tooltipLabel;
   const status = focused && !subMenu ? 'focus' : hovered ? 'hover' : 'default';
   const filled = active || status === 'hover';
   const Glyph = filled ? fillIcon : lightIcon;
@@ -50,17 +55,22 @@ export function MenuItem({label, orientation = 'vertical', type = 'collapsed', a
     '--bh-menu-outline-width': recipe.strokeWidth ? length(recipe.strokeWidth) : undefined,
   } as CSSProperties;
   const content = <>
-    {!subMenu && <Glyph className="bh-menu-item-icon" weight={filled ? 'fill' : 'light'} aria-hidden="true"/>}
+    {!subMenu && <span className="bh-menu-item-icon-wrap">
+      <Glyph className="bh-menu-item-icon" weight={filled ? 'fill' : 'light'} aria-hidden="true"/>
+      {compactBeta && <span className="bh-menu-item-beta-overlay">
+        <Beta size="compact" surface="on-color" icon={SparkleIcon}/>
+      </span>}
+    </span>}
     {!iconOnly && <span className="bh-menu-item-label">{label}</span>}
-    {orientation === 'vertical' && type === 'expanded' && active && showBeta &&
-      <span className="bh-menu-item-beta">BETA</span>}
+    {inlineBeta && <Beta surface={active ? 'on-color' : 'light'} icon={SparkleIcon}/>}
     {!iconOnly && !subMenu && showRightIcon &&
       <CaretDownIcon className="bh-menu-item-caret" weight="light" aria-hidden="true"/>}
   </>;
   const attrs = {
     className:'bh-menu-item-target',
-    'aria-label':iconOnly ? label : undefined,
-    'aria-describedby':iconOnly && tooltipLabel !== label ? id : undefined,
+    'aria-label':iconOnly || inlineBeta ? label : undefined,
+    'aria-description':inlineBeta ? 'Beta' : undefined,
+    'aria-describedby':iconOnly && resolvedTooltip !== label ? id : undefined,
     onFocus:(event: FocusEvent<HTMLElement>) => {setFocused(event.currentTarget.matches(':focus-visible'));setTip(true);},
     onBlur:() => {setFocused(false);setTip(false);},
   };
@@ -77,7 +87,7 @@ export function MenuItem({label, orientation = 'vertical', type = 'collapsed', a
     {href !== undefined ? <a {...attrs} href={href} aria-current={current ? 'page' : undefined}>{content}</a>
       : <button {...attrs} type="button" aria-expanded={expanded} aria-controls={controls} onClick={onActivate}>{content}</button>}
     {iconOnly && <span className="bh-menu-item-tooltip">
-      <Tooltip id={id} label={tooltipLabel} placement="right" arrow="center" hidden={!tip}/>
+      <Tooltip id={id} label={resolvedTooltip} placement="right" arrow="center" hidden={!tip}/>
     </span>}
   </span>;
 }

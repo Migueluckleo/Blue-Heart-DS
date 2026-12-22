@@ -35,7 +35,7 @@ test('busy Button exposes the shared Loader and native link semantics only when 
   assert.match(markup, /^<a\b[^>]*role="link"/);
   assert.match(markup, /aria-busy="true"/);
   assert.doesNotMatch(markup, /href=/);
-  assert.match(markup, /data-blueheart="loader" data-size="medium" data-color="brand"/);
+  assert.match(markup, /data-blueheart="loader" data-size="small" data-color="brand"/);
   assert.match(render(Button, {variant:'link', href:'#target'}), /href="#target"/);
   const disabled = render(Button, {disabled:true, loading:true});
   assert.match(disabled, /disabled=""/);

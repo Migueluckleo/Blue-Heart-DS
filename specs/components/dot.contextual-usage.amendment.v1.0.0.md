@@ -21,7 +21,7 @@ base_contract_id: DOT-001
 
 # Dot · Guía contextual
 
-Adopta las páginas 1–7 y 18–19 del PDF de 27 páginas aprobado el 4 de diciembre de 2026, y su composición con Icon Button. Complementa [DOT-001](dot.contract.v1.0.0.md), [count-multi](dot.count-multi.amendment.v1.0.0.md), la [guía de Icon Button](icon-button.contextual-usage.amendment.v1.0.0.md) y los [patrones de señales y acciones](../patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md). Datos, medidas y tokens se delegan a las fuentes de esos contratos; esta guía gobierna significado y uso contextual.
+Adopta las páginas 1–7 y 18–19 del PDF de 27 páginas aprobado el 4 de diciembre de 2026, y su composición con Icon Button. Complementa [DOT-001](dot.contract.v1.0.0.md), [count-multi](dot.count-multi.amendment.v1.0.0.md), la [guía de Icon Button](icon-button.contextual-usage.amendment.v1.0.1.md) y los [patrones de señales y acciones](../patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md). Datos, medidas y tokens se delegan a las fuentes de esos contratos; esta guía gobierna significado y uso contextual.
 
 ## Guía semántica normativa
 

@@ -31,7 +31,7 @@ export type DropdownItemProps = {
   onActivate?: () => void;
 };
 
-export function DropdownItem({entry,size='large',id,active,selected,onMouseDown,onActivate}: DropdownItemProps) {
+export function DropdownItem({entry,size='medium',id,active,selected,onMouseDown,onActivate}: DropdownItemProps) {
   if(entry.type==='divider') return <div className="bh-dropdown-item" data-blueheart="dropdown-item"
     data-type="divider" aria-hidden="true"/>;
   if(entry.type==='header') return <div className="bh-dropdown-item" data-blueheart="dropdown-item"

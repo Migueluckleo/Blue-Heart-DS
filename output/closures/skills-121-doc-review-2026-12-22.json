@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "run": "skills-121-doc-review-2026-12-22",
+  "status": "COMPLETE_LOCAL",
+  "started": 1797980104.4291918,
+  "invocations": 1,
+  "retry_attempts": 0,
+  "previous_attempts": [],
+  "phases": [
+    {
+      "name": "documents",
+      "seconds": 3.734,
+      "status": "PASS",
+      "result": {
+        "status": "PASS",
+        "files": 1742,
+        "findings": 0,
+        "timings": {
+          "inventory": 1.381,
+          "metadata": 0.147,
+          "status": 1.313,
+          "validation": 0.788
+        }
+      }
+    },
+    {
+      "name": "graph_plan",
+      "seconds": 4.441,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT_NO_CHANGES",
+        "message": "No se regeneró el grafo."
+      }
+    },
+    {
+      "name": "consumption",
+      "seconds": 0.622,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "operation": "REUSED",
+        "bytes": 945429
+      }
+    },
+    {
+      "name": "catalog",
+      "seconds": 0.243,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "ds_digest": "15f930b269c12fce645e1caee2e2c12988f09fbdd3657c2b2dd24fd053e23dad",
+        "operation": "REUSED"
+      }
+    },
+    {
+      "name": "skills_sync_export",
+      "seconds": 0.028,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA",
+        "operation": "UNCHANGED"
+      }
+    },
+    {
+      "name": "skills_integrity",
+      "seconds": 0.004,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA"
+      }
+    },
+    {
+      "name": "source_integrity",
+      "seconds": 0.59,
+      "status": "PASS",
+      "result": {
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "graph_integrity",
+      "seconds": 1.026,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "errors": [],
+        "files": 1742,
+        "nodes": 10165,
+        "edges": 21719,
+        "declared_dependencies": {
+          "status": "PASS",
+          "declared": 240,
+          "verified": 240,
+          "missing": []
+        },
+        "scope": "Graph freshness/integrity, not Figma validation"
+      }
+    }
+  ],
+  "usage_start": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "usage_end": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "agent_tokens": "UNAVAILABLE",
+  "agent_tool_calls": "UNAVAILABLE",
+  "command_phase_calls": 8,
+  "publication": "NOT_RUN",
+  "installation": "NOT_REQUESTED; portable packages verified",
+  "publication_holds": [],
+  "reuse": {
+    "ds_core.corpus": {
+      "executed": 1,
+      "reused": 2
+    },
+    "yaml_files": {
+      "executed": 0,
+      "reused": 1769,
+      "persisted_reused": 450
+    },
+    "ds_core.generate_status": {
+      "executed": 2,
+      "reused": 0
+    },
+    "ds_core.documentation_check": {
+      "executed": 1,
+      "reused": 0
+    },
+    "ds_skills.source_inputs": {
+      "executed": 1,
+      "reused": 4
+    },
+    "ds_consumption.validate_sources": {
+      "executed": 1,
+      "reused": 1
+    }
+  },
+  "hash_reads": 5068,
+  "source_fingerprint": "7d155a0a3a6dc2b53dbc4dac6792aedadc996b4f5ce0b3b3a6634f0b027b8e37",
+  "elapsed_seconds": 13.618,
+  "concurrent_attempts": 0
+}

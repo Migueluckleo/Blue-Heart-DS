@@ -317,11 +317,11 @@ export function SidebarExample() {
   const [collapsed, setCollapsed] = useState(true);
   return <div className="my-4">
     <Sidebar label="Navegación lateral de muestra" collapsed={collapsed} onCollapsedChange={setCollapsed} className="h-72"
-      collapsedMenuItems={<MenuItem label="Inicio" href="#demo-sidebar-target" current/>}
+      collapsedMenuItems={<MenuItem label="Inicio" href="#demo-sidebar-target" current showBeta/>}
       collapsedLowerOptions={<MenuItem label="Ayuda" href="#demo-sidebar-target" active={false}
         fillIcon={QuestionIcon} lightIcon={QuestionIcon}/>}
       expandedMenuItems={<>
-        <MenuItem label="Inicio" type="expanded" href="#demo-sidebar-target" current showRightIcon={false}/>
+        <MenuItem label="Inicio" type="expanded" href="#demo-sidebar-target" current showBeta showRightIcon={false}/>
         <MenuItem label="Comprobantes" type="expanded" href="#demo-sidebar-target" active={false} showRightIcon={false}/>
       </>}
       expandedLowerOptions={<MenuItem label="Ayuda" type="expanded" href="#demo-sidebar-target" active={false}
@@ -495,30 +495,39 @@ export function InputExample() {
 // example: section-header
 export function SectionHeaderExample() {
   const [message, setMessage] = useState('');
-  const [showLogo, setShowLogo] = useState(false);
-  const metadata = <><Badge type="success" size="small" label="Actualizado"/><time dateTime="2026-11-11">11 nov 2026</time></>;
+  const [on, setOn] = useState({logo:false, breadcrumbs:true, status:true, description:true, updated:true, actions:true, inputs:true});
+  const labels: Record<keyof typeof on, string> = {logo:'Mostrar el logo en lugar del título', breadcrumbs:'Ruta', status:'Estado',
+    description:'Descripción', updated:'Actualización', actions:'Acciones generales', inputs:'Filtros'};
+  const updated = <>Fecha de actualización: <time dateTime="2026-11-09">9 nov 2026</time></>;
   return <div className="my-4 space-y-4">
-    <label className="flex items-center gap-2">
-      <input type="checkbox" checked={showLogo} onChange={event => setShowLogo(event.target.checked)}/>
-      Mostrar el logo en lugar del título
-    </label>
-    <SectionHeader className="max-w-[1225px]" title={showLogo ? "Beni" : "Comprobantes"} headingLevel={3} logoInsteadTitle={showLogo}
+    <fieldset className="flex flex-wrap gap-4">
+      <legend>Atributos de encendido y apagado</legend>
+      {(Object.keys(on) as (keyof typeof on)[]).map(name => <label key={name} className="flex items-center gap-2">
+        <input type="checkbox" checked={on[name]} onChange={event => setOn(value => ({...value,[name]:event.target.checked}))}/>
+        {labels[name]}
+      </label>)}
+    </fieldset>
+    <SectionHeader className="max-w-[1225px]" title={on.logo ? "Beni" : "Comprobantes"} headingLevel={3} logoInsteadTitle={on.logo}
+      showBreadcrumbs={on.breadcrumbs} showStatus={on.status} showDescription={on.description}
+      showUpdated={on.updated} showActions={on.actions} showInputs={on.inputs}
       description="Consulta los comprobantes registrados y ajusta los filtros del listado."
       breadcrumbs={<Breadcrumb ancestors={[{label:'Inicio',href:'#demo-section-start'}]} current="Comprobantes"/>}
-      metadata={metadata}
-      inputs={['Periodo','Empresa','Tipo','Moneda','Ejercicio'].map(label =>
-        <Input key={label} label={label} placeholder={label} showLabel={false} showHelper={false} required={false}/>)}
+      status={<Badge type="success" size="small" label="Actualizado"/>}
+      updated={updated}
       actions={<>
-        <IconButton label="Configurar filtros" variant="secondary" size="large" icon={GearIcon}
-          onClick={()=>setMessage('Configuración de filtros abierta.')}/>
-        <Button label="Aplicar filtros" onClick={()=>setMessage('Filtros aplicados.')}/>
-      </>}/>
+        <IconButton label="Configurar listado" variant="secondary" size="medium" icon={GearIcon}
+          onClick={()=>setMessage('Configuración del listado abierta.')}/>
+        <Button size="medium" label="Crear comprobante" onClick={()=>setMessage('Creación de muestra iniciada.')}/>
+      </>}
+      inputs={['Periodo','Empresa','Tipo','Moneda','Ejercicio'].map(label =>
+        <Input key={label} size="medium" label={label} placeholder={label} showLabel={false} showHelper={false} required={false}/>)}/>
     <p id="demo-section-action-status" role="status">{message}</p>
     <div id="demo-section-start" className="max-w-[640px]">
-      <SectionHeader title="Comprobantes recientes" headingLevel={3} metadata={metadata}
+      <SectionHeader title="Comprobantes recientes" headingLevel={3} updated={updated}
+        status={<><Badge type="success" size="small" label="Conciliado"/><Badge type="subtle" size="small" label="MXN"/></>}
         description="Revisa los registros del periodo seleccionado."
-        inputs={<Input label="Periodo reciente" placeholder="Periodo" showLabel={false} showHelper={false} required={false}/>}
-        actions={<Button label="Consultar periodo" onClick={()=>setMessage('Consulta de muestra ejecutada.')}/>}/>
+        actions={<Button size="medium" label="Consultar periodo" onClick={()=>setMessage('Consulta de muestra ejecutada.')}/>}
+        inputs={<Input size="medium" label="Periodo reciente" placeholder="Periodo" showLabel={false} showHelper={false} required={false}/>}/>
     </div>
   </div>;
 }

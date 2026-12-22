@@ -36,7 +36,7 @@ export function HeaderActions({actions=5,notifications=1,onAction}:HeaderActions
     {actionOrder[actions].map(action=>{
       const [icon,label] = glyphs[action];
       const withBadge = action==='notifications' && count>0;
-      return <IconButton key={action} variant="ghost" icon={icon}
+      return <IconButton key={action} variant="ghost" size="large" icon={icon}
         label={withBadge ? `${label}, ${count} pendientes` : label}
         showBadge={withBadge} badgeCount={String(count)} badgeMaxCount={count>99 ? '99+' : undefined}
         onClick={()=>onAction?.(action)}/>;

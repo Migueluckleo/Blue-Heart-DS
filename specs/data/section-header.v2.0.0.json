@@ -1,0 +1,477 @@
+{
+  "schema_version": 2,
+  "family": "section-header",
+  "contract": "SECTION-HEADER-001",
+  "version": "2.0.0",
+  "source": {
+    "fileKey": "9joCtnaaFn4M9SUabOjdBz",
+    "nodeId": "1404:39799",
+    "snapshot": "sources/figma-snapshots/section-header-2026-12-22/selection.json"
+  },
+  "componentModel": "SINGLE_COMPONENT",
+  "variants": [],
+  "properties": {
+    "boolean": {
+      "Show context row": true,
+      "Show breadcrumbs": true,
+      "Show status": true,
+      "Show title": true,
+      "Show logo": false,
+      "Show description": true,
+      "Show metadata": true,
+      "Show updated": true,
+      "Show general actions": true,
+      "Show inputs": true
+    },
+    "text": [
+      "Title",
+      "Description",
+      "Updated"
+    ],
+    "slot": [
+      "Status",
+      "General actions",
+      "Inputs"
+    ]
+  },
+  "rules": [
+    {
+      "id": "SH-RULE-01",
+      "exactlyOne": [
+        "Show title",
+        "Show logo"
+      ]
+    },
+    {
+      "id": "SH-RULE-02",
+      "regionRequiresVisiblePart": {
+        "Show context row": [
+          "Show breadcrumbs",
+          "Show status"
+        ],
+        "Show metadata": [
+          "Show updated",
+          "Show general actions"
+        ]
+      }
+    },
+    {
+      "id": "SH-RULE-03",
+      "independent": [
+        "Show inputs",
+        "Show general actions"
+      ]
+    }
+  ],
+  "slots": {
+    "Status": {
+      "minChildren": null,
+      "maxChildren": null,
+      "allowPreferredValuesOnly": false,
+      "region": "Context row",
+      "preferred": [
+        "BADGE-001"
+      ],
+      "sampleCount": 1,
+      "layout": "HORIZONTAL",
+      "sizing": [
+        "HUG",
+        "HUG"
+      ],
+      "gapToken": "section-header/spacing/metadata-gap"
+    },
+    "General actions": {
+      "minChildren": null,
+      "maxChildren": null,
+      "allowPreferredValuesOnly": false,
+      "region": "Metadata",
+      "preferred": [
+        "BUTTON-001",
+        "ICON-BUTTON-001"
+      ],
+      "sampleCount": 2,
+      "layout": "HORIZONTAL",
+      "sizing": [
+        "HUG",
+        "HUG"
+      ],
+      "gapToken": "section-header/spacing/section-gap"
+    },
+    "Inputs": {
+      "minChildren": null,
+      "maxChildren": null,
+      "allowPreferredValuesOnly": false,
+      "region": "Main actions",
+      "preferred": [
+        "INPUT-001",
+        "DROPDOWN-MENU-001",
+        "SEARCH-001"
+      ],
+      "sampleCount": 5,
+      "layout": "HORIZONTAL",
+      "sizing": [
+        "FILL",
+        "HUG"
+      ],
+      "childSizing": "FILL",
+      "gapToken": "section-header/spacing/section-gap"
+    }
+  },
+  "layout": {
+    "referenceWidth": 1225,
+    "controlSize": "medium",
+    "controlHeight": 40,
+    "logo": [
+      65,
+      24
+    ],
+    "strokesIncludedInLayout": true,
+    "sourceDifference": "La fuente incluye 32 px superiores. Por decisión del usuario del 2026-12-22 los aporta el anfitrión."
+  },
+  "tokens": {
+    "root": {
+      "paddingTop": "section-header/spacing/none",
+      "paddingInline": "section-header/spacing/none",
+      "paddingBottom": "section-header/spacing/container-padding",
+      "gap": "section-header/spacing/section-gap",
+      "radius": "section-header/radius/container",
+      "stroke": "section-header/color/stroke/default",
+      "strokeBottomWeight": "section-header/border/width"
+    },
+    "contextRow": {
+      "gap": "section-header/spacing/section-gap"
+    },
+    "content": {
+      "gap": "section-header/spacing/content-wrap-gap",
+      "minWidth": "section-header/size/content-min-width"
+    },
+    "heading": {
+      "gap": "section-header/spacing/heading-gap",
+      "minWidth": "section-header/size/content-min-width",
+      "titleMaxWidth": "section-header/size/title-max-width"
+    },
+    "metadata": {
+      "gap": "section-header/spacing/metadata-gap",
+      "width": "section-header/size/metadata-width"
+    },
+    "text": {
+      "Title": [
+        "section-header/color/text/primary-default",
+        "section-header/font/title-size",
+        "section-header/font/title-style"
+      ],
+      "Description": [
+        "section-header/color/text/primary-default",
+        "section-header/font/body-size",
+        "section-header/font/body-style"
+      ],
+      "Updated": [
+        "section-header/color/text/metadata-default",
+        "section-header/font/body-size",
+        "section-header/font/body-style"
+      ]
+    }
+  },
+  "configurations": [
+    {
+      "id": "complete",
+      "name": "Completa",
+      "sourceNodeId": "1404:39142",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": true,
+        "Show status": true,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": true
+      },
+      "referenceSize": [
+        1225,
+        204
+      ],
+      "sourceSize": [
+        1225,
+        236
+      ]
+    },
+    {
+      "id": "complete-logo",
+      "name": "Completa · logo",
+      "sourceNodeId": "1404:39516",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": true,
+        "Show status": true,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": true
+      },
+      "referenceSize": [
+        1225,
+        195
+      ],
+      "sourceSize": [
+        1225,
+        227
+      ]
+    },
+    {
+      "id": "no-inputs",
+      "name": "Sin filtros",
+      "sourceNodeId": "1404:39287",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": true,
+        "Show status": true,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        148
+      ],
+      "sourceSize": [
+        1225,
+        180
+      ]
+    },
+    {
+      "id": "no-inputs-logo",
+      "name": "Sin filtros · logo",
+      "sourceNodeId": "1404:39539",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": true,
+        "Show status": true,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        139
+      ],
+      "sourceSize": [
+        1225,
+        171
+      ]
+    },
+    {
+      "id": "no-breadcrumbs",
+      "name": "Sin ruta",
+      "sourceNodeId": "1404:39442",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        148
+      ],
+      "sourceSize": [
+        1225,
+        180
+      ]
+    },
+    {
+      "id": "no-breadcrumbs-logo",
+      "name": "Sin ruta · logo",
+      "sourceNodeId": "1404:39555",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": true,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        139
+      ],
+      "sourceSize": [
+        1225,
+        171
+      ]
+    },
+    {
+      "id": "informative",
+      "name": "Informativa",
+      "sourceNodeId": "1404:39477",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        148
+      ],
+      "sourceSize": [
+        1225,
+        180
+      ]
+    },
+    {
+      "id": "informative-logo",
+      "name": "Informativa · logo",
+      "sourceNodeId": "1404:39570",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": true,
+        "Show metadata": true,
+        "Show updated": true,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        139
+      ],
+      "sourceSize": [
+        1225,
+        171
+      ]
+    },
+    {
+      "id": "title-status",
+      "name": "Título y estado",
+      "sourceNodeId": "1404:39502",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": false,
+        "Show metadata": false,
+        "Show updated": false,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        102
+      ],
+      "sourceSize": [
+        1225,
+        134
+      ]
+    },
+    {
+      "id": "title-status-logo",
+      "name": "Título y estado · logo",
+      "sourceNodeId": "1404:39581",
+      "properties": {
+        "Show context row": true,
+        "Show breadcrumbs": false,
+        "Show status": true,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": false,
+        "Show metadata": false,
+        "Show updated": false,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        93
+      ],
+      "sourceSize": [
+        1225,
+        125
+      ]
+    },
+    {
+      "id": "minimal",
+      "name": "Mínima",
+      "sourceNodeId": "1404:39768",
+      "properties": {
+        "Show context row": false,
+        "Show breadcrumbs": false,
+        "Show status": false,
+        "Show title": true,
+        "Show logo": false,
+        "Show description": false,
+        "Show metadata": false,
+        "Show updated": false,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        66
+      ],
+      "sourceSize": [
+        1225,
+        98
+      ]
+    },
+    {
+      "id": "minimal-logo",
+      "name": "Mínima · logo",
+      "sourceNodeId": "1404:39776",
+      "properties": {
+        "Show context row": false,
+        "Show breadcrumbs": false,
+        "Show status": false,
+        "Show title": false,
+        "Show logo": true,
+        "Show description": false,
+        "Show metadata": false,
+        "Show updated": false,
+        "Show general actions": false,
+        "Show inputs": false
+      },
+      "referenceSize": [
+        1225,
+        57
+      ],
+      "sourceSize": [
+        1225,
+        89
+      ]
+    }
+  ]
+}

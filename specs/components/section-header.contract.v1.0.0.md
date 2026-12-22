@@ -3,7 +3,8 @@ contract_schema: sdd-project/0.2
 contract_id: SECTION-HEADER-001
 name: Section Header
 type: component
-status: DELEGATED_FOR_BUILD
+status: SUPERSEDED
+superseded_by: specs/components/section-header.contract.v2.0.0.md
 version: 1.0.0
 figma_page_name: Section Header
 figma_page_id: "96:2"

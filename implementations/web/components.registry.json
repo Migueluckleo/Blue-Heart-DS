@@ -17,14 +17,18 @@
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
       "specs/components/header-app-shell.spacing.amendment.v1.0.0.md",
       "specs/components/header.logo-sizing.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md",
+      "specs/components/app-shell.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Body admite composición reemplazable. El modo de conversación añade la región Right sidebar."
     },
     "qa": "qa/implementations/app-shell.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/app-shell.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "AVATAR-001",
@@ -37,12 +41,16 @@
     "category": "identidad",
     "notes": "Compara fotografía local, iniciales y glyph. La variante de fotografía nativa queda pendiente de autorización de transferencia.",
     "base": "specs/components/avatar.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/avatar.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Composición fija y propiedades acotadas"
     },
-    "qa": "qa/implementations/avatar.v1.0.0.review.md"
+    "qa": "qa/implementations/avatar.v1.0.0.review.md",
+    "usage_guide": "specs/components/avatar.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "AVATAR-GROUP-001",
@@ -55,12 +63,16 @@
     "category": "identidad",
     "notes": "Siete identidades producen tres representaciones y el contador +4.",
     "base": "specs/components/avatar-group.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/avatar-group.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Avatars es un Slot nativo de 2 a 4 instancias"
     },
-    "qa": "qa/implementations/avatar.v1.0.0.review.md"
+    "qa": "qa/implementations/avatar.v1.0.0.review.md",
+    "usage_guide": "specs/components/avatar-group.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "BADGE-001",
@@ -87,6 +99,29 @@
     "usage_guide": "specs/components/badge.contextual-usage.amendment.v1.0.1.md"
   },
   {
+    "id": "BETA-001",
+    "slug": "beta",
+    "name": "Beta",
+    "module": "beta",
+    "exports": [
+      "Beta"
+    ],
+    "category": "estado",
+    "notes": "Indicador no interactivo. Usa Claro en fondos claros y Sobre color en filas activas. Compacto en el riel con Tooltip Nombre · Beta.",
+    "base": "specs/components/beta.contract.v1.0.0.md",
+    "amendments": [
+      "specs/components/beta.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md"
+    ],
+    "slots": {
+      "status": "NOT_APPLICABLE",
+      "reason": "Texto y swap acotados"
+    },
+    "qa": "qa/implementations/beta-sidebar.v1.0.0.review.md",
+    "example_source": "separate",
+    "usage_guide": "specs/components/beta.contextual-usage.amendment.v1.0.0.md"
+  },
+  {
     "id": "BREADCRUMB-001",
     "slug": "breadcrumb",
     "name": "Breadcrumb",
@@ -97,12 +132,16 @@
     "category": "navegación",
     "notes": "Abre los niveles anteriores en una ruta de muestra y compara el acceso de retorno compacto.",
     "base": "specs/components/breadcrumb.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/breadcrumb.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "La matriz nativa define cantidades por variante y expone instancias oficiales"
     },
-    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md"
+    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md",
+    "usage_guide": "specs/components/breadcrumb.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "BREADCRUMB-ITEM-001",
@@ -115,12 +154,16 @@
     "category": "navegación",
     "notes": "Abre el overflow de ejemplo y consulta el eslabón actual.",
     "base": "specs/components/breadcrumb-item.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/breadcrumb-item.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "El eslabón individual tiene tipos fijos; el contenedor decide la composición"
     },
-    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md"
+    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md",
+    "usage_guide": "specs/components/breadcrumb-item.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "BUTTON-001",
@@ -131,24 +174,24 @@
       "Button"
     ],
     "category": "acción",
-    "notes": "Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface=\"inverse\" sobre fondos oscuros. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
+    "notes": "Activa una acción local y usa Terminar demo para salir de loading. Usa Button Text con surface=\"inverse\" sobre fondos oscuros. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.",
     "base": "specs/components/buttons.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/buttons.contextual-usage.amendment.v1.0.3.md",
+      "specs/components/buttons.contextual-usage.amendment.v1.0.4.md",
       "specs/components/button.text-inverse.amendment.v1.0.0.md",
       "specs/patterns/buttons.actions.amendment.v1.0.1.md",
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
       "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
-      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Label, visibilidad y swaps son propiedades acotadas"
     },
     "qa": "qa/implementations/buttons-loader.v1.0.0.review.md",
-    "usage_guide": "specs/components/buttons.contextual-usage.amendment.v1.0.3.md"
+    "usage_guide": "specs/components/buttons.contextual-usage.amendment.v1.0.4.md"
   },
   {
     "id": "CHARACTERS-001",
@@ -162,12 +205,16 @@
     "category": "identidad",
     "notes": "BENI Standby y NAVI Analysis reproducen los ciclos observados. El anfitrión controla la reproducción. La selección de fase y la preferencia de movimiento reducido permiten mostrar una pose fija.",
     "base": "specs/components/characters.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/characters.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Anatomía vectorial fija de identidad"
     },
-    "qa": "qa/implementations/characters.v1.0.0.review.md"
+    "qa": "qa/implementations/characters.v1.0.0.review.md",
+    "usage_guide": "specs/components/characters.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHART-001",
@@ -180,13 +227,17 @@
     "category": "visualización de datos",
     "notes": "Ocho variantes con Recharts 3.11.1, paleta de series persistente, tooltip y tabla de datos. Datos ficticios, MXN y formato es-MX.",
     "base": "specs/components/chart.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/chart.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.data-visualization.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Anatomía fija. El anfitrión aporta las colecciones tipadas de categorías, series y valores."
     },
     "qa": "qa/implementations/chart.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chart.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-001",
@@ -199,13 +250,17 @@
     "category": "conversación",
     "notes": "Recorre la bienvenida, elige una sugerencia y envía un texto al historial local.",
     "base": "specs/components/chat.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/chat.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Messages admite composición de historial en Started"
     },
     "qa": "qa/implementations/chat.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-DOCUMENT-VIEWER-001",
@@ -219,7 +274,9 @@
     "notes": "actions reemplaza el toolbar predeterminado; undefined conserva Descargar Secondary y Expandir/Cerrar Ghost medium, null lo deja vacío. children conserva preview. El anfitrión define handlers, nombres accesibles y foco de las acciones suministradas.",
     "base": "specs/components/chat-document-viewer.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/chat-document-viewer.actions.amendment.v1.0.0.md"
+      "specs/components/chat-document-viewer.actions.amendment.v1.0.0.md",
+      "specs/components/chat-document-viewer.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
@@ -227,7 +284,7 @@
     },
     "qa": "qa/implementations/chat-document-viewer.actions.v1.0.0.review.md",
     "example_source": "separate",
-    "usage_guide": "specs/components/chat-document-viewer.actions.amendment.v1.0.0.md"
+    "usage_guide": "specs/components/chat-document-viewer.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-HISTORY-ITEM-001",
@@ -241,14 +298,17 @@
     "notes": "Composición y acciones del panel lateral. showNotification activa el Dot notification/small/default en la esquina superior final. El indicador inicia apagado y no cambia el layout de la fila.",
     "base": "specs/components/chat-history-item.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/chat-history-item.notification.amendment.v1.0.0.md"
+      "specs/components/chat-history-item.notification.amendment.v1.0.0.md",
+      "specs/components/chat-history-item.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Región de contenido reemplazable"
     },
     "qa": "qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-history-item.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-PLAN-USAGE-001",
@@ -261,13 +321,17 @@
     "category": "conversación",
     "notes": "Composición y acciones de muestra del panel lateral.",
     "base": "specs/components/chat-plan-usage.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/chat-plan-usage.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "El uso del plan tiene contenido fijo"
     },
     "qa": "qa/implementations/chat-sidebar.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-plan-usage.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-RAIL-ITEM-001",
@@ -281,14 +345,17 @@
     "notes": "Cambia la vista del panel lateral. Selección neutral, foco visible por teclado y Dot medium cuando la vista tiene novedades.",
     "base": "specs/components/chat-rail-item.contract.v1.0.0.md",
     "amendments": [
-      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/components/chat-rail-item.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Icono intercambiable y Dot fijo opcional"
     },
     "qa": "qa/implementations/chat-rail-item.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-rail-item.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-SIDEBAR-001",
@@ -303,14 +370,17 @@
     "base": "specs/components/chat-sidebar.contract.v1.0.0.md",
     "amendments": [
       "specs/components/chat-sidebar.rail-item.amendment.v1.0.0.md",
-      "specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md"
+      "specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md",
+      "specs/components/chat-sidebar.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Content nativo compartido por ambos modos y versiones. children sustituye el acceso o la navegación en Rail y compone las secciones en Panel."
     },
     "qa": "qa/implementations/chat-sidebar.v1-rail-panel.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-sidebar.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-SIDEBAR-SECTION-001",
@@ -323,13 +393,17 @@
     "category": "conversación",
     "notes": "Composición y acciones de muestra del panel lateral.",
     "base": "specs/components/chat-sidebar-section.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/chat-sidebar-section.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Región de contenido reemplazable"
     },
     "qa": "qa/implementations/chat-sidebar.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-sidebar-section.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHAT-TOOL-ITEM-001",
@@ -342,13 +416,17 @@
     "category": "conversación",
     "notes": "Composición y acciones de muestra del panel lateral.",
     "base": "specs/components/chat-tool-item.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/chat-tool-item.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Región de contenido reemplazable"
     },
     "qa": "qa/implementations/chat-sidebar.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/chat-tool-item.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CHECKBOX-001",
@@ -410,12 +488,16 @@
     "category": "navegación",
     "notes": "Abre la lista local y vuelve con Escape.",
     "base": "specs/components/company-selector.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/company-selector.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Anatomía fija y textos acotados"
     },
-    "qa": "qa/implementations/header-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/header-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/company-selector.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CONVERSATION-001",
@@ -428,13 +510,17 @@
     "category": "conversación",
     "notes": "Redacta varias líneas, muestra un aviso contextual y activa las herramientas. El resultado de cada acción es local a la muestra.",
     "base": "specs/components/conversation-composer.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/conversation-composer.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "message y Tools admiten edición de composición en una instancia vinculada"
     },
     "qa": "qa/implementations/conversation-composer.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/conversation-composer.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "CONVERSATION-RESPONSE-001",
@@ -450,14 +536,17 @@
     "notes": "Alterna BENI y NAVI y acciona los controles de resultado y valoración. Preview presenta título y Badge en una fila. El título ocupa el ancho restante y puede crecer en altura.",
     "base": "specs/components/conversation-response.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/conversation-response.preview-layout.amendment.v1.0.0.md"
+      "specs/components/conversation-response.preview-layout.amendment.v1.0.0.md",
+      "specs/components/conversation-response.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Cinco Slots nativos editables desde una instancia vinculada"
     },
     "qa": "qa/implementations/conversation-preview-chat-history.web.2026-12-04.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/conversation-response.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "DOT-001",
@@ -493,19 +582,20 @@
       "DropdownItem"
     ],
     "category": "formularios",
-    "notes": "Usa Option para elegir. Header y Divider organizan el contenido.",
+    "notes": "Usa Option para elegir. Header y Divider organizan el contenido. El tamaño predeterminado es medium (40 px).",
     "base": "specs/components/dropdown-item.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md",
+      "specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md",
       "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md",
-      "specs/patterns/forms.app-shell.amendment.v1.0.0.md"
+      "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Option, Header y Divider tienen posiciones fijas"
     },
     "qa": "qa/implementations/dropdown-chain.v1.0.0.review.md",
-    "usage_guide": "specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md"
+    "usage_guide": "specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md"
   },
   {
     "id": "DROPDOWN-MENU-001",
@@ -521,18 +611,19 @@
     "base": "specs/components/dropdown-menu.contract.v1.0.0.md",
     "amendments": [
       "specs/components/dropdown-menu.search.amendment.v1.0.0.md",
-      "specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md",
+      "specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md",
       "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md",
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Options admite insertar, quitar y reordenar ítems oficiales"
     },
     "qa": "qa/implementations/dropdown-menu.search.v1.0.0.review.md",
-    "usage_guide": "specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md"
+    "usage_guide": "specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md"
   },
   {
     "id": "FILE-UPLOAD-001",
@@ -545,12 +636,16 @@
     "category": "entrada",
     "notes": "Selecciona o arrastra un archivo de muestra para ver feedback local.",
     "base": "specs/components/file-upload.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/file-upload.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Zona, Button opcional y ayuda tienen anatomía fija"
     },
-    "qa": "qa/implementations/file-upload-checkbox.v1.0.0.review.md"
+    "qa": "qa/implementations/file-upload-checkbox.v1.0.0.review.md",
+    "usage_guide": "specs/components/file-upload.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "FLOATING-ACTIONS-001",
@@ -567,7 +662,8 @@
       "specs/components/floating-actions.selection-scope.amendment.v1.0.0.md",
       "specs/components/floating-actions.contextual-usage.amendment.v1.0.0.md",
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
-      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
@@ -590,13 +686,16 @@
     "base": "specs/components/header.contract.v1.0.0.md",
     "amendments": [
       "specs/components/header-app-shell.spacing.amendment.v1.0.0.md",
-      "specs/components/header.logo-sizing.amendment.v1.0.0.md"
+      "specs/components/header.logo-sizing.amendment.v1.0.0.md",
+      "specs/components/header.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Regiones fijas con visibilidad booleana"
     },
-    "qa": "qa/implementations/header.logo-sizing.v1.0.0.review.md"
+    "qa": "qa/implementations/header.logo-sizing.v1.0.0.review.md",
+    "usage_guide": "specs/components/header.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "HEADER-ACTIONS-001",
@@ -610,13 +709,16 @@
     "notes": "Compara el conjunto de cuatro y activa la demostración de notificaciones.",
     "base": "specs/components/header-actions.contract.v1.0.0.md",
     "amendments": [
-      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md"
+      "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
+      "specs/components/header-actions.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Cinco conjuntos fijos por variante"
     },
-    "qa": "qa/implementations/header-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/header-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/header-actions.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "ICON-BUTTON-001",
@@ -627,22 +729,22 @@
       "IconButton"
     ],
     "category": "acción",
-    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface=\"inverse\" y verifica los cinco estados. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
+    "notes": "Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface=\"inverse\" y verifica los cinco estados. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.",
     "base": "specs/components/icon-button.contract.v1.0.0.md",
     "amendments": [
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
       "specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md",
-      "specs/components/icon-button.contextual-usage.amendment.v1.0.0.md",
+      "specs/components/icon-button.contextual-usage.amendment.v1.0.1.md",
       "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
       "specs/patterns/buttons.actions.amendment.v1.0.1.md",
-      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Glyph intercambiable y Dot son partes fijas"
     },
     "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md",
-    "usage_guide": "specs/components/icon-button.contextual-usage.amendment.v1.0.0.md"
+    "usage_guide": "specs/components/icon-button.contextual-usage.amendment.v1.0.1.md"
   },
   {
     "id": "INLINE-NOTIFICATION-001",
@@ -653,18 +755,21 @@
       "InlineNotification"
     ],
     "category": "feedback",
-    "notes": "CTA opcional, apagado por defecto, Secondary small a la derecha del Body. Indicador de estado o Isotipo oficial ≤32×32 sin deformar. El anfitrión conecta acción, enlace y cierre.",
+    "notes": "Aviso persistente junto al contenido. Cinco tipos; CTA Secondary small opcional apagado, centrado entre Content y Dismiss. Icono o Isotipo oficial proporcional ≤32×32. El anfitrión conecta CTA, href, cierre y foco; no hay temporizador.",
     "base": "specs/components/inline-notification.contract.v1.0.0.md",
     "amendments": [
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/components/inline-notification.cta.amendment.v1.0.0.md",
-      "specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md"
+      "specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md",
+      "specs/components/inline-notification.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Contenido, indicador, cierre y un único CTA opcional de anatomía fija; Show CTA controla visibilidad, no una región abierta."
     },
-    "qa": "qa/implementations/inline-notification.layout-isotipo.v1.0.0.review.md"
+    "qa": "qa/implementations/inline-notification.layout-isotipo.v1.0.0.review.md",
+    "usage_guide": "specs/components/inline-notification.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "INPUT-001",
@@ -675,20 +780,21 @@
       "Input"
     ],
     "category": "formularios",
-    "notes": "Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
+    "notes": "Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.",
     "base": "specs/components/input.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/input.contextual-usage.amendment.v1.0.1.md",
+      "specs/components/input.contextual-usage.amendment.v1.0.2.md",
       "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md",
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
-      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Etiqueta, campo, ayuda y accesorios ocupan posiciones fijas"
     },
     "qa": "qa/implementations/input.v1.0.0.review.md",
-    "usage_guide": "specs/components/input.contextual-usage.amendment.v1.0.1.md"
+    "usage_guide": "specs/components/input.contextual-usage.amendment.v1.0.2.md"
   },
   {
     "id": "LINEAR-PROGRESS-001",
@@ -702,13 +808,16 @@
     "notes": "Completa cuatro pasos de muestra para ver el avance controlado. El segundo indicador representa un total desconocido. Caution usa la gama caution-orange en los cuatro temas. Badge Caution no tiene borde; Linear Progress Caution conserva el valor real y admite indeterminado.",
     "base": "specs/components/linear-progress.contract.v1.0.0.md",
     "amendments": [
-      "specs/foundations/caution.amendment.v1.0.0.md"
+      "specs/foundations/caution.amendment.v1.0.0.md",
+      "specs/components/linear-progress.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Header, riel y ayuda tienen anatomía fija"
     },
-    "qa": "qa/implementations/linear-progress.v1.0.0.review.md"
+    "qa": "qa/implementations/linear-progress.v1.0.0.review.md",
+    "usage_guide": "specs/components/linear-progress.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "LOADER-001",
@@ -724,14 +833,16 @@
     "amendments": [
       "specs/components/loader.usage.amendment.v1.0.1.md",
       "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
+      "specs/components/loader.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Riel, arco y fases constituyen composición fija"
     },
     "qa": "qa/implementations/buttons-loader.v1.0.0.review.md",
-    "usage_guide": "specs/components/loader.usage.amendment.v1.0.1.md"
+    "usage_guide": "specs/components/loader.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "MENU-ITEM-001",
@@ -742,14 +853,19 @@
       "MenuItem"
     ],
     "category": "navegación",
-    "notes": "Navega al destino o despliega la rama por teclado. Los ítems verticales expandidos conservan el padding propio de Figma: 24 px al inicio, 16 px al final y 12 px arriba/abajo, con gap de 16 px entre sus partes; aplica igual en default, hover y focus, activos o inactivos. Consumir menu-item/spacing/leading, content y medium sin sustituirlos por Body ni corregir el espacio con padding del Sidebar.",
+    "notes": "Navega al destino o despliega la rama por teclado. Los ítems verticales expandidos conservan el padding propio de Figma: 24 px al inicio, 16 px al final y 12 px arriba/abajo, con gap de 16 px entre sus partes; aplica igual en default, hover y focus, activos o inactivos. Consumir menu-item/spacing/leading, content y medium sin sustituirlos por Body ni corregir el espacio con padding del Sidebar. Usa Beta Small en filas expandidas y Compacto Sobre color en el riel cuando el destino esté en beta.",
     "base": "specs/components/menu-item.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/sidebar.beta.amendment.v1.0.0.md",
+      "specs/components/menu-item.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Los hijos y los intercambios de icono forman una anatomía fija"
     },
-    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/menu-item.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "PAGINATION-001",
@@ -852,16 +968,19 @@
       "Search"
     ],
     "category": "búsqueda",
-    "notes": "Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo. En composiciones desktop usa size=\"medium\". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.",
+    "notes": "Introduce una consulta, pulsa Enter y usa Limpiar búsqueda para devolver el foco al campo. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.",
     "base": "specs/components/search.contract.v1.0.0.md",
     "amendments": [
-      "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md"
+      "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md",
+      "specs/components/search.contextual-usage.amendment.v1.0.1.md",
+      "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Label, control y X forman una anatomía fija"
     },
-    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md"
+    "qa": "qa/implementations/search-breadcrumb-item.v1.0.0.review.md",
+    "usage_guide": "specs/components/search.contextual-usage.amendment.v1.0.1.md"
   },
   {
     "id": "SECTION-HEADER-001",
@@ -872,18 +991,21 @@
       "SectionHeader"
     ],
     "category": "navegación",
-    "notes": "Selecciona el nivel del título según la página y compón Breadcrumb, Metadata, Inputs y General actions con los controles del anfitrión. Activa `logoInsteadTitle` para mostrar el logo de Beni en el lugar del título. Pasa `title` para el nombre accesible del encabezado.",
-    "base": "specs/components/section-header.contract.v1.0.0.md",
+    "notes": "Un solo componente con partes que se encienden o apagan. Selecciona el nivel del título según la página y pasa solo el contenido real: `status` para Badges, `updated` para la fecha, `actions` para acciones generales e `inputs` para filtros. Las regiones sin partes visibles se retiran solas. `logoInsteadTitle` muestra el logo de Beni y `title` conserva el nombre accesible.",
+    "base": "specs/components/section-header.contract.v2.0.0.md",
     "amendments": [
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
-      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md"
+      "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
+      "specs/components/section-header.contextual-usage.amendment.v2.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
-      "reason": "Tres regiones independientes admiten listas abiertas"
+      "reason": "Status, General actions e Inputs admiten listas abiertas e independientes"
     },
-    "qa": "qa/implementations/section-header.v1.0.0.review.md"
+    "qa": "qa/implementations/section-header.v2.0.0.review.md",
+    "usage_guide": "specs/components/section-header.contextual-usage.amendment.v2.0.0.md"
   },
   {
     "id": "SIDEBAR-001",
@@ -894,17 +1016,20 @@
       "Sidebar"
     ],
     "category": "navegación",
-    "notes": "El control de expansión y contracción usa Icon Button Secondary small en Figma y en el ejemplo web. Conserva el foco y actualiza su nombre accesible al alternar.",
+    "notes": "El control de expansión y contracción usa Icon Button Secondary small en Figma y en el ejemplo web. Conserva el foco y actualiza su nombre accesible al alternar. Usa Beta Small en filas expandidas y Compacto Sobre color en el riel cuando el destino esté en beta.",
     "base": "specs/components/sidebar.contract.v1.0.0.md",
     "amendments": [
-      "specs/components/sidebar.secondary-control.amendment.v1.0.1.md"
+      "specs/components/sidebar.secondary-control.amendment.v1.0.1.md",
+      "specs/components/sidebar.beta.amendment.v1.0.0.md",
+      "specs/components/sidebar.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Cuatro Slots independientes permiten editar ambas presentaciones"
     },
     "qa": "qa/implementations/sidebar-secondary-control.v1.0.1.review.md",
-    "usage_guide": "specs/components/sidebar.secondary-control.amendment.v1.0.1.md"
+    "usage_guide": "specs/components/sidebar.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "SNACKBAR-001",
@@ -915,15 +1040,19 @@
       "Snackbar"
     ],
     "category": "retroalimentación",
-    "notes": "Confirmación breve de una acción reciente. Variantes inline y stacked, anuncio cortés, cierre y acción opcional.",
+    "notes": "Confirma un resultado reciente ya terminado. Inline/stacked; Text Small Inverse y cierre Ghost Small Inverse obligatorio con acción. Viewport abajo al centro a 24 px; 6/10 s, pausa del restante y reemplazo por ID sin cola. Coordinar con Floating Actions a 32 px mediante contexto o secuencia.",
     "base": "specs/components/snackbar.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/snackbar.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Mensaje y controles con anatomía fija. Ícono intercambiable y un solo CTA tipado."
     },
     "qa": "qa/implementations/snackbar.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/snackbar.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "STEPPER-001",
@@ -940,13 +1069,16 @@
     "amendments": [
       "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
       "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
+      "specs/components/stepper.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Cada paso tiene anatomía fija. El anfitrión aporta la colección."
     },
-    "qa": "qa/implementations/stepper.v1.0.0.review.md"
+    "qa": "qa/implementations/stepper.v1.0.0.review.md",
+    "usage_guide": "specs/components/stepper.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "TAB-001",
@@ -990,7 +1122,8 @@
       "specs/components/table.contextual-usage.amendment.v1.0.0.md",
       "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md",
       "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md",
-      "specs/patterns/buttons.actions.amendment.v1.0.1.md"
+      "specs/patterns/buttons.actions.amendment.v1.0.1.md",
+      "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md"
     ],
     "qa": "qa/implementations/table-chain.v1.0.0.review.md",
     "usage_guide": "specs/components/table.contextual-usage.amendment.v1.0.0.md"
@@ -1054,13 +1187,16 @@
     "notes": "Usa una etiqueta visible y elige el límite y altura en el anfitrión. Helper y Counter se asocian al control.",
     "base": "specs/components/text-area.contract.v1.0.0.md",
     "amendments": [
-      "specs/patterns/forms.app-shell.amendment.v1.0.0.md"
+      "specs/patterns/forms.app-shell.amendment.v1.0.0.md",
+      "specs/components/text-area.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md"
     ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Etiqueta, campo, ayuda, contador y muesca tienen anatomía fija"
     },
-    "qa": "qa/implementations/text-area.v1.0.0.review.md"
+    "qa": "qa/implementations/text-area.v1.0.0.review.md",
+    "usage_guide": "specs/components/text-area.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "TOAST-001",
@@ -1073,13 +1209,17 @@
     "category": "retroalimentación",
     "notes": "Aviso flotante de sistema con seis tipos, pila de hasta tres y controles opcionales.",
     "base": "specs/components/toast.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/toast.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Título, descripción, indicador y controles con anatomía y propiedades tipadas."
     },
     "qa": "qa/implementations/toast.v1.0.0.review.md",
-    "example_source": "separate"
+    "example_source": "separate",
+    "usage_guide": "specs/components/toast.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "TOGGLE-001",
@@ -1115,12 +1255,16 @@
     "category": "ayuda",
     "notes": "Enfoca o pasa el puntero sobre Panel de actividad. Escape cierra la ayuda; el disparador conserva el foco.",
     "base": "specs/components/tooltip.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/tooltip.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Body, textos y flecha forman una anatomía fija"
     },
-    "qa": "qa/implementations/tooltip.v1.0.0.review.md"
+    "qa": "qa/implementations/tooltip.v1.0.0.review.md",
+    "usage_guide": "specs/components/tooltip.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "TOP-BAR-001",
@@ -1133,12 +1277,16 @@
     "category": "navegación",
     "notes": "Usa el área desplazable del anfitrión para consultar las secciones.",
     "base": "specs/components/top-bar.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/top-bar.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "REQUIRED",
       "reason": "Menu items admite una lista abierta"
     },
-    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/sidebar-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/top-bar.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "USER-MESSAGE-001",
@@ -1149,15 +1297,19 @@
       "UserMessage"
     ],
     "category": "conversación",
-    "notes": "Burbuja con el mensaje enviado por la persona. Conserva el texto y permite el reflujo en el ancho disponible.",
-    "base": "specs/components/user-message.contract.v1.0.0.md",
-    "amendments": [],
+    "notes": "Burbuja con el mensaje enviado por la persona. El fondo usa el tono sutil de la marca del tema activo. Conserva el texto y permite el reflujo en el ancho disponible.",
+    "base": "specs/components/user-message.contract.v1.0.2.md",
+    "amendments": [
+      "specs/components/user-message.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "La burbuja contiene una propiedad de texto"
     },
-    "qa": "qa/implementations/user-message.v1.0.0.review.md",
-    "example_source": "separate"
+    "qa": "qa/implementations/user-message.v1.0.2.review.md",
+    "example_source": "separate",
+    "usage_guide": "specs/components/user-message.contextual-usage.amendment.v1.0.0.md"
   },
   {
     "id": "USER-SELECTOR-001",
@@ -1170,11 +1322,15 @@
     "category": "navegación",
     "notes": "Abre el menú local de cuenta con el Avatar y nombre accesible.",
     "base": "specs/components/user-selector.contract.v1.0.0.md",
-    "amendments": [],
+    "amendments": [
+      "specs/components/user-selector.contextual-usage.amendment.v1.0.0.md",
+      "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md"
+    ],
     "slots": {
       "status": "NOT_APPLICABLE",
       "reason": "Avatar y caret tienen composición fija"
     },
-    "qa": "qa/implementations/header-chain.v1.0.0.review.md"
+    "qa": "qa/implementations/header-chain.v1.0.0.review.md",
+    "usage_guide": "specs/components/user-selector.contextual-usage.amendment.v1.0.0.md"
   }
 ]

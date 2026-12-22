@@ -5,7 +5,8 @@ amendment_id: DROPDOWN-MENU-CONTEXTUAL-USAGE-001
 name: Dropdown menu · Uso contextual
 type: amendment
 version: 1.0.1
-status: APPROVED
+status: SUPERSEDED
+superseded_by: DROPDOWN-MENU-CONTEXTUAL-USAGE-002
 last_updated: 2026-11-19
 base_contract: specs/components/dropdown-menu.contract.v1.0.0.md
 applies_to: [DROPDOWN-MENU-001]

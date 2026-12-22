@@ -1,0 +1,1270 @@
+{
+ "status": "PASS",
+ "contract": "specs/components/section-header.contract.v2.0.0.md",
+ "fileKey": "yZsIpXywybsPDytjolwcP4",
+ "inspectedOn": "2026-12-22",
+ "restoreVersionId": "2435887489320944310",
+ "pageId": "96:2",
+ "masterId": "96:5",
+ "key": "719eebd9eed6de600a34b8ce57ec9713925ae453",
+ "page": [
+  [
+   "96:5",
+   "Section Header",
+   "COMPONENT"
+  ]
+ ],
+ "description": "SECTION-HEADER-001 · Usa Section Header para titular y orientar dentro de una sección. Es un solo componente: enciende o apaga cada parte según el contenido real. Muestra título o logo, nunca ambos. Si una región queda vacía, apaga también Show context row o Show metadata. Slots: Status para Badges, General actions para acciones e Inputs para filtros. Ejemplo: Comprobantes con estado, Exportar y filtro de periodo. Ficha local: Section Header / SECTION-HEADER-001.",
+ "definitions": {
+  "Inputs#96:1": {
+   "type": "SLOT",
+   "description": "Filtros y controles de consulta medium. Admite cero o más.",
+   "slotSettings": {
+    "stretchChildOnInsert": false,
+    "displayEmptyByDefault": false,
+    "minChildren": null,
+    "maxChildren": null,
+    "allowPreferredValuesOnly": false
+   },
+   "preferredValues": [
+    {
+     "type": "COMPONENT_SET",
+     "key": "e0ba9f477084720358677d6e23f3a2da818f309b"
+    },
+    {
+     "type": "COMPONENT_SET",
+     "key": "280d0fbcfc194cd20636fb1c7b17390abcbc3a95"
+    },
+    {
+     "type": "COMPONENT_SET",
+     "key": "62623f0a257ce751ea65311f6006ec647dc1dfbf"
+    }
+   ]
+  },
+  "General actions#96:2": {
+   "type": "SLOT",
+   "description": "Acciones generales de la sección. Inserta, retira o reordena botones medium.",
+   "slotSettings": {
+    "stretchChildOnInsert": false,
+    "displayEmptyByDefault": false,
+    "minChildren": null,
+    "maxChildren": null,
+    "allowPreferredValuesOnly": false
+   },
+   "preferredValues": [
+    {
+     "type": "COMPONENT_SET",
+     "key": "f5675cd371151bf4a64fbfbb9e8ec1958dddea22"
+    },
+    {
+     "type": "COMPONENT_SET",
+     "key": "f794f47e1cbb6dcc5e08135b1616ca1afa69cb2c"
+    },
+    {
+     "type": "COMPONENT_SET",
+     "key": "155b0600b88490f9a7cb99304ac0384db1a2d88d"
+    },
+    {
+     "type": "COMPONENT_SET",
+     "key": "37fb4d3eef97d44f49cb2780a46c778f4c4b7f9a"
+    }
+   ]
+  },
+  "Title#96:3": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet"
+  },
+  "Description#96:4": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat."
+  },
+  "Show breadcrumbs#96:5": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show description#96:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show metadata#96:7": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show inputs#96:8": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Status#1276:0": {
+   "type": "SLOT",
+   "description": "Badges de estado o atributos de la sección. Admite cero o más.",
+   "preferredValues": [
+    {
+     "type": "COMPONENT_SET",
+     "key": "15328b3d8c8c89ef307afc9d660008c5b8311d15"
+    }
+   ]
+  },
+  "Show context row#1276:1": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show status#1276:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show title#1276:3": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show logo#1276:4": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "Show updated#1276:5": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show general actions#1276:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Updated#1276:7": {
+   "type": "TEXT",
+   "defaultValue": "Fecha de actualización: 9 Nov, 2026"
+  }
+ },
+ "master": {
+  "id": "96:5",
+  "name": "Section Header",
+  "type": "COMPONENT",
+  "visible": true,
+  "size": [
+   1225,
+   236
+  ],
+  "layoutMode": "VERTICAL",
+  "wrap": "NO_WRAP",
+  "sizing": [
+   "FIXED",
+   "HUG"
+  ],
+  "align": [
+   "MIN",
+   "MIN"
+  ],
+  "itemSpacing": 16,
+  "padding": [
+   32,
+   0,
+   32,
+   0
+  ],
+  "bindings": {
+   "itemSpacing": "section-header/spacing/section-gap",
+   "paddingLeft": "section-header/spacing/container-padding-inline",
+   "paddingTop": "section-header/spacing/container-padding",
+   "paddingRight": "section-header/spacing/container-padding-inline",
+   "paddingBottom": "section-header/spacing/container-padding",
+   "topLeftRadius": "section-header/radius/container",
+   "topRightRadius": "section-header/radius/container",
+   "bottomLeftRadius": "section-header/radius/container",
+   "bottomRightRadius": "section-header/radius/container",
+   "strokeBottomWeight": "section-header/border/width",
+   "strokes": "section-header/color/stroke/default"
+  },
+  "children": [
+   {
+    "id": "1276:141",
+    "name": "Context row",
+    "type": "FRAME",
+    "visible": true,
+    "size": [
+     1225,
+     20
+    ],
+    "layoutMode": "HORIZONTAL",
+    "wrap": "NO_WRAP",
+    "sizing": [
+     "FILL",
+     "HUG"
+    ],
+    "align": [
+     "MAX",
+     "CENTER"
+    ],
+    "itemSpacing": 16,
+    "padding": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "refs": {
+     "visible": "Show context row#1276:1"
+    },
+    "bindings": {
+     "itemSpacing": "section-header/spacing/section-gap"
+    },
+    "children": [
+     {
+      "id": "96:8",
+      "name": "Breadcrumb",
+      "type": "INSTANCE",
+      "visible": true,
+      "size": [
+       1155,
+       20
+      ],
+      "refs": {
+       "visible": "Show breadcrumbs#96:5"
+      },
+      "main": [
+       "Breadcrumb",
+       "levels=2",
+       false
+      ],
+      "exposed": true
+     },
+     {
+      "id": "1276:142",
+      "name": "Status",
+      "type": "SLOT",
+      "visible": true,
+      "size": [
+       54,
+       20
+      ],
+      "layoutMode": "HORIZONTAL",
+      "wrap": "NO_WRAP",
+      "sizing": [
+       "HUG",
+       "HUG"
+      ],
+      "align": [
+       "MIN",
+       "CENTER"
+      ],
+      "itemSpacing": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "refs": {
+       "visible": "Show status#1276:2",
+       "slotContentId": "Status#1276:0"
+      },
+      "bindings": {
+       "itemSpacing": "section-header/spacing/metadata-gap"
+      },
+      "children": [
+       {
+        "id": "96:28",
+        "name": "Badge",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         54,
+         20
+        ],
+        "main": [
+         "Badge",
+         "type=success, size=small",
+         false
+        ],
+        "exposed": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "96:6",
+    "name": "Content",
+    "type": "FRAME",
+    "visible": true,
+    "size": [
+     1225,
+     79
+    ],
+    "layoutMode": "HORIZONTAL",
+    "wrap": "WRAP",
+    "sizing": [
+     "FILL",
+     "HUG"
+    ],
+    "align": [
+     "MIN",
+     "CENTER"
+    ],
+    "itemSpacing": 32,
+    "padding": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bindings": {
+     "itemSpacing": "section-header/spacing/content-wrap-gap",
+     "counterAxisSpacing": "section-header/spacing/content-wrap-gap",
+     "minWidth": "section-header/size/content-min-width"
+    },
+    "children": [
+     {
+      "id": "96:7",
+      "name": "Heading",
+      "type": "FRAME",
+      "visible": true,
+      "size": [
+       899,
+       79
+      ],
+      "layoutMode": "VERTICAL",
+      "wrap": "NO_WRAP",
+      "sizing": [
+       "FILL",
+       "HUG"
+      ],
+      "align": [
+       "MIN",
+       "MIN"
+      ],
+      "itemSpacing": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "bindings": {
+       "itemSpacing": "section-header/spacing/heading-gap",
+       "minWidth": "section-header/size/content-min-width"
+      },
+      "children": [
+       {
+        "id": "1276:15605",
+        "name": "Logo",
+        "type": "INSTANCE",
+        "visible": false,
+        "size": [
+         65,
+         24
+        ],
+        "refs": {
+         "visible": "Show logo#1276:4"
+        },
+        "main": [
+         "Beni y Navi",
+         "product=Beni, Firma=Sin firma",
+         false
+        ],
+        "exposed": false
+       },
+       {
+        "id": "96:24",
+        "name": "Title width",
+        "type": "FRAME",
+        "visible": true,
+        "size": [
+         309,
+         33
+        ],
+        "layoutMode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "sizing": [
+         "HUG",
+         "HUG"
+        ],
+        "align": [
+         "MIN",
+         "MIN"
+        ],
+        "itemSpacing": 0,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "refs": {
+         "visible": "Show title#1276:3"
+        },
+        "bindings": {
+         "maxWidth": "section-header/size/title-max-width"
+        },
+        "children": [
+         {
+          "id": "96:25",
+          "name": "Title",
+          "type": "TEXT",
+          "visible": true,
+          "size": [
+           309,
+           33
+          ],
+          "refs": {
+           "characters": "Title#96:3"
+          },
+          "bindings": {
+           "fills": "section-header/color/text/primary-default",
+           "letterSpacing": "section-header/font/letter-spacing",
+           "fontSize": "section-header/font/title-size",
+           "fontStyle": "section-header/font/title-style",
+           "fontFamily": "section-header/font/family"
+          }
+         }
+        ]
+       },
+       {
+        "id": "96:26",
+        "name": "Description",
+        "type": "TEXT",
+        "visible": true,
+        "size": [
+         899,
+         38
+        ],
+        "refs": {
+         "visible": "Show description#96:6",
+         "characters": "Description#96:4"
+        },
+        "bindings": {
+         "fills": "section-header/color/text/primary-default",
+         "letterSpacing": "section-header/font/letter-spacing",
+         "fontSize": "section-header/font/body-size",
+         "fontStyle": "section-header/font/body-style",
+         "fontFamily": "section-header/font/family"
+        }
+       }
+      ]
+     },
+     {
+      "id": "1276:225",
+      "name": "Metadata",
+      "type": "FRAME",
+      "visible": true,
+      "size": [
+       294,
+       67
+      ],
+      "layoutMode": "VERTICAL",
+      "wrap": "NO_WRAP",
+      "sizing": [
+       "FIXED",
+       "HUG"
+      ],
+      "align": [
+       "MIN",
+       "MAX"
+      ],
+      "itemSpacing": 8,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "refs": {
+       "visible": "Show metadata#96:7"
+      },
+      "bindings": {
+       "itemSpacing": "section-header/spacing/metadata-gap",
+       "width": "section-header/size/metadata-width"
+      },
+      "children": [
+       {
+        "id": "96:36",
+        "name": "Updated",
+        "type": "TEXT",
+        "visible": true,
+        "size": [
+         229,
+         19
+        ],
+        "refs": {
+         "visible": "Show updated#1276:5",
+         "characters": "Updated#1276:7"
+        },
+        "bindings": {
+         "fills": "section-header/color/text/metadata-default",
+         "letterSpacing": "section-header/font/letter-spacing",
+         "fontSize": "section-header/font/body-size",
+         "fontStyle": "section-header/font/body-style",
+         "fontFamily": "section-header/font/family"
+        }
+       },
+       {
+        "id": "96:149",
+        "name": "General actions",
+        "type": "SLOT",
+        "visible": true,
+        "size": [
+         188,
+         40
+        ],
+        "layoutMode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "sizing": [
+         "HUG",
+         "HUG"
+        ],
+        "align": [
+         "MIN",
+         "MIN"
+        ],
+        "itemSpacing": 16,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "refs": {
+         "visible": "Show general actions#1276:6",
+         "slotContentId": "General actions#96:2"
+        },
+        "bindings": {
+         "itemSpacing": "section-header/spacing/section-gap"
+        },
+        "children": [
+         {
+          "id": "96:150",
+          "name": "Settings",
+          "type": "INSTANCE",
+          "visible": true,
+          "size": [
+           40,
+           40
+          ],
+          "main": [
+           "Icon Button/secondary",
+           "size=medium, selected=false, state=default",
+           false
+          ],
+          "exposed": false
+         },
+         {
+          "id": "96:197",
+          "name": "General action",
+          "type": "INSTANCE",
+          "visible": true,
+          "size": [
+           132,
+           40
+          ],
+          "main": [
+           "Button/primary",
+           "size=medium, state=default",
+           false
+          ],
+          "exposed": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "96:37",
+    "name": "Main actions",
+    "type": "FRAME",
+    "visible": true,
+    "size": [
+     1225,
+     40
+    ],
+    "layoutMode": "HORIZONTAL",
+    "wrap": "NO_WRAP",
+    "sizing": [
+     "FILL",
+     "HUG"
+    ],
+    "align": [
+     "MAX",
+     "CENTER"
+    ],
+    "itemSpacing": 16,
+    "padding": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "refs": {
+     "visible": "Show inputs#96:8"
+    },
+    "bindings": {
+     "itemSpacing": "section-header/spacing/section-gap"
+    },
+    "children": [
+     {
+      "id": "96:38",
+      "name": "Inputs",
+      "type": "SLOT",
+      "visible": true,
+      "size": [
+       1225,
+       40
+      ],
+      "layoutMode": "HORIZONTAL",
+      "wrap": "NO_WRAP",
+      "sizing": [
+       "FILL",
+       "HUG"
+      ],
+      "align": [
+       "MIN",
+       "MIN"
+      ],
+      "itemSpacing": 16,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "refs": {
+       "slotContentId": "Inputs#96:1"
+      },
+      "bindings": {
+       "itemSpacing": "section-header/spacing/section-gap"
+      },
+      "children": [
+       {
+        "id": "96:39",
+        "name": "Input 1",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         232.1999969482422,
+         40
+        ],
+        "main": [
+         "Input/empty",
+         "size=medium, status=default",
+         false
+        ],
+        "exposed": false
+       },
+       {
+        "id": "96:68",
+        "name": "Input 2",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         232.1999969482422,
+         40
+        ],
+        "main": [
+         "Input/empty",
+         "size=medium, status=default",
+         false
+        ],
+        "exposed": false
+       },
+       {
+        "id": "96:88",
+        "name": "Input 3",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         232.1999969482422,
+         40
+        ],
+        "main": [
+         "Input/empty",
+         "size=medium, status=default",
+         false
+        ],
+        "exposed": false
+       },
+       {
+        "id": "96:108",
+        "name": "Input 4",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         232.19998168945312,
+         40
+        ],
+        "main": [
+         "Input/empty",
+         "size=medium, status=default",
+         false
+        ],
+        "exposed": false
+       },
+       {
+        "id": "96:128",
+        "name": "Input 5",
+        "type": "INSTANCE",
+        "visible": true,
+        "size": [
+         232.19998168945312,
+         40
+        ],
+        "main": [
+         "Input/empty",
+         "size=medium, status=default",
+         false
+        ],
+        "exposed": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "configurations": [
+  {
+   "id": "complete",
+   "expected": 236,
+   "height": 236,
+   "pass": true
+  },
+  {
+   "id": "complete-logo",
+   "expected": 227,
+   "height": 227,
+   "pass": true
+  },
+  {
+   "id": "no-inputs",
+   "expected": 180,
+   "height": 180,
+   "pass": true
+  },
+  {
+   "id": "no-inputs-logo",
+   "expected": 171,
+   "height": 171,
+   "pass": true
+  },
+  {
+   "id": "no-breadcrumbs",
+   "expected": 180,
+   "height": 180,
+   "pass": true
+  },
+  {
+   "id": "no-breadcrumbs-logo",
+   "expected": 171,
+   "height": 171,
+   "pass": true
+  },
+  {
+   "id": "informative",
+   "expected": 180,
+   "height": 180,
+   "pass": true
+  },
+  {
+   "id": "informative-logo",
+   "expected": 171,
+   "height": 171,
+   "pass": true
+  },
+  {
+   "id": "title-status",
+   "expected": 134,
+   "height": 134,
+   "pass": true
+  },
+  {
+   "id": "title-status-logo",
+   "expected": 125,
+   "height": 125,
+   "pass": true
+  },
+  {
+   "id": "minimal",
+   "expected": 98,
+   "height": 98,
+   "pass": true
+  },
+  {
+   "id": "minimal-logo",
+   "expected": 89,
+   "height": 89,
+   "pass": true
+  }
+ ],
+ "variables": [
+  {
+   "id": "VariableID:13:316",
+   "name": "section-header/color/bg/default",
+   "scopes": [],
+   "css": "var(--section-header-color-bg-default)",
+   "alias": [
+    "neutral-subtle"
+   ]
+  },
+  {
+   "id": "VariableID:13:317",
+   "name": "section-header/color/text/primary-default",
+   "scopes": [],
+   "css": "var(--section-header-color-text-primary-default)",
+   "alias": [
+    "neutral-maximum"
+   ]
+  },
+  {
+   "id": "VariableID:13:318",
+   "name": "section-header/color/text/metadata-default",
+   "scopes": [],
+   "css": "var(--section-header-color-text-metadata-default)",
+   "alias": [
+    "neutral-medium"
+   ]
+  },
+  {
+   "id": "VariableID:13:319",
+   "name": "section-header/radius/container",
+   "scopes": [],
+   "css": "var(--section-header-radius-container)",
+   "alias": [
+    "radius-none"
+   ]
+  },
+  {
+   "id": "VariableID:13:320",
+   "name": "section-header/spacing/container-padding",
+   "scopes": [],
+   "css": "var(--section-header-spacing-container-padding)",
+   "alias": [
+    "spacing-2xl"
+   ]
+  },
+  {
+   "id": "VariableID:13:321",
+   "name": "section-header/spacing/section-gap",
+   "scopes": [],
+   "css": "var(--section-header-spacing-section-gap)",
+   "alias": [
+    "spacing-lg"
+   ]
+  },
+  {
+   "id": "VariableID:13:322",
+   "name": "section-header/spacing/heading-gap",
+   "scopes": [],
+   "css": "var(--section-header-spacing-heading-gap)",
+   "alias": [
+    "spacing-sm"
+   ]
+  },
+  {
+   "id": "VariableID:13:323",
+   "name": "section-header/spacing/content-wrap-gap",
+   "scopes": [],
+   "css": "var(--section-header-spacing-content-wrap-gap)",
+   "alias": [
+    "spacing-2xl"
+   ]
+  },
+  {
+   "id": "VariableID:13:324",
+   "name": "section-header/size/metadata-width",
+   "scopes": [],
+   "css": "var(--section-header-size-metadata-width)",
+   "alias": [
+    "size-294"
+   ]
+  },
+  {
+   "id": "VariableID:13:325",
+   "name": "section-header/size/content-min-width",
+   "scopes": [],
+   "css": "var(--section-header-size-content-min-width)",
+   "alias": [
+    "size-358"
+   ]
+  },
+  {
+   "id": "VariableID:13:326",
+   "name": "section-header/size/title-max-width",
+   "scopes": [],
+   "css": "var(--section-header-size-title-max-width)",
+   "alias": [
+    "size-554"
+   ]
+  },
+  {
+   "id": "VariableID:13:327",
+   "name": "section-header/font/family",
+   "scopes": [],
+   "css": "var(--section-header-font-family)",
+   "alias": [
+    "font-family-base"
+   ]
+  },
+  {
+   "id": "VariableID:13:328",
+   "name": "section-header/font/title-style",
+   "scopes": [],
+   "css": "var(--section-header-font-title-style)",
+   "alias": [
+    "font-weight-semibold"
+   ]
+  },
+  {
+   "id": "VariableID:13:329",
+   "name": "section-header/font/body-style",
+   "scopes": [],
+   "css": "var(--section-header-font-body-style)",
+   "alias": [
+    "font-weight-regular"
+   ]
+  },
+  {
+   "id": "VariableID:13:330",
+   "name": "section-header/font/title-size",
+   "scopes": [],
+   "css": "var(--section-header-font-title-size)",
+   "alias": [
+    "font-size-xl"
+   ]
+  },
+  {
+   "id": "VariableID:13:331",
+   "name": "section-header/font/body-size",
+   "scopes": [],
+   "css": "var(--section-header-font-body-size)",
+   "alias": [
+    "font-size-sm"
+   ]
+  },
+  {
+   "id": "VariableID:13:332",
+   "name": "section-header/font/letter-spacing",
+   "scopes": [],
+   "css": "var(--section-header-font-letter-spacing)",
+   "alias": [
+    "font-letter-spacing-normal"
+   ]
+  },
+  {
+   "id": "VariableID:1276:137",
+   "name": "section-header/spacing/container-padding-inline",
+   "scopes": [],
+   "css": "var(--section-header-spacing-container-padding-inline)",
+   "alias": [
+    "spacing-none"
+   ]
+  },
+  {
+   "id": "VariableID:1276:138",
+   "name": "section-header/spacing/metadata-gap",
+   "scopes": [],
+   "css": "var(--section-header-spacing-metadata-gap)",
+   "alias": [
+    "spacing-sm"
+   ]
+  },
+  {
+   "id": "VariableID:1276:139",
+   "name": "section-header/color/stroke/default",
+   "scopes": [],
+   "css": "var(--section-header-color-stroke-default)",
+   "alias": [
+    "neutral-muted"
+   ]
+  },
+  {
+   "id": "VariableID:1276:140",
+   "name": "section-header/border/width",
+   "scopes": [],
+   "css": "var(--section-header-border-width)",
+   "alias": [
+    "stroke-xs"
+   ]
+  }
+ ],
+ "collections": [
+  [
+   "semantic",
+   180
+  ],
+  [
+   "component",
+   1409
+  ],
+  [
+   "primitives",
+   220
+  ]
+ ],
+ "instances": [
+  {
+   "id": "I385:5953;105:1693",
+   "size": [
+    1110,
+    232
+   ]
+  },
+  {
+   "id": "299:2116",
+   "size": [
+    1110,
+    116
+   ]
+  },
+  {
+   "id": "290:11115",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "105:426",
+   "size": [
+    1272,
+    236
+   ]
+  },
+  {
+   "id": "105:994",
+   "size": [
+    1110,
+    236
+   ]
+  },
+  {
+   "id": "I385:6487;105:1693",
+   "size": [
+    1110,
+    232
+   ]
+  },
+  {
+   "id": "I430:5222;299:1328",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "283:9814",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "105:1693",
+   "size": [
+    1110,
+    236
+   ]
+  },
+  {
+   "id": "283:10153",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "290:11670",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "I347:2597;105:1344",
+   "size": [
+    1272,
+    161
+   ]
+  },
+  {
+   "id": "283:9476",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "I458:7455;453:5311",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "290:10551",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "299:1328",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "453:5311",
+   "size": [
+    1272,
+    116
+   ]
+  },
+  {
+   "id": "I385:6238;105:1344",
+   "size": [
+    1272,
+    232
+   ]
+  },
+  {
+   "id": "I385:5170;105:1344",
+   "size": [
+    1272,
+    232
+   ]
+  },
+  {
+   "id": "I385:5419;105:1693",
+   "size": [
+    1110,
+    232
+   ]
+  },
+  {
+   "id": "453:5435",
+   "size": [
+    1110,
+    116
+   ]
+  },
+  {
+   "id": "I385:5704;105:1344",
+   "size": [
+    1272,
+    232
+   ]
+  },
+  {
+   "id": "105:1344",
+   "size": [
+    1272,
+    236
+   ]
+  }
+ ],
+ "slotTests": {
+  "method": "Instancia temporal vinculada a 96:5, retirada al terminar",
+  "Status": {
+   "counts": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "reorder": true,
+   "reset": true
+  },
+  "General actions": {
+   "counts": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "reorder": true,
+   "reset": true
+  },
+  "Inputs": {
+   "counts": [
+    5,
+    6,
+    1,
+    0
+   ],
+   "reorder": true,
+   "reset": true
+  },
+  "emptyKeepsRowHeight": true
+ },
+ "narrow": {
+  "width": 640,
+  "height": 368,
+  "heading": 640,
+  "note": "Metadata baja de fila; en Figma queda alineada al inicio de la fila."
+ },
+ "modes": {
+  "container-padding": [
+   32,
+   32,
+   32,
+   32
+  ],
+  "container-padding-inline": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "metadata-gap": [
+   8,
+   8,
+   8,
+   8
+  ],
+  "radius": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "border-width": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "stroke": [
+   "#E2E8F0",
+   "#E2E8F0",
+   "#E2E8F0",
+   "#E2E8F0"
+  ]
+ },
+ "migration": {
+  "appShell": [
+   "105:426",
+   "105:994",
+   "105:1344",
+   "105:1693",
+   "299:1328",
+   "299:2116",
+   "453:5311",
+   "453:5435"
+  ],
+  "playground": [
+   "283:9476",
+   "283:9814",
+   "283:10153",
+   "290:10551",
+   "290:11115",
+   "290:11670"
+  ],
+  "removed": [
+   "287:151",
+   "287:461"
+  ]
+ },
+ "supersededGeometry": {
+  "on": "2026-12-22",
+  "reason": "SH-SPACE-01: padding superior 0",
+  "see": "implementations/figma/control-sizing-default-2026-12-22/readback.json"
+ }
+}

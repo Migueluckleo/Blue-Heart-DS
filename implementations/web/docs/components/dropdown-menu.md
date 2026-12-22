@@ -6,7 +6,7 @@ Familia `DROPDOWN-MENU-001` · API local 0.1.0 · categoría formularios.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md#guía-semántica-normativa).
 
 ### Propósito y alcance del valor
 
@@ -16,11 +16,11 @@ Fuente: [guía del contrato](../../../../specs/components/dropdown-menu.contextu
 
 ### Anatomía, tamaño y Slot
 
-El disparador usa superficie Input fuera del menú y conserva etiqueta y valor. DropdownField coordina disparador y popup; DropdownMenu ofrece la superficie, búsqueda opcional y lista. [Dropdown item](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md) representa valores y separadores.
+El disparador usa superficie Input fuera del menú y conserva etiqueta y valor. DropdownField coordina disparador y popup; DropdownMenu ofrece la superficie, búsqueda opcional y lista. [Dropdown item](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md) representa valores y separadores.
 
 **DROPDOWN-SLOT-01.** Options es Slot vertical con al menos un hijo, sin máximo declarado, con preferencia exclusiva por Dropdown item y ajuste al ancho al insertar. Cinco opciones medium son contenido inicial, no un límite. Header y Divider no eligen. Mantén tamaño común entre opciones y controla una selección como máximo.
 
-**DROPDOWN-SIZE-01.** Usa Small para contexto local denso cuando los objetivos sigan siendo distinguibles; Medium como punto de partida contextual de escritorio normal y Large para un contexto más focalizado o de activación más cómoda. Conserva coherencia del grupo. No uses otro tamaño para expresar prioridad. DropdownField y DropdownMenu conservan default Medium; la recomendación contextual no cambia el default Large de Input o de DropdownItem.
+**DROPDOWN-SIZE-01.** Usa Small para contexto local denso cuando los objetivos sigan siendo distinguibles; Medium, tamaño predeterminado, para escritorio normal y Large para un contexto más focalizado o de activación más cómoda. Conserva coherencia del grupo. No uses otro tamaño para expresar prioridad. DropdownField, DropdownMenu, DropdownItem e Input comparten el default Medium.
 
 **DROPDOWN-LAYOUT-01.** Popup y disparador comparten ancho, con separación de 4 px. El alto máximo del menú es 320 px; el anfitrión puede limitarlo más. No fijes la altura del ejemplo de 210 px para cualquier cantidad. Search permanece visible y solo Options se desplaza. Show scrollbar representa desbordamiento nativo de diseño; el navegador controla el desplazamiento web. El auxiliar privado no es un control consumible independiente.
 
@@ -197,11 +197,12 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 - [dropdown-menu.contract.v1.0.0.md](../../../../specs/components/dropdown-menu.contract.v1.0.0.md) · SHA-256 `829e36cc2dd2c048bb3d7289b9d2243675d3618de25a3867e240754978caac58`.
 - [dropdown-menu.search.amendment.v1.0.0.md](../../../../specs/components/dropdown-menu.search.amendment.v1.0.0.md) · SHA-256 `05626f0a0405980ad278808565061f3ac8040edcf54b5dd33d328957898c2ae5`.
-- [dropdown-menu.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) · SHA-256 `4cda4e7343e10db727a9b85c2bda681895a9e58a651a33414e3e86e1137bf2af`.
-- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [dropdown-menu.contextual-usage.amendment.v1.0.2.md](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md) · SHA-256 `08938c0c628ee0a2e94ec4109de2843c16c608e616ffb10828abb5fdb131d108`.
+- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `d47ed9eb4a20ae162bd2d327ca4890f3ff8a1fc3d6ffa03194bf9367f66744ce`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b7fdfdfacfff174dfb024e9bd397300aa5f48ea7fcae35977f05f3bc68b36788`.
 - [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
-- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `7046096b361910dc684abff60a20f3b7f823a86210957bc981be2c1d92016816`.
+- [desktop-control-sizing.amendment.v2.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · SHA-256 `4dbfcebf2b244558135330e934e7604fd13e9f5754e6c7b4ec9648da380835ce`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

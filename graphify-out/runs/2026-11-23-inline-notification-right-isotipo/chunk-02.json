@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "sources_assets_inline_notification_isotipo_xml_en_linea_isotipo",
+      "label": "Isotipo oficial XML en línea",
+      "file_type": "image",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "visual_description": "Documento azul con esquina plegada, banda cian con XML blanco y medallón circular cian/azul con una X clara superpuesta en la parte inferior derecha.",
+      "sha256": "971d85248af1ca6f57d1e3fe9ed0d90a156bbbd45646cc6113d2b51d2e7a0621",
+      "evidence": "Inspección visual de rasterización Quick Look del SVG original."
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_xml_en_linea_documento_xml",
+      "label": "Documento y banda XML del Isotipo",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg/path[1:5]",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "visual_description": "Silueta de documento con esquina superior derecha doblada y gradientes azules; banda horizontal cian con las letras XML en claro."
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_xml_en_linea_medallon_x",
+      "label": "Medallón circular X del Isotipo",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg/path[6:9]",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "visual_description": "Medallón circular azul y cian, delante del documento y desplazado a la derecha, con una X clara."
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_xml_en_linea_geometria_nativa",
+      "label": "Geometría nativa apaisada de 156 × 115",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg@width,height,viewBox",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "intrinsic_width": 156,
+      "intrinsic_height": 115,
+      "view_box": "0 0 156 115",
+      "aspect_ratio": 1.3565217391304347,
+      "rationale": "La relación 156/115 permite un ajuste uniforme dentro del límite 32 × 32 del anfitrión sin convertir el arte en un cuadrado ni deformarlo.",
+      "uniform_fit_32": {
+        "width": 32,
+        "height": 23.58974358974359
+      },
+      "normative_evidence": "specs/components/inline-notification.layout-isotipo.amendment.v1.0.0.md#Indicador e Isotipo"
+    },
+    {
+      "id": "sources_assets_inline_notification_isotipo_xml_en_linea_procedencia",
+      "label": "XML en línea procede del Isotipo oficial Logos 171:1459",
+      "file_type": "concept",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg IDs *_171_1459",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "figma_node_id": "171:1459",
+      "manifest_ref": "specs/data/inline-notification.indicator.assets.v1.0.0.json",
+      "format": "isotipo",
+      "rationale": "El manifiesto de assets vincula este SVG y su SHA-256 con el maestro oficial; esa procedencia identifica el recurso de muestra embebido en Inline Notification."
+    }
+  ],
+  "edges": [
+    {
+      "source": "sources_assets_inline_notification_isotipo_xml_en_linea_isotipo",
+      "target": "sources_assets_inline_notification_isotipo_xml_en_linea_documento_xml",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "Inspección visual; svg/path[1:5]",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_xml_en_linea_isotipo",
+      "target": "sources_assets_inline_notification_isotipo_xml_en_linea_medallon_x",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "Inspección visual; svg/path[6:9]",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_xml_en_linea_isotipo",
+      "target": "sources_assets_inline_notification_isotipo_xml_en_linea_geometria_nativa",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg@width,height,viewBox",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_xml_en_linea_isotipo",
+      "target": "sources_assets_inline_notification_isotipo_xml_en_linea_procedencia",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "svg IDs y manifiesto de procedencia",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_assets_inline_notification_isotipo_xml_en_linea_procedencia",
+      "target": "specs_data_logos_v1_0_0_artifact_json",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/sources/assets/inline-notification/isotipo-xml-en-linea.svg",
+      "source_location": "Procedencia verificada en specs/data/inline-notification.indicator.assets.v1.0.0.json; catálogo Logos canónico",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": null,
+  "output_tokens": null,
+  "usage": "UNAVAILABLE",
+  "visual_inspection": {
+    "method": "Quick Look rasterization and view_image",
+    "preview": "/tmp/bh-xml-isotipo-preview/isotipo-xml-en-linea.svg.png"
+  },
+  "chunk": 2,
+  "total_chunks": 3
+}

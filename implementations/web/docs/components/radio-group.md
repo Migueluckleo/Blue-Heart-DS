@@ -137,7 +137,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [radio-group.contract.v1.0.0.md](../../../../specs/components/radio-group.contract.v1.0.0.md) · SHA-256 `640f7616ccc82c29e5c134fa887d97cfeb65235af0448f1cdcfa8e93988850cb`.
 - [radio-group.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/radio-group.contextual-usage.amendment.v1.0.1.md) · SHA-256 `470057146c8d96e0fba3787a8754dbbd1d625929f31fd8dd071bff7e03d13c86`.
 - [selection-controls.decisions.amendment.v1.0.0.md](../../../../specs/patterns/selection-controls.decisions.amendment.v1.0.0.md) · SHA-256 `0c46c291e023e88dc791d1d828748e03477d32f345096a3e08e3f00b4e22b23c`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b7fdfdfacfff174dfb024e9bd397300aa5f48ea7fcae35977f05f3bc68b36788`.
 - [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.

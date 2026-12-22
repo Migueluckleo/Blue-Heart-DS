@@ -118,7 +118,7 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 - [tab.contract.v1.0.0.md](../../../../specs/components/tab.contract.v1.0.0.md) · SHA-256 `040d848dfd98d26731f00cad747680b67ea36457b8e1a74e3031314f481ab804`.
 - [tab.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/tab.contextual-usage.amendment.v1.0.0.md) · SHA-256 `3f45c47b37b01417f750f3bb758c6254abb0680c553e15887e120f8242cc8a77`.
 - [tabs.local-navigation.amendment.v1.0.0.md](../../../../specs/patterns/tabs.local-navigation.amendment.v1.0.0.md) · SHA-256 `46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9`.
-- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `467f7395b693f09b9afc4d4f26acb7f0a086de04b5496bc7647be75c7d4e39e6`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

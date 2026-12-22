@@ -67,7 +67,7 @@ function Glyph({icon, spec}: {icon: ButtonIcon; spec?: Recipe['icons'][number]})
 }
 
 export function Button(props: ButtonProps) {
-  const {variant = 'primary', surface = 'default', size = 'large', label = 'Button', loadingLabel = 'Cargando…',
+  const {variant = 'primary', surface = 'default', size = 'medium', label = 'Button', loadingLabel = 'Cargando…',
     loading = false, disabled = false, showLeftIcon = false, showRightIcon = false,
     leftIcon = defaultIcon, rightIcon = defaultIcon, describedBy, id, className, previewState} = props;
   const [hover, setHover] = useState(false);

@@ -9,6 +9,8 @@ import time
 from document_metadata import normalize_document
 
 SCHEMA = 1
+# DEC-CONSUMPTION-DOCUMENT-LIMIT-001: cubre la familia mayor (70 documentos); max_bytes acota el volumen.
+DEFAULT_MAX_DOCUMENTS = 96
 INTENTS = {'component', 'dependencies', 'evidence', 'tokens', 'variants', 'states'}
 PUBLIC_ROOTS = ('specs/', 'drafts/contracts/', 'sources/inventories/')
 HEX = re.compile(r'[a-f0-9]{64}\Z')
@@ -177,7 +179,7 @@ class Reader:
                 raise ValueError('INVALID_QUERY')
             if set(request) - {'schema_version','component','intent','token','max_documents','max_bytes'}:
                 raise ValueError('INVALID_QUERY')
-            limit = request.get('max_documents', 32)
+            limit = request.get('max_documents', DEFAULT_MAX_DOCUMENTS)
             byte_limit = request.get('max_bytes', 2000000)
             if type(limit) is not int or not 1 <= limit <= 128 or type(byte_limit) is not int or not 1 <= byte_limit <= 2000000:
                 raise ValueError('INVALID_QUERY')
@@ -298,7 +300,7 @@ def main():
     parser.add_argument('--component', required=True)
     parser.add_argument('--token')
     parser.add_argument('--intent', choices=sorted(INTENTS), default='component')
-    parser.add_argument('--max-documents', type=int, default=32)
+    parser.add_argument('--max-documents', type=int, default=DEFAULT_MAX_DOCUMENTS)
     parser.add_argument('--max-bytes', type=int, default=2000000)
     args = parser.parse_args()
     try:

@@ -51,7 +51,7 @@ Verificar los dos estados y la geometría de referencia, Description, vínculos 
 
 ## Guía semántica normativa
 
-Usa Standby para ofrecer un comienzo y Started para mostrar los mensajes de la conversación. Usa Composer para la entrada y el Slot Messages para mensajes en orden cronológico. [Conversation Composer](conversation-composer.contract.v1.0.0.md) · [Conversation Response](conversation-response.contract.v1.0.0.md) · [User message](user-message.contract.v1.0.0.md)
+Usa Standby para ofrecer un comienzo y Started para mostrar los mensajes de la conversación. Usa Composer para la entrada y el Slot Messages para mensajes en orden cronológico. [Conversation Composer](conversation-composer.contract.v1.0.0.md) · [Conversation Response](conversation-response.contract.v1.0.0.md) · [User message](user-message.contract.v1.0.2.md)
 
 | Situación | Haz | Evita |
 |---|---|---|

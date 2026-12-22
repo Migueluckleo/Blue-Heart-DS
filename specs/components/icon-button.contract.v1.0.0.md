@@ -20,7 +20,7 @@ dependencies: [FOUNDATIONS-BLUEHEART-VARIABLES-001, DOT-001]
 
 El [contrato fuente](../../sources/figma-snapshots/root-families-2026-11-11/icon-button.1.0.0.md.txt) y el [JSON delegado](../data/icon-button.v1.0.0.json) fijan las 90 variantes base. La [enmienda Ghost Inverse](icon-button.ghost-inverse.amendment.v1.0.0.md) agrega 30 variantes en el set Ghost, para un total de 120. Primary y danger no exponen selected. Secondary y ghost exponen selected. Los cuatro sets reutilizan Bell Outline/Light por defecto, el swap oficial y Dot anidado por tamaño. P-SLOTS NOT_APPLICABLE por composición fija y un swap.
 
-La [guía contextual aprobada](icon-button.contextual-usage.amendment.v1.0.0.md) y los [patrones de señales y acciones](../patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) amplían la elección y composición sin cambiar los datos o la API.
+La [guía contextual v1.0.1](icon-button.contextual-usage.amendment.v1.0.1.md) y los [patrones de señales y acciones](../patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) amplían la elección y composición sin cambiar los datos o la API.
 
 ## Guía semántica normativa
 

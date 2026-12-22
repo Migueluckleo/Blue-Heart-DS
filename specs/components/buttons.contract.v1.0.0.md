@@ -24,7 +24,7 @@ dependencies: ['FOUNDATIONS-BLUEHEART-VARIABLES-001', 'LOADER-001']
 
 # Buttons · BUTTON-001
 
-Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-11/manifest.json) y recetario delegado de [bindings, geometría y reacciones](../data/buttons.v1.0.0.json). La implementación usa el mapa verificado de [variables del maestro](../foundations/blueheart-variables.contract.v0.1.2.md). La captura registra versiones de origen y hashes. Construcción en la página Buttons, reservada a los principales y sus variantes. P-SLOTS: `NOT_APPLICABLE` por composición acotada.
+Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-11/manifest.json) y recetario delegado de [bindings, geometría y reacciones](../data/buttons.v1.0.0.json). La implementación usa el mapa verificado de [variables del maestro](../foundations/blueheart-variables.contract.v0.1.3.md). La captura registra versiones de origen y hashes. Construcción en la página Buttons, reservada a los principales y sus variantes. P-SLOTS: `NOT_APPLICABLE` por composición acotada.
 
 ## Cobertura y comportamiento
 
@@ -33,7 +33,7 @@ Ingesta del [Figma raíz](../../sources/figma-snapshots/buttons-loader-2026-11-1
 - Web usa botón nativo para acciones y enlace con href para navegación. La carga bloquea activaciones y anuncia `aria-busy`; la caja reserva el ancho normal durante la operación. Disabled bloquea la acción. El anfitrión explica el motivo, conecta la acción, gestiona confirmaciones y aporta el contexto de error. El ejemplo usa estado local.
 - El foco es visible en teclado y se conserva durante la interacción aplicable. Las alturas fuente se conservan. Una pantalla puede necesitar ampliar su área táctil según contexto. La geometría fuente no acredita conformidad WCAG.
 
-La [guía contextual aprobada v1.0.3](buttons.contextual-usage.amendment.v1.0.3.md) y los [patrones de acciones v1.0.1](../patterns/buttons.actions.amendment.v1.0.1.md) gobiernan intención, superficie, tamaños, iconos y teclado, incluida Text Inverse.
+La [guía contextual v1.0.4](buttons.contextual-usage.amendment.v1.0.4.md) y los [patrones de acciones v1.0.1](../patterns/buttons.actions.amendment.v1.0.1.md) gobiernan intención, superficie, tamaños, iconos y teclado, incluida Text Inverse.
 
 ## Guía semántica normativa
 

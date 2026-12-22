@@ -24,6 +24,8 @@ El ancho de referencia es 602, con mínimo 320 y altura adaptable. Description c
 
 ## Guía semántica normativa
 
+La [guía contextual aprobada](inline-notification.contextual-usage.amendment.v1.0.0.md) y los [patrones de feedback](../patterns/feedback.contextual-temporary.amendment.v1.0.0.md) amplían elección, contenido, controles y composición; conservan la receta técnica, datos, tokens y API vigentes.
+
 Usa Inline Notification junto al contenido afectado. Carbon sitúa el mensaje cerca de su contexto. W3C WAI reserva el anuncio de alerta para mensajes importantes que requieren atención oportuna. BlueHeart usa status para neutral, info y success, y alert para warning y error. [Carbon Notification](https://www.carbondesignsystem.com/building-blocks/core/components/notification/guidelines) · [W3C WAI Alert](https://www.w3.org/WAI/ARIA/apg/patterns/alert/)
 
 | Situación | Haz | Evita |

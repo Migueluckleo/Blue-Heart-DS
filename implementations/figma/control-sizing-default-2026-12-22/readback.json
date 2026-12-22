@@ -1,0 +1,2127 @@
+{
+ "status": "PASS",
+ "contracts": [
+  "specs/patterns/desktop-control-sizing.amendment.v2.0.0.md",
+  "specs/components/section-header.contract.v2.0.0.md"
+ ],
+ "fileKey": "yZsIpXywybsPDytjolwcP4",
+ "inspectedOn": "2026-12-22",
+ "restoreVersionId": "2435911223296113586",
+ "sets": [
+  {
+   "id": "23:835",
+   "name": "Button/primary",
+   "key": "f5675cd371151bf4a64fbfbb9e8ec1958dddea22",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "23:730",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "23:724",
+     "size=large, state=default",
+     184,
+     24
+    ],
+    [
+     "23:730",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "23:736",
+     "size=small, state=default",
+     344,
+     24
+    ],
+    [
+     "23:742",
+     "size=large, state=hover",
+     184,
+     100
+    ],
+    [
+     "23:748",
+     "size=medium, state=hover",
+     24,
+     100
+    ],
+    [
+     "23:754",
+     "size=small, state=hover",
+     344,
+     100
+    ],
+    [
+     "23:760",
+     "size=large, state=pressed",
+     184,
+     176
+    ],
+    [
+     "23:766",
+     "size=medium, state=pressed",
+     24,
+     176
+    ],
+    [
+     "23:772",
+     "size=small, state=pressed",
+     344,
+     176
+    ],
+    [
+     "23:778",
+     "size=large, state=focus",
+     184,
+     252
+    ],
+    [
+     "23:785",
+     "size=medium, state=focus",
+     24,
+     252
+    ],
+    [
+     "23:792",
+     "size=small, state=focus",
+     344,
+     252
+    ],
+    [
+     "23:799",
+     "size=large, state=loading",
+     184,
+     328
+    ],
+    [
+     "23:805",
+     "size=medium, state=loading",
+     24,
+     328
+    ],
+    [
+     "23:811",
+     "size=small, state=loading",
+     344,
+     328
+    ],
+    [
+     "23:817",
+     "size=large, state=disabled",
+     184,
+     404
+    ],
+    [
+     "23:823",
+     "size=medium, state=disabled",
+     24,
+     404
+    ],
+    [
+     "23:829",
+     "size=small, state=disabled",
+     344,
+     404
+    ]
+   ],
+   "description": "BUTTON-001 · Uso contextual v1.0.4. Tamaño predeterminado: medium, 40 px. Acción principal de la vista o diálogo, como Guardar cambios; evita otro Primary que compita. Elige small/medium/large por densidad y precisión, manteniendo tamaño en el grupo. Label anticipa el resultado; icono izquierdo reconoce operación y derecho anticipa dirección. Focus aparece al navegar con Tab y Shift+Tab, no por hover ni clic. Loading comunica Guardando… y bloquea duplicados. Patrones: formulario, pasos, barra, fila y confirmación destructiva."
+  },
+  {
+   "id": "23:952",
+   "name": "Button/secondary",
+   "key": "f794f47e1cbb6dcc5e08135b1616ca1afa69cb2c",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "23:847",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "23:841",
+     "size=large, state=default",
+     184,
+     24
+    ],
+    [
+     "23:847",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "23:853",
+     "size=small, state=default",
+     344,
+     24
+    ],
+    [
+     "23:859",
+     "size=large, state=hover",
+     184,
+     100
+    ],
+    [
+     "23:865",
+     "size=medium, state=hover",
+     24,
+     100
+    ],
+    [
+     "23:871",
+     "size=small, state=hover",
+     344,
+     100
+    ],
+    [
+     "23:877",
+     "size=large, state=pressed",
+     184,
+     176
+    ],
+    [
+     "23:883",
+     "size=medium, state=pressed",
+     24,
+     176
+    ],
+    [
+     "23:889",
+     "size=small, state=pressed",
+     344,
+     176
+    ],
+    [
+     "23:895",
+     "size=large, state=focus",
+     184,
+     252
+    ],
+    [
+     "23:902",
+     "size=medium, state=focus",
+     24,
+     252
+    ],
+    [
+     "23:909",
+     "size=small, state=focus",
+     344,
+     252
+    ],
+    [
+     "23:916",
+     "size=large, state=loading",
+     184,
+     328
+    ],
+    [
+     "23:922",
+     "size=medium, state=loading",
+     24,
+     328
+    ],
+    [
+     "23:928",
+     "size=small, state=loading",
+     344,
+     328
+    ],
+    [
+     "23:934",
+     "size=large, state=disabled",
+     184,
+     404
+    ],
+    [
+     "23:940",
+     "size=medium, state=disabled",
+     24,
+     404
+    ],
+    [
+     "23:946",
+     "size=small, state=disabled",
+     344,
+     404
+    ]
+   ],
+   "description": "BUTTON-001 · Uso contextual v1.0.4. Tamaño predeterminado: medium, 40 px. Alternativa visible a la principal, como Cancelar o Volver a edición. Conserva tamaño del grupo y texto específico. Usa iconos solo si aclaran operación o dirección. Focus identifica navegación con teclado, Tab y Shift+Tab; no hover ni clic. Durante Loading bloquea otra activación."
+  },
+  {
+   "id": "23:1070",
+   "name": "Button/text",
+   "key": "155b0600b88490f9a7cb99304ac0384db1a2d88d",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "23:965",
+    "size=medium, state=default, surface=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "23:959",
+     "size=large, state=default, surface=default",
+     184,
+     24
+    ],
+    [
+     "23:965",
+     "size=medium, state=default, surface=default",
+     24,
+     24
+    ],
+    [
+     "23:971",
+     "size=small, state=default, surface=default",
+     344,
+     24
+    ],
+    [
+     "23:977",
+     "size=large, state=hover, surface=default",
+     184,
+     100
+    ],
+    [
+     "23:983",
+     "size=medium, state=hover, surface=default",
+     24,
+     100
+    ],
+    [
+     "23:989",
+     "size=small, state=hover, surface=default",
+     344,
+     100
+    ],
+    [
+     "23:995",
+     "size=large, state=pressed, surface=default",
+     184,
+     176
+    ],
+    [
+     "23:1001",
+     "size=medium, state=pressed, surface=default",
+     24,
+     176
+    ],
+    [
+     "23:1007",
+     "size=small, state=pressed, surface=default",
+     344,
+     176
+    ],
+    [
+     "23:1013",
+     "size=large, state=focus, surface=default",
+     184,
+     252
+    ],
+    [
+     "23:1020",
+     "size=medium, state=focus, surface=default",
+     24,
+     252
+    ],
+    [
+     "23:1027",
+     "size=small, state=focus, surface=default",
+     344,
+     252
+    ],
+    [
+     "23:1034",
+     "size=large, state=loading, surface=default",
+     184,
+     328
+    ],
+    [
+     "23:1040",
+     "size=medium, state=loading, surface=default",
+     24,
+     328
+    ],
+    [
+     "23:1046",
+     "size=small, state=loading, surface=default",
+     344,
+     328
+    ],
+    [
+     "23:1052",
+     "size=large, state=disabled, surface=default",
+     184,
+     404
+    ],
+    [
+     "23:1058",
+     "size=medium, state=disabled, surface=default",
+     24,
+     404
+    ],
+    [
+     "23:1064",
+     "size=small, state=disabled, surface=default",
+     344,
+     404
+    ],
+    [
+     "1040:86",
+     "size=large, state=default, surface=inverse",
+     184,
+     524
+    ],
+    [
+     "1040:90",
+     "size=medium, state=default, surface=inverse",
+     24,
+     524
+    ],
+    [
+     "1040:94",
+     "size=small, state=default, surface=inverse",
+     344,
+     524
+    ],
+    [
+     "1040:98",
+     "size=large, state=hover, surface=inverse",
+     184,
+     600
+    ],
+    [
+     "1040:102",
+     "size=medium, state=hover, surface=inverse",
+     24,
+     600
+    ],
+    [
+     "1040:106",
+     "size=small, state=hover, surface=inverse",
+     344,
+     600
+    ],
+    [
+     "1040:110",
+     "size=large, state=pressed, surface=inverse",
+     184,
+     676
+    ],
+    [
+     "1040:114",
+     "size=medium, state=pressed, surface=inverse",
+     24,
+     676
+    ],
+    [
+     "1040:118",
+     "size=small, state=pressed, surface=inverse",
+     344,
+     676
+    ],
+    [
+     "1040:122",
+     "size=large, state=focus, surface=inverse",
+     184,
+     752
+    ],
+    [
+     "1040:127",
+     "size=medium, state=focus, surface=inverse",
+     24,
+     752
+    ],
+    [
+     "1040:132",
+     "size=small, state=focus, surface=inverse",
+     344,
+     752
+    ],
+    [
+     "1040:137",
+     "size=large, state=loading, surface=inverse",
+     184,
+     828
+    ],
+    [
+     "1040:140",
+     "size=medium, state=loading, surface=inverse",
+     24,
+     828
+    ],
+    [
+     "1040:143",
+     "size=small, state=loading, surface=inverse",
+     344,
+     828
+    ],
+    [
+     "1040:146",
+     "size=large, state=disabled, surface=inverse",
+     184,
+     904
+    ],
+    [
+     "1040:150",
+     "size=medium, state=disabled, surface=inverse",
+     24,
+     904
+    ],
+    [
+     "1040:154",
+     "size=small, state=disabled, surface=inverse",
+     344,
+     904
+    ]
+   ],
+   "description": "BUTTON-001 · Uso contextual v1.0.4. Tamaño predeterminado: medium, 40 px. Acción local terciaria, como Restaurar filtros. Elige Primary si completa la tarea y Link si navega. Small sirve a acciones locales densas cuando el contexto permite distinguirlas. Conserva Label y Focus de teclado; no uses Focus como selección ni como hover. Text default sobre claro e inverse sobre oscuro, por fondo inmediato; conserva estados, iconos y Loader on-color."
+  },
+  {
+   "id": "23:1185",
+   "name": "Button/link",
+   "key": "75030ff3ce7f377792b23ce3a744e1c26b5431bc",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "23:1080",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "23:1074",
+     "size=large, state=default",
+     184,
+     24
+    ],
+    [
+     "23:1080",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "23:1086",
+     "size=small, state=default",
+     344,
+     24
+    ],
+    [
+     "23:1092",
+     "size=large, state=hover",
+     184,
+     100
+    ],
+    [
+     "23:1098",
+     "size=medium, state=hover",
+     24,
+     100
+    ],
+    [
+     "23:1104",
+     "size=small, state=hover",
+     344,
+     100
+    ],
+    [
+     "23:1110",
+     "size=large, state=pressed",
+     184,
+     176
+    ],
+    [
+     "23:1116",
+     "size=medium, state=pressed",
+     24,
+     176
+    ],
+    [
+     "23:1122",
+     "size=small, state=pressed",
+     344,
+     176
+    ],
+    [
+     "23:1128",
+     "size=large, state=focus",
+     184,
+     252
+    ],
+    [
+     "23:1135",
+     "size=medium, state=focus",
+     24,
+     252
+    ],
+    [
+     "23:1142",
+     "size=small, state=focus",
+     344,
+     252
+    ],
+    [
+     "23:1149",
+     "size=large, state=loading",
+     184,
+     328
+    ],
+    [
+     "23:1155",
+     "size=medium, state=loading",
+     24,
+     328
+    ],
+    [
+     "23:1161",
+     "size=small, state=loading",
+     344,
+     328
+    ],
+    [
+     "23:1167",
+     "size=large, state=disabled",
+     184,
+     404
+    ],
+    [
+     "23:1173",
+     "size=medium, state=disabled",
+     24,
+     404
+    ],
+    [
+     "23:1179",
+     "size=small, state=disabled",
+     344,
+     404
+    ]
+   ],
+   "description": "BUTTON-001 · Uso contextual v1.0.4. Tamaño predeterminado: medium, 40 px. Navega a un destino con href, como Ver historial; no guarda, aprueba ni elimina. La marca externa a la derecha solo corresponde a un cambio de contexto real. Conserva nombre y Focus al navegar con Tab/Shift+Tab; no por hover ni clic. Loading y Disabled bloquean el destino."
+  },
+  {
+   "id": "23:1306",
+   "name": "Button/danger",
+   "key": "b8fb6c1ae1d9ee300c62647b3ee4bf68a37ca26d",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "23:1201",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "23:1195",
+     "size=large, state=default",
+     184,
+     24
+    ],
+    [
+     "23:1201",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "23:1207",
+     "size=small, state=default",
+     344,
+     24
+    ],
+    [
+     "23:1213",
+     "size=large, state=hover",
+     184,
+     100
+    ],
+    [
+     "23:1219",
+     "size=medium, state=hover",
+     24,
+     100
+    ],
+    [
+     "23:1225",
+     "size=small, state=hover",
+     344,
+     100
+    ],
+    [
+     "23:1231",
+     "size=large, state=pressed",
+     184,
+     176
+    ],
+    [
+     "23:1237",
+     "size=medium, state=pressed",
+     24,
+     176
+    ],
+    [
+     "23:1243",
+     "size=small, state=pressed",
+     344,
+     176
+    ],
+    [
+     "23:1249",
+     "size=large, state=focus",
+     184,
+     252
+    ],
+    [
+     "23:1256",
+     "size=medium, state=focus",
+     24,
+     252
+    ],
+    [
+     "23:1263",
+     "size=small, state=focus",
+     344,
+     252
+    ],
+    [
+     "23:1270",
+     "size=large, state=loading",
+     184,
+     328
+    ],
+    [
+     "23:1276",
+     "size=medium, state=loading",
+     24,
+     328
+    ],
+    [
+     "23:1282",
+     "size=small, state=loading",
+     344,
+     328
+    ],
+    [
+     "23:1288",
+     "size=large, state=disabled",
+     184,
+     404
+    ],
+    [
+     "23:1294",
+     "size=medium, state=disabled",
+     24,
+     404
+    ],
+    [
+     "23:1300",
+     "size=small, state=disabled",
+     344,
+     404
+    ]
+   ],
+   "description": "BUTTON-001 · Uso contextual v1.0.4. Tamaño predeterminado: medium, 40 px. Acción destructiva, como Eliminar borrador. El anfitrión identifica objeto y consecuencia, confirma y aporta una alternativa conservadora. No uses rojo como acento cotidiano. Conserva tamaño del grupo, Label específico y Focus de teclado. Loading bloquea duplicados; el anfitrión comunica resultado o error."
+  },
+  {
+   "id": "59:78",
+   "name": "Icon Button/ghost",
+   "key": "55a3e355c04dccd3071ff230fa0ba7d7d9ef0055",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "59:72",
+    "size=medium, selected=false, state=default, surface=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "59:3",
+     "size=large, selected=false, state=default, surface=default",
+     124,
+     24
+    ],
+    [
+     "59:47",
+     "size=large, selected=false, state=hover, surface=default",
+     124,
+     112
+    ],
+    [
+     "59:53",
+     "size=large, selected=false, state=pressed, surface=default",
+     124,
+     200
+    ],
+    [
+     "59:59",
+     "size=large, selected=false, state=focus, surface=default",
+     124,
+     288
+    ],
+    [
+     "59:66",
+     "size=large, selected=false, state=disabled, surface=default",
+     124,
+     376
+    ],
+    [
+     "59:72",
+     "size=medium, selected=false, state=default, surface=default",
+     24,
+     24
+    ],
+    [
+     "59:154",
+     "size=small, selected=false, state=default, surface=default",
+     224,
+     24
+    ],
+    [
+     "59:159",
+     "size=medium, selected=false, state=hover, surface=default",
+     24,
+     112
+    ],
+    [
+     "59:165",
+     "size=small, selected=false, state=hover, surface=default",
+     224,
+     112
+    ],
+    [
+     "59:170",
+     "size=medium, selected=false, state=pressed, surface=default",
+     24,
+     200
+    ],
+    [
+     "59:176",
+     "size=small, selected=false, state=pressed, surface=default",
+     224,
+     200
+    ],
+    [
+     "59:181",
+     "size=medium, selected=false, state=focus, surface=default",
+     24,
+     288
+    ],
+    [
+     "59:188",
+     "size=small, selected=false, state=focus, surface=default",
+     224,
+     288
+    ],
+    [
+     "59:194",
+     "size=medium, selected=false, state=disabled, surface=default",
+     24,
+     376
+    ],
+    [
+     "59:200",
+     "size=small, selected=false, state=disabled, surface=default",
+     224,
+     376
+    ],
+    [
+     "59:205",
+     "size=large, selected=true, state=default, surface=default",
+     124,
+     464
+    ],
+    [
+     "59:211",
+     "size=medium, selected=true, state=default, surface=default",
+     24,
+     464
+    ],
+    [
+     "59:217",
+     "size=small, selected=true, state=default, surface=default",
+     224,
+     464
+    ],
+    [
+     "59:222",
+     "size=large, selected=true, state=hover, surface=default",
+     124,
+     552
+    ],
+    [
+     "59:228",
+     "size=medium, selected=true, state=hover, surface=default",
+     24,
+     552
+    ],
+    [
+     "59:234",
+     "size=small, selected=true, state=hover, surface=default",
+     224,
+     552
+    ],
+    [
+     "59:239",
+     "size=large, selected=true, state=pressed, surface=default",
+     124,
+     640
+    ],
+    [
+     "61:32",
+     "size=medium, selected=true, state=pressed, surface=default",
+     24,
+     640
+    ],
+    [
+     "61:38",
+     "size=small, selected=true, state=pressed, surface=default",
+     224,
+     640
+    ],
+    [
+     "61:43",
+     "size=large, selected=true, state=focus, surface=default",
+     124,
+     728
+    ],
+    [
+     "61:50",
+     "size=medium, selected=true, state=focus, surface=default",
+     24,
+     728
+    ],
+    [
+     "61:57",
+     "size=small, selected=true, state=focus, surface=default",
+     224,
+     728
+    ],
+    [
+     "61:63",
+     "size=large, selected=true, state=disabled, surface=default",
+     124,
+     816
+    ],
+    [
+     "61:69",
+     "size=medium, selected=true, state=disabled, surface=default",
+     24,
+     816
+    ],
+    [
+     "61:75",
+     "size=small, selected=true, state=disabled, surface=default",
+     224,
+     816
+    ],
+    [
+     "1033:101",
+     "size=large, selected=false, state=default, surface=inverse",
+     124,
+     976
+    ],
+    [
+     "1033:106",
+     "size=large, selected=false, state=hover, surface=inverse",
+     124,
+     1064
+    ],
+    [
+     "1033:111",
+     "size=large, selected=false, state=pressed, surface=inverse",
+     124,
+     1152
+    ],
+    [
+     "1033:116",
+     "size=large, selected=false, state=focus, surface=inverse",
+     124,
+     1240
+    ],
+    [
+     "1033:122",
+     "size=large, selected=false, state=disabled, surface=inverse",
+     124,
+     1328
+    ],
+    [
+     "1033:127",
+     "size=medium, selected=false, state=default, surface=inverse",
+     24,
+     976
+    ],
+    [
+     "1033:132",
+     "size=small, selected=false, state=default, surface=inverse",
+     224,
+     976
+    ],
+    [
+     "1033:137",
+     "size=medium, selected=false, state=hover, surface=inverse",
+     24,
+     1064
+    ],
+    [
+     "1033:142",
+     "size=small, selected=false, state=hover, surface=inverse",
+     224,
+     1064
+    ],
+    [
+     "1033:147",
+     "size=medium, selected=false, state=pressed, surface=inverse",
+     24,
+     1152
+    ],
+    [
+     "1033:152",
+     "size=small, selected=false, state=pressed, surface=inverse",
+     224,
+     1152
+    ],
+    [
+     "1033:157",
+     "size=medium, selected=false, state=focus, surface=inverse",
+     24,
+     1240
+    ],
+    [
+     "1033:163",
+     "size=small, selected=false, state=focus, surface=inverse",
+     224,
+     1240
+    ],
+    [
+     "1033:169",
+     "size=medium, selected=false, state=disabled, surface=inverse",
+     24,
+     1328
+    ],
+    [
+     "1033:174",
+     "size=small, selected=false, state=disabled, surface=inverse",
+     224,
+     1328
+    ],
+    [
+     "1033:179",
+     "size=large, selected=true, state=default, surface=inverse",
+     124,
+     1416
+    ],
+    [
+     "1033:184",
+     "size=medium, selected=true, state=default, surface=inverse",
+     24,
+     1416
+    ],
+    [
+     "1033:189",
+     "size=small, selected=true, state=default, surface=inverse",
+     224,
+     1416
+    ],
+    [
+     "1033:194",
+     "size=large, selected=true, state=hover, surface=inverse",
+     124,
+     1504
+    ],
+    [
+     "1033:199",
+     "size=medium, selected=true, state=hover, surface=inverse",
+     24,
+     1504
+    ],
+    [
+     "1033:204",
+     "size=small, selected=true, state=hover, surface=inverse",
+     224,
+     1504
+    ],
+    [
+     "1033:209",
+     "size=large, selected=true, state=pressed, surface=inverse",
+     124,
+     1592
+    ],
+    [
+     "1033:214",
+     "size=medium, selected=true, state=pressed, surface=inverse",
+     24,
+     1592
+    ],
+    [
+     "1033:219",
+     "size=small, selected=true, state=pressed, surface=inverse",
+     224,
+     1592
+    ],
+    [
+     "1033:224",
+     "size=large, selected=true, state=focus, surface=inverse",
+     124,
+     1680
+    ],
+    [
+     "1033:230",
+     "size=medium, selected=true, state=focus, surface=inverse",
+     24,
+     1680
+    ],
+    [
+     "1033:236",
+     "size=small, selected=true, state=focus, surface=inverse",
+     224,
+     1680
+    ],
+    [
+     "1033:242",
+     "size=large, selected=true, state=disabled, surface=inverse",
+     124,
+     1768
+    ],
+    [
+     "1033:247",
+     "size=medium, selected=true, state=disabled, surface=inverse",
+     24,
+     1768
+    ],
+    [
+     "1033:252",
+     "size=small, selected=true, state=disabled, surface=inverse",
+     224,
+     1768
+    ]
+   ],
+   "description": "ICON-BUTTON-001 · Usa ghost para controles iconográficos discretos y alternancias. Conserva foco visible y nombre accesible. Evita deducir la acción de un caret sin contexto. Ejemplo: Expandir navegación. Ficha local: Icon Button / ICON-BUTTON-001. surface=inverse: solo sobre superficies oscuras (p. ej. cerrar en Snackbar); usa icon-button/color/*/inverse-*. En superficies claras usa surface=default. Tamaño predeterminado: medium, 40 px."
+  },
+  {
+   "id": "59:291",
+   "name": "Icon Button/primary",
+   "key": "796894c8ef1467377ae2a33364d2bf6c4f2311eb",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "59:251",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "59:245",
+     "size=large, state=default",
+     124,
+     24
+    ],
+    [
+     "59:251",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "59:257",
+     "size=small, state=default",
+     224,
+     24
+    ],
+    [
+     "59:262",
+     "size=large, state=hover",
+     124,
+     112
+    ],
+    [
+     "59:268",
+     "size=medium, state=hover",
+     24,
+     112
+    ],
+    [
+     "59:274",
+     "size=small, state=hover",
+     224,
+     112
+    ],
+    [
+     "59:279",
+     "size=large, state=pressed",
+     124,
+     200
+    ],
+    [
+     "59:285",
+     "size=medium, state=pressed",
+     24,
+     200
+    ],
+    [
+     "61:98",
+     "size=small, state=pressed",
+     224,
+     200
+    ],
+    [
+     "61:103",
+     "size=large, state=focus",
+     124,
+     288
+    ],
+    [
+     "61:110",
+     "size=medium, state=focus",
+     24,
+     288
+    ],
+    [
+     "61:117",
+     "size=small, state=focus",
+     224,
+     288
+    ],
+    [
+     "61:123",
+     "size=large, state=disabled",
+     124,
+     376
+    ],
+    [
+     "61:129",
+     "size=medium, state=disabled",
+     24,
+     376
+    ],
+    [
+     "61:427",
+     "size=small, state=disabled",
+     224,
+     376
+    ]
+   ],
+   "description": "ICON-BUTTON-001 · Usa primary para una acción iconográfica principal. Conserva un nombre accesible y comunica conteos desde el anfitrión. Evita usar un icono ambiguo. Ejemplo: Abrir notificaciones. Ficha local: Icon Button / ICON-BUTTON-001. Tamaño predeterminado: medium, 40 px."
+  },
+  {
+   "id": "61:477",
+   "name": "Icon Button/secondary",
+   "key": "37fb4d3eef97d44f49cb2780a46c778f4c4b7f9a",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "61:449",
+    "size=medium, selected=false, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "61:443",
+     "size=large, selected=false, state=default",
+     124,
+     24
+    ],
+    [
+     "61:449",
+     "size=medium, selected=false, state=default",
+     24,
+     24
+    ],
+    [
+     "61:455",
+     "size=small, selected=false, state=default",
+     224,
+     24
+    ],
+    [
+     "61:460",
+     "size=large, selected=false, state=hover",
+     124,
+     112
+    ],
+    [
+     "61:466",
+     "size=medium, selected=false, state=hover",
+     24,
+     112
+    ],
+    [
+     "61:472",
+     "size=small, selected=false, state=hover",
+     224,
+     112
+    ],
+    [
+     "61:478",
+     "size=large, selected=false, state=pressed",
+     124,
+     200
+    ],
+    [
+     "61:484",
+     "size=medium, selected=false, state=pressed",
+     24,
+     200
+    ],
+    [
+     "61:490",
+     "size=small, selected=false, state=pressed",
+     224,
+     200
+    ],
+    [
+     "61:495",
+     "size=large, selected=false, state=focus",
+     124,
+     288
+    ],
+    [
+     "61:502",
+     "size=medium, selected=false, state=focus",
+     24,
+     288
+    ],
+    [
+     "61:509",
+     "size=small, selected=false, state=focus",
+     224,
+     288
+    ],
+    [
+     "61:515",
+     "size=large, selected=false, state=disabled",
+     124,
+     376
+    ],
+    [
+     "61:521",
+     "size=medium, selected=false, state=disabled",
+     24,
+     376
+    ],
+    [
+     "61:527",
+     "size=small, selected=false, state=disabled",
+     224,
+     376
+    ],
+    [
+     "61:532",
+     "size=large, selected=true, state=default",
+     124,
+     464
+    ],
+    [
+     "61:538",
+     "size=medium, selected=true, state=default",
+     24,
+     464
+    ],
+    [
+     "61:544",
+     "size=small, selected=true, state=default",
+     224,
+     464
+    ],
+    [
+     "61:549",
+     "size=large, selected=true, state=hover",
+     124,
+     552
+    ],
+    [
+     "61:555",
+     "size=medium, selected=true, state=hover",
+     24,
+     552
+    ],
+    [
+     "61:561",
+     "size=small, selected=true, state=hover",
+     224,
+     552
+    ],
+    [
+     "61:566",
+     "size=large, selected=true, state=pressed",
+     124,
+     640
+    ],
+    [
+     "61:572",
+     "size=medium, selected=true, state=pressed",
+     24,
+     640
+    ],
+    [
+     "61:578",
+     "size=small, selected=true, state=pressed",
+     224,
+     640
+    ],
+    [
+     "61:583",
+     "size=large, selected=true, state=focus",
+     124,
+     728
+    ],
+    [
+     "61:590",
+     "size=medium, selected=true, state=focus",
+     24,
+     728
+    ],
+    [
+     "61:597",
+     "size=small, selected=true, state=focus",
+     224,
+     728
+    ],
+    [
+     "61:603",
+     "size=large, selected=true, state=disabled",
+     124,
+     816
+    ],
+    [
+     "61:609",
+     "size=medium, selected=true, state=disabled",
+     24,
+     816
+    ],
+    [
+     "61:615",
+     "size=small, selected=true, state=disabled",
+     224,
+     816
+    ]
+   ],
+   "description": "ICON-BUTTON-001 · Usa secondary para una acción complementaria o alternancia. Comunica selected con aria-pressed cuando corresponda. Evita depender solo del color. Ejemplo: Fijar vista. Ficha local: Icon Button / ICON-BUTTON-001. Tamaño predeterminado: medium, 40 px."
+  },
+  {
+   "id": "61:672",
+   "name": "Icon Button/danger",
+   "key": "2ac60c7da3faf106ac98422a517fe508db2fe3cd",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "61:644",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "61:638",
+     "size=large, state=default",
+     124,
+     24
+    ],
+    [
+     "61:644",
+     "size=medium, state=default",
+     24,
+     24
+    ],
+    [
+     "61:650",
+     "size=small, state=default",
+     224,
+     24
+    ],
+    [
+     "61:655",
+     "size=large, state=hover",
+     124,
+     112
+    ],
+    [
+     "61:661",
+     "size=medium, state=hover",
+     24,
+     112
+    ],
+    [
+     "61:667",
+     "size=small, state=hover",
+     224,
+     112
+    ],
+    [
+     "61:673",
+     "size=large, state=pressed",
+     124,
+     200
+    ],
+    [
+     "61:679",
+     "size=medium, state=pressed",
+     24,
+     200
+    ],
+    [
+     "61:685",
+     "size=small, state=pressed",
+     224,
+     200
+    ],
+    [
+     "61:690",
+     "size=large, state=focus",
+     124,
+     288
+    ],
+    [
+     "61:697",
+     "size=medium, state=focus",
+     24,
+     288
+    ],
+    [
+     "61:704",
+     "size=small, state=focus",
+     224,
+     288
+    ],
+    [
+     "61:710",
+     "size=large, state=disabled",
+     124,
+     376
+    ],
+    [
+     "61:716",
+     "size=medium, state=disabled",
+     24,
+     376
+    ],
+    [
+     "61:722",
+     "size=small, state=disabled",
+     224,
+     376
+    ]
+   ],
+   "description": "ICON-BUTTON-001 · Reserva danger para acciones destructivas. Identifica el objeto y aplica la confirmación del flujo. Evita añadir un indicador Dot a danger. Ejemplo: Eliminar borrador. Ficha local: Icon Button / ICON-BUTTON-001. Tamaño predeterminado: medium, 40 px."
+  },
+  {
+   "id": "93:72",
+   "name": "Input/empty",
+   "key": "e0ba9f477084720358677d6e23f3a2da818f309b",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "93:153",
+    "size=medium, status=default"
+   ],
+   "defaultHeight": 88,
+   "variants": [
+    [
+     "93:8",
+     "size=large, status=default",
+     550,
+     40
+    ],
+    [
+     "93:30",
+     "size=large, status=hover",
+     550,
+     190
+    ],
+    [
+     "93:50",
+     "size=large, status=focus",
+     550,
+     340
+    ],
+    [
+     "93:73",
+     "size=large, status=success",
+     550,
+     490
+    ],
+    [
+     "93:93",
+     "size=large, status=error",
+     550,
+     640
+    ],
+    [
+     "93:113",
+     "size=large, status=read-only",
+     550,
+     790
+    ],
+    [
+     "93:133",
+     "size=large, status=disabled",
+     550,
+     940
+    ],
+    [
+     "93:153",
+     "size=medium, status=default",
+     40,
+     40
+    ],
+    [
+     "93:173",
+     "size=medium, status=hover",
+     40,
+     190
+    ],
+    [
+     "93:193",
+     "size=medium, status=focus",
+     40,
+     340
+    ],
+    [
+     "93:215",
+     "size=medium, status=success",
+     40,
+     490
+    ],
+    [
+     "93:235",
+     "size=medium, status=error",
+     40,
+     640
+    ],
+    [
+     "93:255",
+     "size=medium, status=read-only",
+     40,
+     790
+    ],
+    [
+     "93:275",
+     "size=medium, status=disabled",
+     40,
+     940
+    ],
+    [
+     "93:295",
+     "size=small, status=default",
+     1060,
+     40
+    ],
+    [
+     "93:315",
+     "size=small, status=hover",
+     1060,
+     190
+    ],
+    [
+     "93:335",
+     "size=small, status=focus",
+     1060,
+     340
+    ],
+    [
+     "93:357",
+     "size=small, status=success",
+     1060,
+     490
+    ],
+    [
+     "93:377",
+     "size=small, status=error",
+     1060,
+     640
+    ],
+    [
+     "93:397",
+     "size=small, status=read-only",
+     1060,
+     790
+    ],
+    [
+     "93:417",
+     "size=small, status=disabled",
+     1060,
+     940
+    ]
+   ],
+   "description": "INPUT-001 · Uso contextual v1.0.2. Tamaño predeterminado: medium, 40 px. Captura un dato de una línea. Mantén Label y ayuda suficientes; Placeholder es un ejemplo y no el valor. Elige small/medium/large por contexto, con escala coherente. Empty no significa error. Focus de edición puede recibirse con Tab/Shift+Tab o clic dentro; hover no da foco. CaretDown no implementa un selector. Required refleja una regla real."
+  },
+  {
+   "id": "93:499",
+   "name": "Input/filled",
+   "key": "280d0fbcfc194cd20636fb1c7b17390abcbc3a95",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "93:580",
+    "size=medium, status=default"
+   ],
+   "defaultHeight": 88,
+   "variants": [
+    [
+     "93:437",
+     "size=large, status=default",
+     550,
+     40
+    ],
+    [
+     "93:457",
+     "size=large, status=hover",
+     550,
+     190
+    ],
+    [
+     "93:477",
+     "size=large, status=focus",
+     550,
+     340
+    ],
+    [
+     "93:500",
+     "size=large, status=success",
+     550,
+     490
+    ],
+    [
+     "93:520",
+     "size=large, status=error",
+     550,
+     640
+    ],
+    [
+     "93:540",
+     "size=large, status=read-only",
+     550,
+     790
+    ],
+    [
+     "93:560",
+     "size=large, status=disabled",
+     550,
+     940
+    ],
+    [
+     "93:580",
+     "size=medium, status=default",
+     40,
+     40
+    ],
+    [
+     "93:600",
+     "size=medium, status=hover",
+     40,
+     190
+    ],
+    [
+     "93:620",
+     "size=medium, status=focus",
+     40,
+     340
+    ],
+    [
+     "93:642",
+     "size=medium, status=success",
+     40,
+     490
+    ],
+    [
+     "93:662",
+     "size=medium, status=error",
+     40,
+     640
+    ],
+    [
+     "93:682",
+     "size=medium, status=read-only",
+     40,
+     790
+    ],
+    [
+     "93:702",
+     "size=medium, status=disabled",
+     40,
+     940
+    ],
+    [
+     "93:722",
+     "size=small, status=default",
+     1060,
+     40
+    ],
+    [
+     "93:742",
+     "size=small, status=hover",
+     1060,
+     190
+    ],
+    [
+     "93:762",
+     "size=small, status=focus",
+     1060,
+     340
+    ],
+    [
+     "93:784",
+     "size=small, status=success",
+     1060,
+     490
+    ],
+    [
+     "93:804",
+     "size=small, status=error",
+     1060,
+     640
+    ],
+    [
+     "93:824",
+     "size=small, status=read-only",
+     1060,
+     790
+    ],
+    [
+     "93:844",
+     "size=small, status=disabled",
+     1060,
+     940
+    ]
+   ],
+   "description": "INPUT-001 · Uso contextual v1.0.2. Tamaño predeterminado: medium, 40 px. Representa un dato de una línea con valor. Filled no implica éxito. Conserva captura al corregir errores y muestra una solución concreta. Read-only permite consulta/copia; Disabled necesita explicación. Focus identifica edición por teclado o clic y puede coexistir con error. Badge aporta unidad; no almacena ni convierte el valor."
+  },
+  {
+   "id": "47:73",
+   "name": "Search",
+   "key": "62623f0a257ce751ea65311f6006ec647dc1dfbf",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "47:49",
+    "size=medium, state=default"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "47:5",
+     "size=large, state=default",
+     536,
+     24
+    ],
+    [
+     "47:49",
+     "size=medium, state=default",
+     24,
+     28
+    ],
+    [
+     "47:55",
+     "size=small, state=default",
+     1048,
+     32
+    ],
+    [
+     "47:61",
+     "size=large, state=hover",
+     536,
+     104
+    ],
+    [
+     "47:67",
+     "size=medium, state=hover",
+     24,
+     108
+    ],
+    [
+     "49:7",
+     "size=small, state=hover",
+     1048,
+     112
+    ],
+    [
+     "49:13",
+     "size=large, state=focus",
+     536,
+     184
+    ],
+    [
+     "49:20",
+     "size=medium, state=focus",
+     24,
+     188
+    ],
+    [
+     "49:27",
+     "size=small, state=focus",
+     1048,
+     192
+    ],
+    [
+     "49:34",
+     "size=large, state=filled",
+     536,
+     264
+    ],
+    [
+     "49:80",
+     "size=medium, state=filled",
+     24,
+     268
+    ],
+    [
+     "49:88",
+     "size=small, state=filled",
+     1048,
+     272
+    ],
+    [
+     "49:96",
+     "size=large, state=disabled",
+     536,
+     344
+    ],
+    [
+     "49:102",
+     "size=medium, state=disabled",
+     24,
+     348
+    ],
+    [
+     "49:108",
+     "size=small, state=disabled",
+     1048,
+     352
+    ]
+   ],
+   "description": "SEARCH-001 · Usa Search para buscar o filtrar en una vista. Explica qué se puede buscar, conserva un nombre accesible y devuelve el foco al limpiar. El anfitrión decide consulta y resultados. Evita usar Search como captura de un dato. Ejemplo: Nombre, RFC o folio. Ficha local: Search / SEARCH-001. Tamaño predeterminado: medium, 40 px."
+  },
+  {
+   "id": "118:42",
+   "name": "Dropdown item",
+   "key": "cce41e00be54980badfdc725fcb5094b13909494",
+   "sizeDefault": "medium",
+   "defaultVariant": [
+    "118:60",
+    "type=option, size=medium, state=default, selected=false"
+   ],
+   "defaultHeight": 40,
+   "variants": [
+    [
+     "118:9",
+     "type=option, size=large, state=default, selected=false",
+     664,
+     128
+    ],
+    [
+     "118:15",
+     "type=option, size=large, state=hover, selected=false",
+     976,
+     128
+    ],
+    [
+     "118:21",
+     "type=option, size=large, state=focus, selected=false",
+     1288,
+     128
+    ],
+    [
+     "118:28",
+     "type=option, size=large, state=disabled, selected=false",
+     40,
+     216
+    ],
+    [
+     "118:34",
+     "type=option, size=large, state=default, selected=true",
+     352,
+     216
+    ],
+    [
+     "118:43",
+     "type=option, size=large, state=hover, selected=true",
+     664,
+     216
+    ],
+    [
+     "118:51",
+     "type=option, size=large, state=focus, selected=true",
+     976,
+     216
+    ],
+    [
+     "118:60",
+     "type=option, size=medium, state=default, selected=false",
+     40,
+     40
+    ],
+    [
+     "118:66",
+     "type=option, size=medium, state=hover, selected=false",
+     352,
+     40
+    ],
+    [
+     "118:72",
+     "type=option, size=medium, state=focus, selected=false",
+     664,
+     40
+    ],
+    [
+     "118:79",
+     "type=option, size=medium, state=disabled, selected=false",
+     976,
+     40
+    ],
+    [
+     "118:85",
+     "type=option, size=medium, state=default, selected=true",
+     1288,
+     40
+    ],
+    [
+     "118:93",
+     "type=option, size=medium, state=hover, selected=true",
+     40,
+     128
+    ],
+    [
+     "118:101",
+     "type=option, size=medium, state=focus, selected=true",
+     352,
+     128
+    ],
+    [
+     "118:110",
+     "type=option, size=small, state=default, selected=false",
+     1288,
+     216
+    ],
+    [
+     "118:116",
+     "type=option, size=small, state=hover, selected=false",
+     40,
+     304
+    ],
+    [
+     "118:122",
+     "type=option, size=small, state=focus, selected=false",
+     352,
+     304
+    ],
+    [
+     "118:129",
+     "type=option, size=small, state=disabled, selected=false",
+     664,
+     304
+    ],
+    [
+     "118:135",
+     "type=option, size=small, state=default, selected=true",
+     976,
+     304
+    ],
+    [
+     "118:143",
+     "type=option, size=small, state=hover, selected=true",
+     1288,
+     304
+    ],
+    [
+     "118:151",
+     "type=option, size=small, state=focus, selected=true",
+     40,
+     392
+    ],
+    [
+     "118:160",
+     "type=header, size=large, state=default, selected=false",
+     352,
+     392
+    ],
+    [
+     "118:162",
+     "type=header, size=medium, state=default, selected=false",
+     664,
+     392
+    ],
+    [
+     "118:164",
+     "type=header, size=small, state=default, selected=false",
+     976,
+     392
+    ],
+    [
+     "118:166",
+     "type=divider, size=medium, state=default, selected=false",
+     1288,
+     392
+    ]
+   ],
+   "description": "DROPDOWN-ITEM-001 · Uso contextual v1.0.2. Tamaño predeterminado: medium, 40 px. Option representa un valor del campo; Label identifica y Description añade contexto. Header nombra un grupo y Divider separa sin elegir. La candidata activa y el hover no confirman selección; Check representa el valor confirmado. Conserva tamaño común en Options, teclado coordinado por el combobox y Disabled fuera de la elección. No inventes Selected + Disabled ni selección múltiple. El ítem no implementa apertura, búsqueda y retorno de foco por sí solo."
+  }
+ ],
+ "recipesUnchanged": {
+  "Header": "Icon Button/ghost large ×15",
+  "Floating Actions": "Button/text large ×6, Icon Button/ghost large ×1",
+  "Pagination": "Input/filled small ×2",
+  "Inline Notification": "small",
+  "Snackbar": "small",
+  "Toast": "small",
+  "Sidebar": "small",
+  "Dropdown": "Dropdown item medium ×5, Search small ×1"
+ },
+ "sectionHeader": {
+  "padding": {
+   "paddingTop": [
+    "section-header/spacing/none",
+    0
+   ],
+   "paddingRight": [
+    "section-header/spacing/none",
+    0
+   ],
+   "paddingBottom": [
+    "section-header/spacing/container-padding",
+    32
+   ],
+   "paddingLeft": [
+    "section-header/spacing/none",
+    0
+   ]
+  },
+  "height": 204
+ },
+ "appShell": [
+  {
+   "variant": "menu=collapsed, body layout=grid",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=expanded, body layout=grid",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=collapsed, body layout=flex",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=expanded, body layout=flex",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=collapsed, body layout=conversation",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=expanded, body layout=conversation",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=collapsed, body layout=conversation-preview",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  },
+  {
+   "variant": "menu=expanded, body layout=conversation-preview",
+   "headerToContent": 32,
+   "sectionHeaderToBody": 32
+  }
+ ]
+}

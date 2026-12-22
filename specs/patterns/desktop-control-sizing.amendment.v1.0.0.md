@@ -6,7 +6,8 @@ applies_to: [BUTTON-001, ICON-BUTTON-001, INPUT-001, SEARCH-001]
 name: Tamaño de controles en desktop
 type: amendment
 version: 1.0.0
-status: DELEGATED_FOR_BUILD
+status: SUPERSEDED
+superseded_by: DESKTOP-CONTROL-SIZING-002
 last_updated: 2026-12-08
 slot_applicability: NOT_APPLICABLE
 user_audit: NOT_REQUIRED

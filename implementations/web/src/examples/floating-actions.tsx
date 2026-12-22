@@ -19,9 +19,9 @@ export function FloatingActionsExample() {
           onSelect:scope=>setCount(scope==='page'?50:2600),
         }}
         actions={<>
-          <Button variant="text" label="Descargar XML" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
+          <Button variant="text" size="large" label="Descargar XML" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
             onClick={()=>setMessage(`Selección de muestra para XML: ${countLabel} comprobantes.`)}/>
-          <Button variant="text" label="Descargar PDF" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
+          <Button variant="text" size="large" label="Descargar PDF" showLeftIcon leftIcon={{component:DownloadSimpleIcon}}
             onClick={()=>setMessage(`Selección de muestra para PDF: ${countLabel} comprobantes.`)}/>
         </>}
         onDismiss={()=>{setCount(0);document.getElementById('demo-floating-open')?.focus();}}/>

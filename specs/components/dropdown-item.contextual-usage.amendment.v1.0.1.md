@@ -5,7 +5,8 @@ amendment_id: DROPDOWN-ITEM-CONTEXTUAL-USAGE-001
 name: Dropdown item · Uso contextual
 type: amendment
 version: 1.0.1
-status: APPROVED
+status: SUPERSEDED
+superseded_by: DROPDOWN-ITEM-CONTEXTUAL-USAGE-002
 last_updated: 2026-11-19
 base_contract: specs/components/dropdown-item.contract.v1.0.0.md
 applies_to: [DROPDOWN-ITEM-001]

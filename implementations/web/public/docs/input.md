@@ -6,11 +6,11 @@ Familia `INPUT-001` · API local 0.1.0 · categoría formularios.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/input.contextual-usage.amendment.v1.0.1.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/input.contextual-usage.amendment.v1.0.2.md#guía-semántica-normativa).
 
 ### Propósito y alternativa apropiada
 
-**INPUT-INTENT-01.** Usa Input para escribir un dato breve de una línea: nombre, correo o referencia. Usa [Dropdown](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md) cuando el valor deba elegirse de una lista definida. Un caret visible no convierte un Input en selector. Usa Text Area para respuestas de varias líneas y Search para buscar en un conjunto. Considera Radio cuando comparar alternativas visibles sea útil; no hay un umbral universal de cantidad de opciones. La selección múltiple necesita su cobertura específica.
+**INPUT-INTENT-01.** Usa Input para escribir un dato breve de una línea: nombre, correo o referencia. Usa [Dropdown](../../../../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md) cuando el valor deba elegirse de una lista definida. Un caret visible no convierte un Input en selector. Usa Text Area para respuestas de varias líneas y Search para buscar en un conjunto. Considera Radio cuando comparar alternativas visibles sea útil; no hay un umbral universal de cantidad de opciones. La selección múltiple necesita su cobertura específica.
 
 El anfitrión es la pantalla o flujo que define formato, validación, permisos, dependencias, persistencia y resultado. La captura de un valor no guarda automáticamente todo el formulario.
 
@@ -30,10 +30,10 @@ El placeholder desaparece al capturar un valor, no por el mero hecho de enfocar.
 | Regla | Tamaño y altura de campo | Uso apropiado | Evita |
 |---|---|---|---|
 | INPUT-SIZE-01 | small, 32 px | Captura local o filtros en escritorio denso cuando sea fácil localizar y activar el objetivo. | Reducir para ocultar una etiqueta larga o agregar más campos. |
-| INPUT-SIZE-02 | medium, 40 px | Punto de partida contextual para formularios y filtros de escritorio de densidad normal; acompaña controles de escala equivalente. | Interpretarlo como un cambio del default de Input. |
+| INPUT-SIZE-02 | medium, 40 px | **Tamaño predeterminado** en Figma y React. Formularios y filtros de escritorio de densidad normal; acompaña controles de escala equivalente. | Mezclarlo con botones de otra escala en el mismo grupo. |
 | INPUT-SIZE-03 | large, 48 px | Captura focalizada, baja densidad o mayor comodidad al activar el campo. | Usarlo para expresar importancia del dato. |
 
-**INPUT-SIZE-04.** Mantén escala coherente dentro del grupo y verifica el área activable real. Las alturas no incluyen Label ni ayuda. El ancho fuente de 464 px es adaptable. El tamaño no define el ancho ni garantiza accesibilidad táctil. Normaliza “middle” a `medium`. Input conserva default `large`; DropdownField y DropdownMenu conservan default `medium`.
+**INPUT-SIZE-04.** Mantén escala coherente dentro del grupo y verifica el área activable real. Las alturas no incluyen Label ni ayuda. El ancho fuente de 464 px es adaptable. El tamaño no define el ancho ni garantiza accesibilidad táctil. Normaliza “middle” a `medium`. Input, DropdownField y DropdownMenu comparten el default `medium`.
 
 ### Accesorios: semántica y límites
 
@@ -94,7 +94,7 @@ Los 11 controles de contenido/visibilidad de cada set se suman a size/status. La
 
 ## Uso sin backend
 
-Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
+Captura una línea con etiqueta y ayuda vinculadas. El host controla la validación. Badge subtle indica una unidad. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.
 
 ```tsx
 'use client';
@@ -188,7 +188,7 @@ export interface InputProps {
 Las firmas siguientes se extraen de las funciones, incluidos sus valores por defecto. Una prop sin asignación `=` es obligatoria o permanece undefined según su tipo; no se rellena con reglas de negocio.
 
 ```tsx
-Input: {id, name, type = 'text', size = 'large', status = 'default', label,
+Input: {id, name, type = 'text', size = 'medium', status = 'default', label,
   placeholder, helperText, value, defaultValue = '', onValueChange, onBlur, required = true,
   showLabel = true, showPlaceholder = true, showHelper = true, showTooltip = false,
   showIcon = true, icon: Glyph = CaretDownIcon, showBadge = false, badgeLabel = 'MXN', className}: InputProps
@@ -209,10 +209,11 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [input.contract.v1.0.0.md](../../../../specs/components/input.contract.v1.0.0.md) · SHA-256 `38943f5018664f4353163bc990d049e08fbbd247cf9d858a35ca2666681bddaa`.
-- [input.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/input.contextual-usage.amendment.v1.0.1.md) · SHA-256 `8b6fb46b29975aee964bf45d404db81c0a48c0006246d24e2db9e249d1032794`.
-- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
-- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
+- [input.contextual-usage.amendment.v1.0.2.md](../../../../specs/components/input.contextual-usage.amendment.v1.0.2.md) · SHA-256 `28e06a38dcaaf7954a37f4911bdb56a0a32b1e1a2e60fd35f1e28b068fce78ce`.
+- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `d47ed9eb4a20ae162bd2d327ca4890f3ff8a1fc3d6ffa03194bf9367f66744ce`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b7fdfdfacfff174dfb024e9bd397300aa5f48ea7fcae35977f05f3bc68b36788`.
+- [desktop-control-sizing.amendment.v2.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · SHA-256 `4dbfcebf2b244558135330e934e7604fd13e9f5754e6c7b4ec9648da380835ce`.
+- [feedback.contextual-temporary.amendment.v1.0.0.md](../../../../specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md) · SHA-256 `cc41018c107b8c934a9057ffabc7405735537c365746d050e0914d5a3d9a4127`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

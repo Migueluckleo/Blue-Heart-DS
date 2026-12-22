@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-24-chat-sidebar-v1",
+  "status": "PASS",
+  "errors": [],
+  "corpus_files": 1528,
+  "represented_files": 1528,
+  "graph_nodes": 7062,
+  "graph_edges": 14223,
+  "protected_data": {
+    "specs/tokens/blueheart-variables.v0.1.2.json": {
+      "sha256": "09a96d3707735fa129e3cfa99de6ccac1a9d94ccf5cc19fa5d282de867629993",
+      "authority": "specs/foundations/blueheart-variables.contract.v0.1.2.md"
+    },
+    "specs/data/buttons.v1.0.0.json": {
+      "sha256": "d271e1de91be664fe0c78eef8ea311fdafa52073535f4349a7d78f7611d4c9fa",
+      "authority": "specs/components/buttons.contract.v1.0.0.md"
+    },
+    "specs/data/loader.v1.0.0.json": {
+      "sha256": "09a7070ebb3dd5b583ce613e61a59c3b8321fd75060da671a13a1b429049abfe",
+      "authority": "specs/components/loader.contract.v1.0.0.md"
+    }
+  },
+  "declared_dependencies": {
+    "status": "PASS",
+    "declared": 181,
+    "verified": 181,
+    "missing": []
+  },
+  "source_link_limitations": [],
+  "scoped_path_smoke_tests": [
+    {
+      "from": "protocols/05-SELF-DOCUMENTATION-AND-TRACEABILITY.md",
+      "to": "references/EFFICIENT-CLOSURE.md",
+      "path": [
+        "protocols_05_self_documentation_and_traceability_artifact_md",
+        "references_efficient_closure_artifact_md"
+      ]
+    },
+    {
+      "from": "protocols/07-WEB-COMPONENTS-AND-TECHNICAL-DOCUMENTATION.md",
+      "to": "implementations/web/README.md",
+      "path": [
+        "protocols_07_web_components_and_technical_documentation_artifact_md",
+        "implementations_web_readme_artifact_md"
+      ]
+    },
+    {
+      "from": "AGENTS.md",
+      "to": "protocols/SLOTS-REVIEW-AND-IMPLEMENTATION.md",
+      "path": [
+        "agents_artifact_md",
+        "protocols_slots_review_and_implementation_artifact_md"
+      ]
+    },
+    {
+      "from": "specs/foundations/blueheart-variables.contract.v0.1.2.md",
+      "to": "specs/tokens/blueheart-variables.v0.1.2.json",
+      "path": [
+        "specs_foundations_blueheart_variables_contract_v0_1_2_artifact_md",
+        "specs_tokens_blueheart_variables_v0_1_2_artifact_json"
+      ]
+    },
+    {
+      "from": "specs/components/buttons.contract.v1.0.0.md",
+      "to": "specs/data/buttons.v1.0.0.json",
+      "path": [
+        "specs_components_buttons_contract_v1_0_0_artifact_md",
+        "specs_data_buttons_v1_0_0_artifact_json"
+      ]
+    },
+    {
+      "from": "specs/components/loader.contract.v1.0.0.md",
+      "to": "specs/data/loader.v1.0.0.json",
+      "path": [
+        "specs_components_loader_contract_v1_0_0_artifact_md",
+        "specs_data_loader_v1_0_0_artifact_json"
+      ]
+    }
+  ],
+  "reference_only_missing_paths": [
+    "@playwright/test"
+  ],
+  "output_sha256": {
+    "graph.json": "9ae061f55adb9b1ccd7812458b82014031e348212e33ba3d8b683222513f5137",
+    "graph.html": "3d5b6c8a64dfe27fa0124033334e65a3c16eab719c7ae4492e683b8ed97039e1",
+    "GRAPH_REPORT.md": "c833306ff9ed67d2e61665cff32b25628f17db9ed22d9f84ceb3d941679641fa"
+  },
+  "scope": "Graph freshness, file coverage and integrity only; no live Figma revalidation"
+}

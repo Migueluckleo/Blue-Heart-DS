@@ -5,7 +5,8 @@ amendment_id: ICON-BUTTON-CONTEXTUAL-USAGE-001
 name: Icon Button · Acción, selección y superficies
 type: amendment
 version: 1.0.0
-status: APPROVED
+status: SUPERSEDED
+superseded_by: ICON-BUTTON-CONTEXTUAL-USAGE-002
 last_updated: 2026-12-04
 base_contract: specs/components/icon-button.contract.v1.0.0.md
 applies_to: [ICON-BUTTON-001]

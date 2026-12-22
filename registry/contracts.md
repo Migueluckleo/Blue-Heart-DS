@@ -4,7 +4,7 @@ Registro de alcance, fuente, versión y evidencia según [P05](../protocols/05-S
 
 ## FOUNDATIONS-BLUEHEART-VARIABLES-001
 
-[Contrato v0.1.2](../specs/foundations/blueheart-variables.contract.v0.1.2.md) · DELEGATED_FOR_BUILD · [QA de implementación](../qa/implementations/blueheart-variables.v0.1.2.review.md). Los candidatos previos y sus datos se conservan en `output/variables-proposal/`.
+[Contrato v0.1.3](../specs/foundations/blueheart-variables.contract.v0.1.3.md) · DELEGATED_FOR_BUILD · [QA](../qa/implementations/blueheart-variables.v0.1.3.review.md). Sustituye el [contrato v0.1.2](../specs/foundations/blueheart-variables.contract.v0.1.2.md) · SUPERSEDED · [QA de implementación](../qa/implementations/blueheart-variables.v0.1.2.review.md). Los candidatos previos y sus datos se conservan en `output/variables-proposal/`.
 
 ## Contratos base de controles y navegación
 
@@ -38,7 +38,7 @@ La [guía Buttons v1.0.1](../specs/components/buttons.usage.amendment.v1.0.1.md)
 
 [Input](../specs/components/input.contract.v1.0.0.md) · DELEGATED_FOR_BUILD con QA documental. Delega dos sets de 21 variantes, Badge subtle/small y los estilos de foco.
 
-[Section Header](../specs/components/section-header.contract.v1.0.0.md) · DELEGATED_FOR_BUILD con QA documental. Registra tres Slots, los controles de navegación y acciones, y la propiedad de marca que sustituye el título por el logo local de Beni en Figma y React.
+[Section Header v2.0.0](../specs/components/section-header.contract.v2.0.0.md) · DELEGATED_FOR_BUILD con [QA documental](../qa/contracts/section-header.v2.0.0.review.md). Componente único con atributos de encendido y apagado, y Slots Status, General actions e Inputs. Sustituye la [v1.0.0](../specs/components/section-header.contract.v1.0.0.md).
 
 [App Shell](../specs/components/app-shell.contract.v1.0.0.md) · DELEGATED_FOR_BUILD con QA documental. Delega cuatro variantes de escritorio y un Body compartido.
 
@@ -76,7 +76,7 @@ v1.0.0 · DELEGATED_FOR_BUILD con [QA documental PASS](../qa/contracts/conversat
 
 ## User message · USER-MESSAGE-001
 
-v1.0.0 · DELEGATED_FOR_BUILD. [Contrato](../specs/components/user-message.contract.v1.0.0.md) · [QA documental](../qa/contracts/user-message.v1.0.0.review.md).
+v1.0.2 · DELEGATED_FOR_BUILD. La burbuja usa el tono sutil de la marca del tema activo. [Contrato](../specs/components/user-message.contract.v1.0.2.md) · [QA documental](../qa/contracts/user-message.v1.0.2.review.md). [Histórico v1.0.1](../specs/components/user-message.contract.v1.0.1.md) · [Histórico v1.0.0](../specs/components/user-message.contract.v1.0.0.md).
 
 ## Chat · CHAT-001
 
@@ -134,7 +134,7 @@ La [enmienda CHAT-DOCUMENT-VIEWER-001-ACTIONS](../specs/components/chat-document
 
 ## Inputs y Dropdowns · Uso contextual · 2026-11-19
 
-[Input v1.0.1](../specs/components/input.contextual-usage.amendment.v1.0.1.md), [Dropdown menu v1.0.1](../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md), [Dropdown item v1.0.1](../specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md) y [patrones de captura/selección](../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · APPROVED por el PDF contextual de 20 páginas. Conservan variantes, datos, API, defaults y DM-S01/08. El foco de edición de Input admite teclado o clic y no altera la regla de Button. [Fuente y digests](../sources/inventories/inputs-dropdowns-contextual-usage.approval.2026-11-19.json).
+[Input v1.0.1](../specs/components/input.contextual-usage.amendment.v1.0.1.md), [Dropdown menu v1.0.1](../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.1.md), [Dropdown item v1.0.1](../specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md) y [patrones de captura/selección](../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · APPROVED por el PDF contextual de 20 páginas. Las tres guías están ahora SUPERSEDED por [Input v1.0.2](../specs/components/input.contextual-usage.amendment.v1.0.2.md), [Dropdown menu v1.0.2](../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md) y [Dropdown item v1.0.2](../specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md); los patrones siguen vigentes. Conservan variantes, datos, API, defaults y DM-S01/08. El foco de edición de Input admite teclado o clic y no altera la regla de Button. [Fuente y digests](../sources/inventories/inputs-dropdowns-contextual-usage.approval.2026-11-19.json).
 
 ## Checkboxes, Radio Buttons y Toggles · Uso contextual · 2026-11-19
 
@@ -252,11 +252,11 @@ La [enmienda V1/V2](../specs/components/chat-sidebar.v1-rail-panel.amendment.v1.
 
 ## Dot e Icon Button · Uso contextual · 2026-12-04
 
-[Dot](../specs/components/dot.contextual-usage.amendment.v1.0.0.md), [Icon Button](../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) y [seis patrones](../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · APPROVED v1.0.0. Señal/acción, conteos con alcance, teclado, selección y Ghost inverse por superficie inmediata; no cambia API/datos/tokens.
+[Dot](../specs/components/dot.contextual-usage.amendment.v1.0.0.md), [Icon Button](../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) y [seis patrones](../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · APPROVED v1.0.0. La guía de Icon Button está ahora SUPERSEDED por la [v1.0.1](../specs/components/icon-button.contextual-usage.amendment.v1.0.1.md); Dot y los patrones siguen vigentes. Señal/acción, conteos con alcance, teclado, selección y Ghost inverse por superficie inmediata; no cambia API/datos/tokens.
 
 ## Buttons Text Inverse · Uso contextual · 2026-12-04
 
-[Guía v1.0.3](../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) y [patrones v1.0.1](../specs/patterns/buttons.actions.amendment.v1.0.1.md) APPROVED. Sustituyen su alcance contextual previo; seis patrones, superficie inmediata y 108 combinaciones existentes.
+[Guía v1.0.3](../specs/components/buttons.contextual-usage.amendment.v1.0.3.md) y [patrones v1.0.1](../specs/patterns/buttons.actions.amendment.v1.0.1.md) APPROVED. La guía está ahora SUPERSEDED por la [v1.0.4](../specs/components/buttons.contextual-usage.amendment.v1.0.4.md); los patrones siguen vigentes. Sustituyen su alcance contextual previo; seis patrones, superficie inmediata y 108 combinaciones existentes.
 
 ## Normalización de enmiendas · Lote 1 · 2026-12-04
 
@@ -280,4 +280,21 @@ DELEGATED_FOR_BUILD · Slots NOT_APPLICABLE por anatomía fija. [Contrato](../sp
 
 ## DESKTOP-CONTROL-SIZING-001
 
-[Composición desktop v1.0.0](../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · DELEGATED_FOR_BUILD · BUTTON-001, ICON-BUTTON-001, INPUT-001 y SEARCH-001. Medium por defecto. Small situacional para controles locales de menor jerarquía. Conserva las recetas específicas y los datos delegados de cada familia. P-SLOTS `NOT_APPLICABLE`. [QA documental](../qa/contracts/desktop-control-sizing.v1.0.0.review.md).
+[Composición desktop v1.0.0](../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SUPERSEDED por DESKTOP-CONTROL-SIZING-002 · BUTTON-001, ICON-BUTTON-001, INPUT-001 y SEARCH-001. Medium por defecto. Small situacional para controles locales de menor jerarquía. Conserva las recetas específicas y los datos delegados de cada familia. P-SLOTS `NOT_APPLICABLE`. [QA documental](../qa/contracts/desktop-control-sizing.v1.0.0.review.md).
+
+## Beta · BETA-001
+
+v1.0.0 · DELEGATED_FOR_BUILD. [Contrato](../specs/components/beta.contract.v1.0.0.md) · [Datos](../specs/data/beta.v1.0.0.json) · [Tokens](../specs/tokens/beta.v1.0.0.json) · [QA documental](../qa/contracts/beta.v1.0.0.review.md). [Consumo en Sidebar y Menu item](../specs/components/sidebar.beta.amendment.v1.0.0.md).
+
+
+## Inline Notification y Snackbar · uso contextual · 11 dic 2026
+
+APPROVED · [Inline Notification](../specs/components/inline-notification.contextual-usage.amendment.v1.0.0.md), [Snackbar](../specs/components/snackbar.contextual-usage.amendment.v1.0.0.md) y [cinco patrones de feedback](../specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md). Adoptan el PDF de 20 páginas tras «vuelvelo md». Diferencian permanencia, error de campo, confirmación reciente y coordinación con Floating Actions a 32 px / Snackbar a 24 px. Conservan CTA centrado, controles inverse, Focus de teclado, temporizadores y API. [Registro de adopción](../sources/inventories/inline-snackbar-contextual-usage.approval.2026-12-11.json) · [QA documental](../qa/contracts/inline-snackbar.contextual-usage.v1.0.0.review.md).
+
+## Guías contextuales de 36 familias · 2026-12-17
+
+APPROVED. Las enmiendas v1.0.0 incorporan 76 recetas y seis patrones compartidos. [Guías por familia y control documental](../qa/contracts/contextual-guides.v1.0.0.review.md). [Aprobación](../sources/inventories/contextual-guides.approval.2026-12-17.json).
+
+## DESKTOP-CONTROL-SIZING-002
+
+[Tamaño predeterminado de botones y campos v2.0.0](../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · DELEGATED_FOR_BUILD · [QA documental](../qa/contracts/desktop-control-sizing.v2.0.0.review.md). Default medium en Button, Icon Button, Input, Search y Dropdown item. Guías vigentes: [buttons v1.0.4](../specs/components/buttons.contextual-usage.amendment.v1.0.4.md), [icon-button v1.0.1](../specs/components/icon-button.contextual-usage.amendment.v1.0.1.md), [input v1.0.2](../specs/components/input.contextual-usage.amendment.v1.0.2.md), [search v1.0.1](../specs/components/search.contextual-usage.amendment.v1.0.1.md), [dropdown-item v1.0.2](../specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md), [dropdown-menu v1.0.2](../specs/components/dropdown-menu.contextual-usage.amendment.v1.0.2.md). Las versiones anteriores quedan SUPERSEDED.

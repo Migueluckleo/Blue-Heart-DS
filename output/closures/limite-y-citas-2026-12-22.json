@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "run": "limite-y-citas-2026-12-22",
+  "status": "COMPLETE_LOCAL",
+  "started": 1797978502.3687928,
+  "invocations": 2,
+  "retry_attempts": 0,
+  "previous_attempts": [
+    {
+      "started": 1797978461.742278,
+      "elapsed_seconds": 20.169,
+      "status": "NEEDS_SEMANTICS",
+      "phases": [
+        {
+          "name": "documents",
+          "seconds": 11.338,
+          "status": "PASS",
+          "result": {
+            "status": "PASS",
+            "files": 1742,
+            "findings": 0,
+            "timings": {
+              "inventory": 3.913,
+              "metadata": 0.635,
+              "status": 3.657,
+              "validation": 2.843
+            }
+          }
+        },
+        {
+          "name": "graph_plan",
+          "seconds": 5.025,
+          "status": "PASS",
+          "result": {
+            "status": "PREPARED",
+            "run": "limite-y-citas-2026-12-22",
+            "semantic_files": 17,
+            "chunks": 1,
+            "next": "Extraer cada chunk según la skill Graphify y después ejecutar scripts/ds graph close --run limite-y-citas-2026-12-22"
+          }
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "documents",
+      "seconds": 10.512,
+      "status": "PASS",
+      "result": {
+        "status": "PASS",
+        "files": 1742,
+        "findings": 0,
+        "timings": {
+          "inventory": 3.974,
+          "metadata": 0.358,
+          "status": 3.278,
+          "validation": 2.643
+        }
+      }
+    },
+    {
+      "name": "graph_plan",
+      "seconds": 3.918,
+      "status": "PASS",
+      "result": {
+        "status": "PREPARED",
+        "run": "limite-y-citas-2026-12-22",
+        "semantic_files": 17,
+        "chunks": 1
+      }
+    },
+    {
+      "name": "graph",
+      "seconds": 59.433,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "run": "limite-y-citas-2026-12-22",
+        "files": 1742,
+        "nodes": 10165,
+        "edges": 21719,
+        "config_sha256": "fa666f8be879d17a36f95a4a2f69728e18362fb3623d8f38e61dea13c4688e63",
+        "output_sha256": {
+          "graph.json": "cc3a4dc30c946dd4c0944ac15204955ac0755ed9d7c357769b216ee9649de833",
+          "graph.html": "08a69aa5592a97596f3fae9e45720c32bf59a4a423787dff2ad4902f65610d52",
+          "GRAPH_REPORT.md": "d4865e751565a59da4f606de47264e2ca896953f847df8d9f4f851accab60d46",
+          "manifest.json": "f581b8835376a4490d2b38e2ac4c438d8597abf18051d0d7436e8695910d640e",
+          ".graphify_health.json": "39b9e744df524da89ae2b6193af34370bfd2031a12819de2c3b1c058fd068ab3",
+          ".graphify_labels.json": "c9606c2a3b2a935dc3b305c3617caa984527e35f0a9b54d8ea2f3bc023c83f6f",
+          ".graphify_labels.json.sig": "ebfbe81e973a3d9ba010a930d309d70ba5fa3c0b004a56cd1f3466e15a67a9c6",
+          "cost.json": "ce82508446eb966cccc8d54958835becf74f2f4c7063fb4a95842f4e6b3d8343"
+        },
+        "source_link_limitations": 0,
+        "declared_dependencies": {
+          "status": "PASS",
+          "declared": 240,
+          "verified": 240,
+          "missing": []
+        },
+        "semantic_usage": "UNAVAILABLE; not zero",
+        "scope": "Local corpus freshness, deterministic documentation checks, no Figma QA or design approval",
+        "extraction_tool_sha256": "c86643eca0f3a8546452ee7127199b471c4f55c8e3df789bcbefc0598262eafa",
+        "extraction_sha256": {
+          "ast.json": "aa4861f5995a2f9e06670ed0c0eecfa10c713d14c1946f94c0b4e4bfc8a02ef2",
+          "structural-supplement.json": "68c125b4e0700167193740532493e13df03255b4252f8b4d70e20fba27a4d404",
+          "source-plan.json": "9abc3972c946eb3c89291c761239c0efe625fb8fcb244aea5ffec4e8bc05ccf3"
+        }
+      }
+    },
+    {
+      "name": "consumption",
+      "seconds": 22.915,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "index_bytes": 945429,
+        "documents": 289,
+        "relations": 1212
+      }
+    },
+    {
+      "name": "catalog",
+      "seconds": 6.109,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "files": 1690,
+        "components": 57,
+        "ds_digest": "15f930b269c12fce645e1caee2e2c12988f09fbdd3657c2b2dd24fd053e23dad",
+        "bundle_bytes": 7392024
+      }
+    },
+    {
+      "name": "skills_sync_export",
+      "seconds": 0.064,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA",
+        "operation": "UNCHANGED"
+      }
+    },
+    {
+      "name": "skills_integrity",
+      "seconds": 0.016,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "version": "1.0.9",
+        "ds_digest": "REMOTE",
+        "components": 0,
+        "errors": [],
+        "scope": "Package integrity and source freshness; no design approval or live Figma/web QA"
+      }
+    },
+    {
+      "name": "source_integrity",
+      "seconds": 4.138,
+      "status": "PASS",
+      "result": {
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "graph_integrity",
+      "seconds": 4.361,
+      "status": "PASS",
+      "result": {
+        "status": "CURRENT",
+        "errors": [],
+        "files": 1742,
+        "nodes": 10165,
+        "edges": 21719,
+        "declared_dependencies": {
+          "status": "PASS",
+          "declared": 240,
+          "verified": 240,
+          "missing": []
+        },
+        "scope": "Graph freshness/integrity, not Figma validation"
+      }
+    }
+  ],
+  "usage_start": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "usage_end": {
+    "status": "UNAVAILABLE",
+    "reason": "No account usage observation supplied"
+  },
+  "agent_tokens": "UNAVAILABLE",
+  "agent_tool_calls": "UNAVAILABLE",
+  "command_phase_calls": 9,
+  "publication": "NOT_RUN",
+  "installation": "NOT_REQUESTED; portable packages verified",
+  "publication_holds": [],
+  "reuse": {
+    "ds_core.corpus": {
+      "executed": 1,
+      "reused": 7
+    },
+    "yaml_files": {
+      "executed": 20,
+      "reused": 3186,
+      "persisted_reused": 430
+    },
+    "ds_core.generate_status": {
+      "executed": 2,
+      "reused": 1
+    },
+    "ds_core.documentation_check": {
+      "executed": 1,
+      "reused": 1
+    },
+    "ds_skills.source_inputs": {
+      "executed": 1,
+      "reused": 13
+    },
+    "ds_consumption.validate_sources": {
+      "executed": 1,
+      "reused": 2
+    }
+  },
+  "hash_reads": 5068,
+  "source_fingerprint": "7d155a0a3a6dc2b53dbc4dac6792aedadc996b4f5ce0b3b3a6634f0b027b8e37",
+  "elapsed_seconds": 117.281,
+  "concurrent_attempts": 0
+}

@@ -1,0 +1,728 @@
+{
+  "contract": "BETA-001",
+  "collections": [
+    {
+      "name": "component",
+      "modes": [
+        {
+          "name": "Contable",
+          "modeId": "6:20"
+        },
+        {
+          "name": "Administrativo",
+          "modeId": "6:21"
+        },
+        {
+          "name": "Servicios",
+          "modeId": "6:22"
+        },
+        {
+          "name": "Personas",
+          "modeId": "6:23"
+        }
+      ],
+      "variables": [
+        {
+          "id": "VariableID:2339:233",
+          "name": "beta/color/bg/start",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "description": "Beta: color/bg/start · inicio del degradado (variante clara)",
+          "codeSyntax": {
+            "WEB": "var(--beta-color-bg-start)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:184"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:154"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:184"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:154"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2339:234",
+          "name": "beta/color/bg/end",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "description": "Beta: color/bg/end · fin del degradado (variante clara)",
+          "codeSyntax": {
+            "WEB": "var(--beta-color-bg-end)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:185"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:155"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:185"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:155"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2339:236",
+          "name": "beta/color/text/default",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "description": "Beta: color/text/default · texto e ícono (variante clara)",
+          "codeSyntax": {
+            "WEB": "var(--beta-color-text-default)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2339:237",
+          "name": "beta/color/bg/on-color",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "description": "Beta: color/bg/on-color · relleno sobre superficies de color",
+          "codeSyntax": {
+            "WEB": "var(--beta-color-bg-on-color)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:166"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2339:238",
+          "name": "beta/color/text/on-color",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "description": "Beta: color/text/on-color · texto e ícono sobre superficies de color",
+          "codeSyntax": {
+            "WEB": "var(--beta-color-text-on-color)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:185"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:155"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:185"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:155"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:100",
+          "name": "beta/spacing/none",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: spacing/none · relleno sin padding en compacto",
+          "codeSyntax": {
+            "WEB": "var(--beta-spacing-none)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:191"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:101",
+          "name": "beta/spacing/inline",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: spacing/inline · padding horizontal del relleno, igual que Badge",
+          "codeSyntax": {
+            "WEB": "var(--beta-spacing-inline)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:228"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:102",
+          "name": "beta/spacing/compact",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: spacing/compact · separación entre ícono y texto",
+          "codeSyntax": {
+            "WEB": "var(--beta-spacing-compact)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:227"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:105",
+          "name": "beta/radius/container",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: radius/container · radio exterior, igual que Badge",
+          "codeSyntax": {
+            "WEB": "var(--beta-radius-container)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:244"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:107",
+          "name": "beta/size/height-small",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/height-small · 20 px, igual que Badge small",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-height-small)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:108",
+          "name": "beta/size/height-medium",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/height-medium · 24 px, igual que Badge medium",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-height-medium)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:238"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:109",
+          "name": "beta/size/compact",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/compact · ancho y alto de Compacto (20 px, alto de Badge small)",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-compact)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:251"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:110",
+          "name": "beta/size/icon-small",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/icon-small · ícono en Small y Compacto",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-icon-small)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:219"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:219"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:219"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:219"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:111",
+          "name": "beta/size/icon-regular",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/icon-regular · ícono en Medium",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-icon-regular)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:236"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:236"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:236"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:236"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:112",
+          "name": "beta/font/size-small",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/size-small · 12 px, igual que Badge small",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-size-small)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:113",
+          "name": "beta/font/size-medium",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/size-medium · 12 px, igual que Badge medium",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-size-medium)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:199"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:114",
+          "name": "beta/font/line-height-small",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/line-height-small · 20 px, igual que Badge small",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-line-height-small)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:209"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:115",
+          "name": "beta/font/line-height-medium",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/line-height-medium · 16 px, igual que Badge medium",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-line-height-medium)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:208"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:116",
+          "name": "beta/font/letter-spacing",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/letter-spacing",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-letter-spacing)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:217"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:117",
+          "name": "beta/font/family",
+          "resolvedType": "STRING",
+          "scopes": [],
+          "description": "Beta: font/family",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-family)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:194"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2372:118",
+          "name": "beta/font/label-style",
+          "resolvedType": "STRING",
+          "scopes": [],
+          "description": "Beta: font/label-style · Bold",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-label-style)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:198"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:198"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:198"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:198"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2381:2",
+          "name": "beta/size/height-large",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: size/height-large · 32 px, igual que Badge large",
+          "codeSyntax": {
+            "WEB": "var(--beta-size-height-large)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:239"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:239"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:239"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:239"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2381:3",
+          "name": "beta/spacing/large",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: spacing/large · padding horizontal en Large, igual que Badge",
+          "codeSyntax": {
+            "WEB": "var(--beta-spacing-large)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:220"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2381:4",
+          "name": "beta/font/size-large",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/size-large · 14 px, igual que Badge large",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-size-large)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:200"
+            }
+          }
+        },
+        {
+          "id": "VariableID:2381:5",
+          "name": "beta/font/line-height-large",
+          "resolvedType": "FLOAT",
+          "scopes": [],
+          "description": "Beta: font/line-height-large · 24 px, igual que Badge large",
+          "codeSyntax": {
+            "WEB": "var(--beta-font-line-height-large)"
+          },
+          "valuesByMode": {
+            "Contable": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Administrativo": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Servicios": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            },
+            "Personas": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6:210"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

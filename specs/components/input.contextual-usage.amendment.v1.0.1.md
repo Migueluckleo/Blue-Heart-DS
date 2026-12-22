@@ -5,7 +5,8 @@ amendment_id: INPUT-CONTEXTUAL-USAGE-001
 name: Input · Uso contextual
 type: amendment
 version: 1.0.1
-status: APPROVED
+status: SUPERSEDED
+superseded_by: INPUT-CONTEXTUAL-USAGE-002
 last_updated: 2026-11-19
 base_contract: specs/components/input.contract.v1.0.0.md
 applies_to: [INPUT-001]

@@ -3,7 +3,8 @@ contract_schema: sdd-project/0.2
 contract_id: USER-MESSAGE-001
 name: User message
 type: component
-status: DELEGATED_FOR_BUILD
+status: SUPERSEDED
+superseded_by: specs/components/user-message.contract.v1.0.1.md
 version: 1.0.0
 figma_page_name: User message
 target_file_key: yZsIpXywybsPDytjolwcP4

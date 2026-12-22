@@ -21,7 +21,7 @@ base_contract_id: ICON-BUTTON-001
 
 # Dot e Icon Button · Patrones contextuales
 
-Patrones adoptados del PDF aprobado de 27 páginas. Consumir con las guías de [Dot](../components/dot.contextual-usage.amendment.v1.0.0.md) e [Icon Button](../components/icon-button.contextual-usage.amendment.v1.0.0.md), y con las reglas propias de cada anfitrión. Son composiciones, no variantes o componentes nuevos. P-SLOTS NOT_APPLICABLE al patrón; conserva la aplicabilidad del anfitrión.
+Patrones adoptados del PDF aprobado de 27 páginas. Consumir con las guías de [Dot](../components/dot.contextual-usage.amendment.v1.0.0.md) e [Icon Button](../components/icon-button.contextual-usage.amendment.v1.0.1.md), y con las reglas propias de cada anfitrión. Son composiciones, no variantes o componentes nuevos. P-SLOTS NOT_APPLICABLE al patrón; conserva la aplicabilidad del anfitrión.
 
 ## Guía semántica normativa
 

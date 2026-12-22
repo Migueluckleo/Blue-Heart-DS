@@ -128,3 +128,23 @@ EXPLICIT_USER: la solicitud de normalización y su continuación autorizan traba
 D2 enmendada: una base ya declarada por `contract_id` junto con `amendment_id`, o por `base_contract`, es la primaria. El nombre del archivo solo decide si no hay base declarada. El CONFLICT previo de Dot/Icon Button queda RESOLVED: base `ICON-BUTTON-001`, con `DOT-001` en `applies_to`, sin alterar los aliases. Characters conserva Variables como base y no declara `extends_amendment`.
 
 La fase 2 repetida y las puertas de piloto y migración completa pasaron; los comprobantes íntegros se conservan en [amendment-migration](../output/amendment-migration/). El ajuste de `data_refs` en App Shell, Conversation Composer, Conversation Response, Stepper y Variables formaliza el JSON correctivo ya citado. Los JSON no cambian. Se exige QA exhaustivo de consumidores y grafos; el resultado final queda en esos comprobantes. Publicación e instalación permanecen expresamente fuera de alcance.
+
+## DEC-SECTION-HEADER-SINGLE-COMPONENT-001 · 2026-12-22
+
+EXPLICIT_USER: documentar el nuevo diseño, sustituir el Section Header del DS y entregarlo como un solo componente con atributos de encendido y apagado, sin variantes. DERIVED: Slots Status, General actions e Inputs; interruptores de región por el comportamiento de Figma con filas vacías; tokens propios en lugar de `body/*`. [Contrato v2.0.0](../specs/components/section-header.contract.v2.0.0.md). Sin publicación de biblioteca ni instalación de skills.
+
+## DEC-CONTROL-SIZING-DEFAULT-MEDIUM-001 · 2026-12-22
+
+EXPLICIT_USER: medium es el tamaño predeterminado de botones y campos de formulario en Figma y documentación. DERIVED: también en React, para que ambos destinos coincidan; las recetas con tamaño fijo lo declaran. [Norma v2.0.0](../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md).
+
+## DEC-SECTION-HEADER-SPACING-001 · 2026-12-22
+
+EXPLICIT_USER: se mantiene la regla única de 32 px entre Header y contenido. Section Header usa padding superior 0; App Shell no cambia. [SH-SPACE-01](../specs/components/section-header.contract.v2.0.0.md).
+
+## DEC-VARIABLES-SINGLE-SOURCE-001 · 2026-12-22
+
+EXPLICIT_USER: ante la doble definición de dos tokens de Section Header, eligió «Sacar una versión nueva del inventario general». DERIVED: v0.1.3 adopta los valores que ya fijaba Section Header v2.0.0, 32 y 0, y el JSON de la familia deja de repetirlos. [Contrato v0.1.3](../specs/foundations/blueheart-variables.contract.v0.1.3.md). Sin cambio en Figma, publicación ni instalación.
+
+## DEC-CONSUMPTION-DOCUMENT-LIMIT-001 · 2026-12-22
+
+EXPLICIT_USER: delegó la decisión sobre el límite de consulta. DERIVED: el valor predeterminado de `max_documents` pasa de 32 a 96. Con 32, 55 de 285 consultas probadas no respondían; con 96 quedan nueve: ocho superan el límite de bytes y una es la cobertura de tokens de Logos. La consulta resoluble más amplia, dependencias de Section Header, lee 70 documentos. Se conservan el máximo de 128 documentos y el de 2.000.000 bytes, que sigue acotando el volumen. Aplica en `scripts/consumer_graph.py` y en los paquetes que lo distribuyen.

@@ -6,7 +6,7 @@ Familia `DROPDOWN-ITEM-001` · API local 0.1.0 · categoría formularios.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md#guía-semántica-normativa).
 
 ### Tipos y anatomía
 
@@ -34,7 +34,7 @@ Show description y Show left icon están apagados por defecto en Figma; Descript
 
 Option tiene siete combinaciones por tamaño: default/hover/focus/disabled sin selección y default/hover/focus con selección. Son 21 variantes. Header tiene tres tamaños, sin elección. Divider solo medium/default/sin selección. Total: 25, no el producto de todos los ejes posibles.
 
-**DROPDOWN-ITEM-SIZE-01.** Las opciones de un mismo menú comparten tamaño. Small corresponde a un contexto denso si mantiene objetivos distinguibles; Medium es el punto de partida contextual del selector de escritorio; Large corresponde a un contexto más focalizado o de activación cómoda. No cambies tamaño para expresar prioridad. El API de DropdownItem conserva default Large; DropdownMenu y DropdownField pasan Medium por defecto. Search mantiene small cuando está presente.
+**DROPDOWN-ITEM-SIZE-01.** Las opciones de un mismo menú comparten tamaño. Small corresponde a un contexto denso si mantiene objetivos distinguibles; Medium es el tamaño predeterminado y corresponde al selector de escritorio; Large corresponde a un contexto más focalizado o de activación cómoda. No cambies tamaño para expresar prioridad. DropdownItem, DropdownMenu y DropdownField comparten el default Medium. Search mantiene small cuando está presente.
 
 ### Mapeo de propiedades
 
@@ -53,7 +53,7 @@ Conserva colores, tipografía, roles de iconos, estados y bindings delegados. El
 
 ## Uso sin backend
 
-Usa Option para elegir. Header y Divider organizan el contenido.
+Usa Option para elegir. Header y Divider organizan el contenido. El tamaño predeterminado es medium (40 px).
 
 ```tsx
 'use client';
@@ -124,7 +124,7 @@ export type DropdownItemProps = {
 Las firmas siguientes se extraen de las funciones, incluidos sus valores por defecto. Una prop sin asignación `=` es obligatoria o permanece undefined según su tipo; no se rellena con reglas de negocio.
 
 ```tsx
-DropdownItem: {entry,size='large',id,active,selected,onMouseDown,onActivate}: DropdownItemProps
+DropdownItem: {entry,size='medium',id,active,selected,onMouseDown,onActivate}: DropdownItemProps
 ```
 
 Props `on…` son callbacks locales. No atribuyen autorización, carga, guardado ni resultados de negocio.
@@ -142,9 +142,10 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 ## Fuentes y límites
 
 - [dropdown-item.contract.v1.0.0.md](../../../../specs/components/dropdown-item.contract.v1.0.0.md) · SHA-256 `19b5fb01a5e2a2e61cb5de983552f72435914b88c1d6d954748f5ddef19b79e3`.
-- [dropdown-item.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.1.md) · SHA-256 `72952a720612041dbc347c5e556bc117b53a335994cb37d93bc46587a10e3ec7`.
-- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4`.
-- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0`.
+- [dropdown-item.contextual-usage.amendment.v1.0.2.md](../../../../specs/components/dropdown-item.contextual-usage.amendment.v1.0.2.md) · SHA-256 `71571537a147d640b687d8dfd71b6e505056c2b001db30e27e4af0aa311987ff`.
+- [inputs-dropdowns.forms.amendment.v1.0.0.md](../../../../specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md) · SHA-256 `d47ed9eb4a20ae162bd2d327ca4890f3ff8a1fc3d6ffa03194bf9367f66744ce`.
+- [forms.app-shell.amendment.v1.0.0.md](../../../../specs/patterns/forms.app-shell.amendment.v1.0.0.md) · SHA-256 `b7fdfdfacfff174dfb024e9bd397300aa5f48ea7fcae35977f05f3bc68b36788`.
+- [desktop-control-sizing.amendment.v2.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · SHA-256 `4dbfcebf2b244558135330e934e7604fd13e9f5754e6c7b4ec9648da380835ce`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

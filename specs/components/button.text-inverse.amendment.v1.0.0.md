@@ -22,7 +22,7 @@ base_contract_id: BUTTON-001
 
 # Button Text Inverse
 
-El [set del Área de trabajo](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=23-1070) aporta las [variantes y aliases observados](../../sources/figma-snapshots/button-text-inverse-2026-12-04/source.json). La solicitud del 4 de diciembre de 2026 extiende [Buttons](buttons.contract.v1.0.0.md) con el eje `surface` en el [set Text oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=23-1070). La guía [de uso contextual vigente](buttons.contextual-usage.amendment.v1.0.3.md) conserva su precedencia para intención, jerarquía y teclado.
+El [set del Área de trabajo](https://www.figma.com/design/M7R0yrVYgJYGKB7JvJMd1C/AI-Blueheart-DS-%7C-Area-de-trabajo?node-id=23-1070) aporta las [variantes y aliases observados](../../sources/figma-snapshots/button-text-inverse-2026-12-04/source.json). La solicitud del 4 de diciembre de 2026 extiende [Buttons](buttons.contract.v1.0.0.md) con el eje `surface` en el [set Text oficial](https://www.figma.com/design/yZsIpXywybsPDytjolwcP4/AI-Blueheart-DS?node-id=23-1070). La guía [de uso contextual vigente](buttons.contextual-usage.amendment.v1.0.4.md) conserva su precedencia para intención, jerarquía y teclado.
 
 ## Configuración y comportamiento
 

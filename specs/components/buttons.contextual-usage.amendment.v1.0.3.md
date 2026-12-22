@@ -5,7 +5,8 @@ amendment_id: BUTTON-CONTEXTUAL-USAGE-INVERSE-001
 name: Buttons · Uso contextual
 type: amendment
 version: 1.0.3
-status: APPROVED
+status: SUPERSEDED
+superseded_by: BUTTON-CONTEXTUAL-USAGE-SIZING-001
 last_updated: 2026-12-04
 base_contract: specs/components/buttons.contract.v1.0.0.md
 applies_to: [BUTTON-001]

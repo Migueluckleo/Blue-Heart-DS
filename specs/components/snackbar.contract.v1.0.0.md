@@ -50,6 +50,8 @@ El texto se anuncia mediante una región persistente `role="status"`, `aria-live
 
 ## Guía semántica normativa
 
+La [guía contextual aprobada](snackbar.contextual-usage.amendment.v1.0.0.md) y los [patrones de feedback](../patterns/feedback.contextual-temporary.amendment.v1.0.0.md) amplían elección, contenido, controles y composición; conservan la receta técnica, datos, tokens y API vigentes.
+
 Usa Snackbar para confirmar el resultado de una acción inmediata que puede dejarse pasar, por ejemplo al guardar un borrador. Escribe qué ocurrió y, si ayuda, identifica el registro afectado. Reserva el único CTA para una acción breve y directa, como Deshacer, y conserva el control de cierre cuando haya CTA. Usa inline para una línea y stacked cuando el texto requiera dos líneas o el CTA necesite más espacio. Para un error o un mensaje que exija lectura, utiliza un aviso persistente junto al contenido afectado.
 
 ## Description exacta

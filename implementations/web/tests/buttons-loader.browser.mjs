@@ -42,7 +42,7 @@ try {
   const control = page.locator('#demo-primary');
   assert.equal(await control.locator('svg').count(),1);
   const height = (await control.boundingBox()).height;
-  assert.equal(height,48);
+  assert.equal(height,40);
   const font = await control.evaluate(el => getComputedStyle(el).fontFamily);
   assert.match(font, /Manrope Variable/);
   const themeSelect = page.getByRole('combobox',{name:'Tema'});
@@ -66,7 +66,7 @@ try {
   assert.equal(await control.getAttribute('aria-disabled'),'true');
   const spinner = control.locator('[data-blueheart=loader]');
   assert.equal(await spinner.getAttribute('data-color'),'on-color');
-  assert.equal((await spinner.boundingBox()).width,24);
+  assert.equal((await spinner.boundingBox()).width,20);
   await page.keyboard.press('Enter');
   await control.evaluate(el => el.click());
   assert.match(await page.locator('#demo-activations').innerText(),/Activaciones locales: 1/);
@@ -346,7 +346,7 @@ try {
   const amountField = amountRoot.locator('.bh-input-field');
   assert.equal(await amountRoot.getAttribute('data-filled'),'false');
   assert.equal(await amount.getAttribute('required'),'');
-  assert.equal((await amountField.boundingBox()).height,48);
+  assert.equal((await amountField.boundingBox()).height,40);
   assert.equal(await amountRoot.locator('[data-blueheart=badge]').textContent(),'MXN');
   const inputEmptyBorderContrast = await amountField.evaluate(el => {
     const style = getComputedStyle(el);
@@ -387,11 +387,11 @@ try {
   assert.equal(await section.locator('.bh-section-header-inputs input').count(),5);
   assert.equal(await section.getByRole('textbox',{name:'Periodo',exact:true}).count(),1);
   assert.equal(await section.locator('[aria-current=page]').textContent(),'Comprobantes');
-  const settings = section.getByRole('button',{name:'Configurar filtros'});
+  const settings = section.getByRole('button',{name:'Configurar listado'});
   assert.equal(await settings.getAttribute('data-variant'),'secondary');
   await settings.focus();
   await page.keyboard.press('Space');
-  assert.equal(await page.locator('#demo-section-action-status').textContent(),'Configuración de filtros abierta.');
+  assert.equal(await page.locator('#demo-section-action-status').textContent(),'Configuración del listado abierta.');
   const brandSwitch = page.getByRole('checkbox',{name:'Mostrar el logo en lugar del título'});
   await brandSwitch.focus();
   await page.keyboard.press('Space');
@@ -402,10 +402,10 @@ try {
     const rect = img.getBoundingClientRect();
     return [rect.width, rect.height, img.naturalWidth > 0];
   });
-  assert.deepEqual(brandMetrics,[87,32,true]);
+  assert.deepEqual(brandMetrics,[65,24,true]);
   assert.equal(await brandHeading.textContent(),'');
   assert.equal(await section.count(),0);
-  assert.equal(await brandHeading.locator('xpath=ancestor::header').getByRole('button',{name:'Configurar filtros'}).count(),1);
+  assert.equal(await brandHeading.locator('xpath=ancestor::header').getByRole('button',{name:'Configurar listado'}).count(),1);
   await page.keyboard.press('Space');
   assert.equal(await section.count(),1);
   assert.equal(await brandHeading.count(),0);

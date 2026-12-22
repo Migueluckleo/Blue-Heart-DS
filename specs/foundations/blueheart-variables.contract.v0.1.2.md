@@ -3,7 +3,8 @@ contract_schema: sdd-project/0.2
 contract_id: FOUNDATIONS-BLUEHEART-VARIABLES-001
 name: Variables BlueHeart en tres colecciones
 type: tokens
-status: DELEGATED_FOR_BUILD
+status: SUPERSEDED
+superseded_by: specs/foundations/blueheart-variables.contract.v0.1.3.md
 version: 0.1.2
 last_updated: 2026-11-11
 slot_applicability: NOT_APPLICABLE

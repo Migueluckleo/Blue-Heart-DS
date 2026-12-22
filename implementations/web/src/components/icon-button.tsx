@@ -28,7 +28,7 @@ export type IconButtonProps = Omit<ComponentPropsWithoutRef<'button'>,
   previewState?: Exclude<IconButtonState, 'disabled'>;
 };
 
-export function IconButton({label, variant = 'primary', surface = 'default', size = 'large', selected, icon: Glyph = BellIcon,
+export function IconButton({label, variant = 'primary', surface = 'default', size = 'medium', selected, icon: Glyph = BellIcon,
   showBadge = false, badgeCount, badgeMaxCount, disabled = false, previewState, className, ...attrs}: IconButtonProps) {
   const [hover, setHover] = useState(false);
   const [pressed, setPressed] = useState(false);

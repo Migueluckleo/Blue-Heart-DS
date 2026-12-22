@@ -1,0 +1,2077 @@
+{
+ "fileKey": "9joCtnaaFn4M9SUabOjdBz",
+ "node": "1404:39799",
+ "capturedOn": "2026-12-22",
+ "role": "READ_ONLY_SOURCE",
+ "configurations": [
+  {
+   "id": "1404:39142",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    236
+   ],
+   "layoutMode": "VERTICAL",
+   "itemSpacing": 16,
+   "layoutSizingHorizontal": "FIXED",
+   "layoutSizingVertical": "HUG",
+   "paddingTop": 32,
+   "paddingLeft": 0,
+   "minWidth": null,
+   "maxWidth": null,
+   "strokeBottomWeight": 1,
+   "bindings": {
+    "itemSpacing": "section-header/spacing/section-gap",
+    "paddingLeft": "body/spacing/null",
+    "paddingTop": "body/spacing/xl",
+    "paddingRight": "body/spacing/null",
+    "paddingBottom": "body/spacing/xl",
+    "topLeftRadius": "body/radius/null",
+    "topRightRadius": "body/radius/null",
+    "bottomLeftRadius": "body/radius/null",
+    "bottomRightRadius": "body/radius/null",
+    "strokes": "body/color/stroke/secondary"
+   },
+   "children": [
+    {
+     "id": "1404:39228",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "layoutMode": "HORIZONTAL",
+     "itemSpacing": 16,
+     "layoutSizingHorizontal": "FILL",
+     "layoutSizingVertical": "HUG",
+     "paddingTop": 0,
+     "paddingLeft": 0,
+     "minWidth": null,
+     "maxWidth": null,
+     "strokeBottomWeight": 1,
+     "bindings": {},
+     "children": [
+      {
+       "id": "1404:39145",
+       "name": "Breadcrumb",
+       "type": "INSTANCE",
+       "size": [
+        1155,
+        20
+       ],
+       "layoutMode": "HORIZONTAL",
+       "itemSpacing": 8,
+       "layoutSizingHorizontal": "FILL",
+       "layoutSizingVertical": "HUG",
+       "paddingTop": 0,
+       "paddingLeft": 0,
+       "minWidth": null,
+       "maxWidth": null,
+       "strokeBottomWeight": 1,
+       "main": [
+        "Breadcrumb",
+        "levels=2"
+       ]
+      },
+      {
+       "id": "1404:39223",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "layoutMode": "HORIZONTAL",
+       "itemSpacing": 4,
+       "layoutSizingHorizontal": "HUG",
+       "layoutSizingVertical": "HUG",
+       "paddingTop": 0,
+       "paddingLeft": 8,
+       "minWidth": null,
+       "maxWidth": null,
+       "strokeBottomWeight": 1,
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39143",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      79
+     ],
+     "layoutMode": "HORIZONTAL",
+     "itemSpacing": 32,
+     "layoutSizingHorizontal": "FILL",
+     "layoutSizingVertical": "HUG",
+     "paddingTop": 0,
+     "paddingLeft": 0,
+     "minWidth": 358,
+     "maxWidth": null,
+     "strokeBottomWeight": 1,
+     "bindings": {
+      "itemSpacing": "section-header/spacing/content-wrap-gap",
+      "counterAxisSpacing": "section-header/spacing/content-wrap-gap",
+      "minWidth": "section-header/size/content-min-width"
+     },
+     "children": [
+      {
+       "id": "1404:39144",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        79
+       ],
+       "layoutMode": "VERTICAL",
+       "itemSpacing": 8,
+       "layoutSizingHorizontal": "FILL",
+       "layoutSizingVertical": "HUG",
+       "paddingTop": 0,
+       "paddingLeft": 0,
+       "minWidth": 358,
+       "maxWidth": null,
+       "strokeBottomWeight": 1,
+       "bindings": {
+        "itemSpacing": "section-header/spacing/heading-gap",
+        "minWidth": "section-header/size/content-min-width"
+       },
+       "children": [
+        {
+         "id": "1404:39146",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "layoutMode": "NONE",
+         "itemSpacing": 0,
+         "layoutSizingHorizontal": "FIXED",
+         "layoutSizingVertical": "FIXED",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39147",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "layoutMode": "HORIZONTAL",
+         "itemSpacing": 0,
+         "layoutSizingHorizontal": "HUG",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": 554,
+         "strokeBottomWeight": 1,
+         "bindings": {
+          "maxWidth": "section-header/size/title-max-width"
+         },
+         "children": [
+          {
+           "id": "1404:39148",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ],
+           "layoutSizingHorizontal": "FILL",
+           "layoutSizingVertical": "HUG",
+           "minWidth": null,
+           "maxWidth": null,
+           "bindings": {
+            "fills": "section-header/color/text/primary-default",
+            "letterSpacing": "section-header/font/letter-spacing",
+            "fontSize": "section-header/font/title-size",
+            "fontStyle": "section-header/font/title-style",
+            "fontFamily": "section-header/font/family"
+           },
+           "characters": "Lorem ipsum dolor sit amet"
+          }
+         ]
+        },
+        {
+         "id": "1404:39149",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ],
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "minWidth": null,
+         "maxWidth": null,
+         "bindings": {
+          "fills": "section-header/color/text/primary-default",
+          "letterSpacing": "section-header/font/letter-spacing",
+          "fontSize": "section-header/font/body-size",
+          "fontStyle": "section-header/font/body-style",
+          "fontFamily": "section-header/font/family"
+         },
+         "characters": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat."
+        }
+       ]
+      },
+      {
+       "id": "1404:39150",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "layoutMode": "VERTICAL",
+       "itemSpacing": 8,
+       "layoutSizingHorizontal": "FIXED",
+       "layoutSizingVertical": "HUG",
+       "paddingTop": 0,
+       "paddingLeft": 0,
+       "minWidth": null,
+       "maxWidth": null,
+       "strokeBottomWeight": 1,
+       "bindings": {
+        "itemSpacing": "body/spacing/sm",
+        "width": "section-header/size/metadata-width"
+       },
+       "children": [
+        {
+         "id": "1404:39152",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ],
+         "layoutSizingHorizontal": "HUG",
+         "layoutSizingVertical": "HUG",
+         "minWidth": null,
+         "maxWidth": null,
+         "bindings": {
+          "fills": "section-header/color/text/metadata-default",
+          "letterSpacing": "section-header/font/letter-spacing",
+          "fontSize": "section-header/font/body-size",
+          "fontStyle": "section-header/font/body-style",
+          "fontFamily": "section-header/font/family"
+         },
+         "characters": "Fecha de actualización: 9 Nov, 2026"
+        },
+        {
+         "id": "1404:39229",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "layoutMode": "HORIZONTAL",
+         "itemSpacing": 0,
+         "layoutSizingHorizontal": "HUG",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "bindings": {},
+         "children": [
+          {
+           "id": "1404:39230",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "layoutMode": "HORIZONTAL",
+           "itemSpacing": 16,
+           "layoutSizingHorizontal": "HUG",
+           "layoutSizingVertical": "HUG",
+           "paddingTop": 0,
+           "paddingLeft": 0,
+           "minWidth": null,
+           "maxWidth": null,
+           "strokeBottomWeight": 1,
+           "bindings": {
+            "itemSpacing": "section-header/spacing/section-gap"
+           },
+           "children": [
+            {
+             "id": "1404:39231",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "layoutMode": "HORIZONTAL",
+             "itemSpacing": 0,
+             "layoutSizingHorizontal": "FIXED",
+             "layoutSizingVertical": "FIXED",
+             "paddingTop": 0,
+             "paddingLeft": 0,
+             "minWidth": null,
+             "maxWidth": null,
+             "strokeBottomWeight": 1,
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39232",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "layoutMode": "HORIZONTAL",
+             "itemSpacing": 8,
+             "layoutSizingHorizontal": "HUG",
+             "layoutSizingVertical": "FIXED",
+             "paddingTop": 8,
+             "paddingLeft": 16,
+             "minWidth": null,
+             "maxWidth": null,
+             "strokeBottomWeight": 1,
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39153",
+     "name": "Main actions",
+     "type": "FRAME",
+     "size": [
+      1225,
+      40
+     ],
+     "layoutMode": "HORIZONTAL",
+     "itemSpacing": 16,
+     "layoutSizingHorizontal": "FILL",
+     "layoutSizingVertical": "HUG",
+     "paddingTop": 0,
+     "paddingLeft": 0,
+     "minWidth": null,
+     "maxWidth": null,
+     "strokeBottomWeight": 1,
+     "bindings": {
+      "itemSpacing": "section-header/spacing/section-gap"
+     },
+     "children": [
+      {
+       "id": "1404:39240",
+       "name": "Inputs",
+       "type": "FRAME",
+       "size": [
+        1225,
+        40
+       ],
+       "layoutMode": "GRID",
+       "itemSpacing": 16,
+       "layoutSizingHorizontal": "FILL",
+       "layoutSizingVertical": "HUG",
+       "paddingTop": 0,
+       "paddingLeft": 0,
+       "minWidth": null,
+       "maxWidth": null,
+       "strokeBottomWeight": 1,
+       "bindings": {
+        "itemSpacing": "section-header/spacing/section-gap"
+       },
+       "children": [
+        {
+         "id": "1404:39241",
+         "name": "Input 1",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "layoutMode": "VERTICAL",
+         "itemSpacing": 8,
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39242",
+         "name": "Input 2",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "layoutMode": "VERTICAL",
+         "itemSpacing": 8,
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39243",
+         "name": "Input 3",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "layoutMode": "VERTICAL",
+         "itemSpacing": 8,
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39244",
+         "name": "Input 4",
+         "type": "INSTANCE",
+         "size": [
+          232.19998168945312,
+          40
+         ],
+         "layoutMode": "VERTICAL",
+         "itemSpacing": 8,
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39245",
+         "name": "Input 5",
+         "type": "INSTANCE",
+         "size": [
+          232.19998168945312,
+          40
+         ],
+         "layoutMode": "VERTICAL",
+         "itemSpacing": 8,
+         "layoutSizingHorizontal": "FILL",
+         "layoutSizingVertical": "HUG",
+         "paddingTop": 0,
+         "paddingLeft": 0,
+         "minWidth": null,
+         "maxWidth": null,
+         "strokeBottomWeight": 1,
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39516",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    227
+   ],
+   "children": [
+    {
+     "id": "1404:39517",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39518",
+       "name": "Breadcrumb",
+       "type": "INSTANCE",
+       "size": [
+        1155,
+        20
+       ],
+       "main": [
+        "Breadcrumb",
+        "levels=2"
+       ]
+      },
+      {
+       "id": "1404:39519",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39520",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      70
+     ],
+     "children": [
+      {
+       "id": "1404:39521",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        70
+       ],
+       "children": [
+        {
+         "id": "1404:39522",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39523",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39693",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39525",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39526",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "children": [
+        {
+         "id": "1404:39527",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        },
+        {
+         "id": "1404:39528",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "children": [
+          {
+           "id": "1404:39529",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "children": [
+            {
+             "id": "1404:39530",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39531",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39532",
+     "name": "Main actions",
+     "type": "FRAME",
+     "size": [
+      1225,
+      40
+     ],
+     "children": [
+      {
+       "id": "1404:39533",
+       "name": "Inputs",
+       "type": "FRAME",
+       "size": [
+        1225,
+        40
+       ],
+       "children": [
+        {
+         "id": "1404:39534",
+         "name": "Input 1",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39535",
+         "name": "Input 2",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39536",
+         "name": "Input 3",
+         "type": "INSTANCE",
+         "size": [
+          232.1999969482422,
+          40
+         ],
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39537",
+         "name": "Input 4",
+         "type": "INSTANCE",
+         "size": [
+          232.19998168945312,
+          40
+         ],
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        },
+        {
+         "id": "1404:39538",
+         "name": "Input 5",
+         "type": "INSTANCE",
+         "size": [
+          232.19998168945312,
+          40
+         ],
+         "main": [
+          "Input/empty",
+          "size=medium, status=default"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39287",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    180
+   ],
+   "children": [
+    {
+     "id": "1404:39288",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39289",
+       "name": "Breadcrumb",
+       "type": "INSTANCE",
+       "size": [
+        1155,
+        20
+       ],
+       "main": [
+        "Breadcrumb",
+        "levels=2"
+       ]
+      },
+      {
+       "id": "1404:39290",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39291",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      79
+     ],
+     "children": [
+      {
+       "id": "1404:39292",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        79
+       ],
+       "children": [
+        {
+         "id": "1404:39293",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39294",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "children": [
+          {
+           "id": "1404:39295",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39296",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39297",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "children": [
+        {
+         "id": "1404:39298",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        },
+        {
+         "id": "1404:39299",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "children": [
+          {
+           "id": "1404:39300",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "children": [
+            {
+             "id": "1404:39301",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39302",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39539",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    171
+   ],
+   "children": [
+    {
+     "id": "1404:39540",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39541",
+       "name": "Breadcrumb",
+       "type": "INSTANCE",
+       "size": [
+        1155,
+        20
+       ],
+       "main": [
+        "Breadcrumb",
+        "levels=2"
+       ]
+      },
+      {
+       "id": "1404:39542",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39543",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      70
+     ],
+     "children": [
+      {
+       "id": "1404:39544",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        70
+       ],
+       "children": [
+        {
+         "id": "1404:39545",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39546",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39704",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39548",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39549",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "children": [
+        {
+         "id": "1404:39550",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        },
+        {
+         "id": "1404:39551",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "children": [
+          {
+           "id": "1404:39552",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "children": [
+            {
+             "id": "1404:39553",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39554",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39442",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    180
+   ],
+   "children": [
+    {
+     "id": "1404:39443",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39445",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39446",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      79
+     ],
+     "children": [
+      {
+       "id": "1404:39447",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        79
+       ],
+       "children": [
+        {
+         "id": "1404:39448",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39449",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "children": [
+          {
+           "id": "1404:39450",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39451",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39452",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "children": [
+        {
+         "id": "1404:39453",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        },
+        {
+         "id": "1404:39454",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "children": [
+          {
+           "id": "1404:39455",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "children": [
+            {
+             "id": "1404:39456",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39457",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39555",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    171
+   ],
+   "children": [
+    {
+     "id": "1404:39556",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39557",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39558",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      70
+     ],
+     "children": [
+      {
+       "id": "1404:39559",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        70
+       ],
+       "children": [
+        {
+         "id": "1404:39560",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39561",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39715",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39563",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39564",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        67
+       ],
+       "children": [
+        {
+         "id": "1404:39565",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        },
+        {
+         "id": "1404:39566",
+         "name": "General actions layout",
+         "type": "FRAME",
+         "size": [
+          188,
+          40
+         ],
+         "children": [
+          {
+           "id": "1404:39567",
+           "name": "General actions",
+           "type": "FRAME",
+           "size": [
+            188,
+            40
+           ],
+           "children": [
+            {
+             "id": "1404:39568",
+             "name": "Settings",
+             "type": "INSTANCE",
+             "size": [
+              40,
+              40
+             ],
+             "main": [
+              "Icon Button/secondary",
+              "size=medium, selected=false, state=default"
+             ]
+            },
+            {
+             "id": "1404:39569",
+             "name": "General action",
+             "type": "INSTANCE",
+             "size": [
+              132,
+              40
+             ],
+             "main": [
+              "Button/primary",
+              "size=medium, state=default"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39477",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    180
+   ],
+   "children": [
+    {
+     "id": "1404:39478",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39479",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39480",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      79
+     ],
+     "children": [
+      {
+       "id": "1404:39481",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        79
+       ],
+       "children": [
+        {
+         "id": "1404:39482",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39483",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "children": [
+          {
+           "id": "1404:39484",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39485",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39486",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        19
+       ],
+       "children": [
+        {
+         "id": "1404:39487",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39570",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    171
+   ],
+   "children": [
+    {
+     "id": "1404:39571",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39572",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39573",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      70
+     ],
+     "children": [
+      {
+       "id": "1404:39574",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        899,
+        70
+       ],
+       "children": [
+        {
+         "id": "1404:39575",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39576",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39726",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1404:39578",
+         "name": "Description",
+         "type": "TEXT",
+         "size": [
+          899,
+          38
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1404:39579",
+       "name": "Metadata",
+       "type": "FRAME",
+       "size": [
+        294,
+        19
+       ],
+       "children": [
+        {
+         "id": "1404:39580",
+         "name": "Updated",
+         "type": "TEXT",
+         "size": [
+          229,
+          19
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39502",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    134
+   ],
+   "children": [
+    {
+     "id": "1404:39503",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39504",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39505",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      33
+     ],
+     "children": [
+      {
+       "id": "1404:39506",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        1225,
+        33
+       ],
+       "children": [
+        {
+         "id": "1404:39507",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39508",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "children": [
+          {
+           "id": "1404:39509",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39768",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    98
+   ],
+   "children": [
+    {
+     "id": "1404:39771",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      33
+     ],
+     "children": [
+      {
+       "id": "1404:39772",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        1225,
+        33
+       ],
+       "children": [
+        {
+         "id": "1404:39773",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39774",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          309,
+          33
+         ],
+         "children": [
+          {
+           "id": "1404:39775",
+           "name": "Title",
+           "type": "TEXT",
+           "size": [
+            309,
+            33
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39581",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    125
+   ],
+   "children": [
+    {
+     "id": "1404:39582",
+     "name": "Frame 27",
+     "type": "FRAME",
+     "size": [
+      1225,
+      20
+     ],
+     "children": [
+      {
+       "id": "1404:39583",
+       "name": "Badge",
+       "type": "INSTANCE",
+       "size": [
+        54,
+        20
+       ],
+       "main": [
+        "Badge",
+        "type=success, size=small"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1404:39584",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      24
+     ],
+     "children": [
+      {
+       "id": "1404:39585",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        1225,
+        24
+       ],
+       "children": [
+        {
+         "id": "1404:39586",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39587",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39737",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1404:39776",
+   "name": "Section Header",
+   "type": "FRAME",
+   "size": [
+    1225,
+    89
+   ],
+   "children": [
+    {
+     "id": "1404:39779",
+     "name": "Content",
+     "type": "FRAME",
+     "size": [
+      1225,
+      24
+     ],
+     "children": [
+      {
+       "id": "1404:39780",
+       "name": "Heading",
+       "type": "FRAME",
+       "size": [
+        1225,
+        24
+       ],
+       "children": [
+        {
+         "id": "1404:39781",
+         "name": "Beni y Navi",
+         "type": "INSTANCE",
+         "size": [
+          87,
+          32
+         ],
+         "visible": false,
+         "main": [
+          "Beni y Navi",
+          "product=Beni, Firma=Sin firma"
+         ]
+        },
+        {
+         "id": "1404:39782",
+         "name": "Title width",
+         "type": "FRAME",
+         "size": [
+          65,
+          24
+         ],
+         "children": [
+          {
+           "id": "1404:39783",
+           "name": "Beni y Navi",
+           "type": "INSTANCE",
+           "size": [
+            65,
+            24
+           ],
+           "main": [
+            "Beni y Navi",
+            "product=Beni, Firma=Sin firma"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

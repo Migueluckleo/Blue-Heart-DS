@@ -6,7 +6,7 @@ Familia `ICON-BUTTON-001` · API local 0.1.0 · categoría acción.
 
 ## Guía semántica normativa
 
-Fuente: [guía del contrato](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md#guía-semántica-normativa).
+Fuente: [guía del contrato](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.1.md#guía-semántica-normativa).
 
 ### Elegir acción, jerarquía y contenido
 
@@ -28,10 +28,10 @@ Fuente: [guía del contrato](../../../../specs/components/icon-button.contextual
 | Size React/Figma | Control / glyph | Contexto y Dot |
 |---|---|---|
 | small | 32×32 / 16 px | Acciones repetidas de fila o barra compacta de escritorio, con separación y nombres claros. Dot notification 8 px sin número. |
-| medium | 40×40 / 20 px | Densidad intermedia coherente con controles vecinos. Dot count medium, alto 16 px. |
+| medium | 40×40 / 20 px | **Tamaño predeterminado** en Figma y React. Densidad normal, coherente con controles vecinos. Dot count medium, alto 16 px. |
 | large | 48×48 / 24 px | Composición que necesita esa escala, como acciones del Header. Dot count large, alto 20 px. |
 
-**ICON-SIZE-01.** Tamaño no expresa prioridad ni severidad. La API usa medium, no middle. Para uso táctil, medium/small necesitan objetivo activable real ampliado o elegir large. Padding de un wrapper no garantiza activación en toda esa área; no inventar prop touchTargets. Conservar radio 8 y centrado; no reducir el control para encajar más acciones.
+**ICON-SIZE-01.** El tamaño predeterminado es `medium`; declara `small` o `large` cuando el contexto o una receta lo pidan. Tamaño no expresa prioridad ni severidad. La API usa medium, no middle. Para uso táctil, medium/small necesitan objetivo activable real ampliado o elegir large. Padding de un wrapper no garantiza activación en toda esa área; no inventar prop touchTargets. Conservar radio 8 y centrado; no reducir el control para encajar más acciones.
 
 ### Default, Hover, Pressed, Focus, Disabled y Selected
 
@@ -59,7 +59,7 @@ Fuente: [guía del contrato](../../../../specs/components/icon-button.contextual
 
 ## Uso sin backend
 
-Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface="inverse" y verifica los cinco estados. En composiciones desktop usa size="medium". Reserva small para controles locales de menor jerarquía y respeta las recetas de composición específicas.
+Alterna notificaciones con teclado y comprueba el nombre accesible. En una superficie oscura usa Ghost con surface="inverse" y verifica los cinco estados. El tamaño predeterminado es medium (40 px). Reserva small para controles locales de menor jerarquía y declara el tamaño que fije una receta.
 
 ```tsx
 'use client';
@@ -129,7 +129,7 @@ export type IconButtonProps = Omit<ComponentPropsWithoutRef<'button'>,
 Las firmas siguientes se extraen de las funciones, incluidos sus valores por defecto. Una prop sin asignación `=` es obligatoria o permanece undefined según su tipo; no se rellena con reglas de negocio.
 
 ```tsx
-IconButton: {label, variant = 'primary', surface = 'default', size = 'large', selected, icon: Glyph = BellIcon,
+IconButton: {label, variant = 'primary', surface = 'default', size = 'medium', selected, icon: Glyph = BellIcon,
   showBadge = false, badgeCount, badgeMaxCount, disabled = false, previewState, className, ...attrs}: IconButtonProps
 ```
 
@@ -147,13 +147,13 @@ Los ejemplos que usan estado/eventos requieren `'use client'`. Los datos seriali
 
 ## Fuentes y límites
 
-- [icon-button.contract.v1.0.0.md](../../../../specs/components/icon-button.contract.v1.0.0.md) · SHA-256 `3f2efead4b9838587c960cb3d9d5194165512d6ab270690630ecf046ccdd0b03`.
+- [icon-button.contract.v1.0.0.md](../../../../specs/components/icon-button.contract.v1.0.0.md) · SHA-256 `7a97ed6a39e3675c4337c24119d0d949b1416eb4306dfe134554d0f8a0e0db63`.
 - [tables-pagination-selection.amendment.v1.0.0.md](../../../../specs/patterns/tables-pagination-selection.amendment.v1.0.0.md) · SHA-256 `e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326`.
 - [icon-button.ghost-inverse.amendment.v1.0.0.md](../../../../specs/components/icon-button.ghost-inverse.amendment.v1.0.0.md) · SHA-256 `4446963f3931f2f0f79dd463f435fd05f32dbc6699f9258b0f1b3a720c340777`.
-- [icon-button.contextual-usage.amendment.v1.0.0.md](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.0.md) · SHA-256 `aee8d4b0e392b8205e931f5317b8ba65b2f2f309128071e3a8fc1d49052e6a2b`.
-- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41`.
-- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb`.
-- [desktop-control-sizing.amendment.v1.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v1.0.0.md) · SHA-256 `a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48`.
+- [icon-button.contextual-usage.amendment.v1.0.1.md](../../../../specs/components/icon-button.contextual-usage.amendment.v1.0.1.md) · SHA-256 `568a4afec2639b6138dfd878367f5a48659aef093c70d4c0dc4354b4a02d72d0`.
+- [dot-icon-button.signals-actions.amendment.v1.0.0.md](../../../../specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md) · SHA-256 `467f7395b693f09b9afc4d4f26acb7f0a086de04b5496bc7647be75c7d4e39e6`.
+- [buttons.actions.amendment.v1.0.1.md](../../../../specs/patterns/buttons.actions.amendment.v1.0.1.md) · SHA-256 `7046096b361910dc684abff60a20f3b7f823a86210957bc981be2c1d92016816`.
+- [desktop-control-sizing.amendment.v2.0.0.md](../../../../specs/patterns/desktop-control-sizing.amendment.v2.0.0.md) · SHA-256 `4dbfcebf2b244558135330e934e7604fd13e9f5754e6c7b4ec9648da380835ce`.
 
 Las enmiendas sustituyen solo su alcance explícito. Los estados de aprobación, auditoría y excepciones visuales permanecen en esas fuentes. La API web inicial no certifica identidad pixel a pixel ni conformidad WCAG completa.
 

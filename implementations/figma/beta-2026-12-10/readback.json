@@ -1,0 +1,3828 @@
+{
+  "status": "PASS",
+  "fileKey": "yZsIpXywybsPDytjolwcP4",
+  "contract": "specs/components/beta.contract.v1.0.0.md",
+  "set": "1144:157",
+  "build": {
+    "status": "BUILT",
+    "page": "1144:126",
+    "set": "1144:157",
+    "key": "6928c749540d75247ff81b98979f7b9b2f5660ea",
+    "default": "1144:127",
+    "created": [
+      "1144:126",
+      "1144:127",
+      "1144:128",
+      "1144:130",
+      "1144:131",
+      "1144:132",
+      "1144:134",
+      "1144:135",
+      "1144:136",
+      "1144:138",
+      "1144:139",
+      "1144:141",
+      "1144:142",
+      "1144:143",
+      "1144:145",
+      "1144:146",
+      "1144:147",
+      "1144:149",
+      "1144:150",
+      "1144:152",
+      "1144:153",
+      "1144:154",
+      "1144:156",
+      "1144:157"
+    ],
+    "icon": {
+      "flask": "1144:7",
+      "sparkle": "1144:50"
+    },
+    "properties": {
+      "Etiqueta#1144:0": {
+        "type": "TEXT",
+        "defaultValue": "Beta"
+      },
+      "Ícono#1144:9": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "1144:7",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "9875f7912201b8e74832d05b617fe3d7bcab867e"
+          },
+          {
+            "type": "COMPONENT",
+            "key": "3414eb9e305b9e7c210ca16b214554b7bf7a9f4b"
+          },
+          {
+            "type": "COMPONENT",
+            "key": "27a1505b305b840d0fc0badc2ee7dc434ad49221"
+          }
+        ]
+      },
+      "Mostrar ícono#1144:18": {
+        "type": "BOOLEAN",
+        "defaultValue": true
+      },
+      "Variante": {
+        "type": "VARIANT",
+        "defaultValue": "Claro",
+        "variantOptions": [
+          "Claro",
+          "Sobre color"
+        ]
+      },
+      "Tamaño": {
+        "type": "VARIANT",
+        "defaultValue": "Small",
+        "variantOptions": [
+          "Small",
+          "Medium",
+          "Compacto",
+          "Large"
+        ]
+      }
+    },
+    "modes": [
+      {
+        "name": "Contable",
+        "modeId": "6:20"
+      },
+      {
+        "name": "Administrativo",
+        "modeId": "6:21"
+      },
+      {
+        "name": "Servicios",
+        "modeId": "6:22"
+      },
+      {
+        "name": "Personas",
+        "modeId": "6:23"
+      }
+    ],
+    "variables": {
+      "VariableID:2339:233": {
+        "id": "VariableID:1144:98",
+        "name": "beta/color/bg/start",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:210"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:180"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:210"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:180"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-start)"
+        }
+      },
+      "VariableID:2339:234": {
+        "id": "VariableID:1144:99",
+        "name": "beta/color/bg/end",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-end)"
+        }
+      },
+      "VariableID:2339:236": {
+        "id": "VariableID:1144:100",
+        "name": "beta/color/text/default",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-color-text-default)"
+        }
+      },
+      "VariableID:2339:237": {
+        "id": "VariableID:1144:101",
+        "name": "beta/color/bg/on-color",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-on-color)"
+        }
+      },
+      "VariableID:2339:238": {
+        "id": "VariableID:1144:102",
+        "name": "beta/color/text/on-color",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-color-text-on-color)"
+        }
+      },
+      "VariableID:2372:100": {
+        "id": "VariableID:1144:103",
+        "name": "beta/spacing/none",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-none)"
+        }
+      },
+      "VariableID:2372:101": {
+        "id": "VariableID:1144:104",
+        "name": "beta/spacing/inline",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-inline)"
+        }
+      },
+      "VariableID:2372:102": {
+        "id": "VariableID:1144:105",
+        "name": "beta/spacing/compact",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-compact)"
+        }
+      },
+      "VariableID:2372:105": {
+        "id": "VariableID:1144:106",
+        "name": "beta/radius/container",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-radius-container)"
+        }
+      },
+      "VariableID:2372:107": {
+        "id": "VariableID:1144:107",
+        "name": "beta/size/height-small",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-small)"
+        }
+      },
+      "VariableID:2372:108": {
+        "id": "VariableID:1144:108",
+        "name": "beta/size/height-medium",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-medium)"
+        }
+      },
+      "VariableID:2372:109": {
+        "id": "VariableID:1144:109",
+        "name": "beta/size/compact",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-compact)"
+        }
+      },
+      "VariableID:2372:110": {
+        "id": "VariableID:1144:110",
+        "name": "beta/size/icon-small",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-icon-small)"
+        }
+      },
+      "VariableID:2372:111": {
+        "id": "VariableID:1144:111",
+        "name": "beta/size/icon-regular",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-icon-regular)"
+        }
+      },
+      "VariableID:2372:112": {
+        "id": "VariableID:1144:112",
+        "name": "beta/font/size-small",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-small)"
+        }
+      },
+      "VariableID:2372:113": {
+        "id": "VariableID:1144:113",
+        "name": "beta/font/size-medium",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-medium)"
+        }
+      },
+      "VariableID:2372:114": {
+        "id": "VariableID:1144:114",
+        "name": "beta/font/line-height-small",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-small)"
+        }
+      },
+      "VariableID:2372:115": {
+        "id": "VariableID:1144:115",
+        "name": "beta/font/line-height-medium",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-medium)"
+        }
+      },
+      "VariableID:2372:116": {
+        "id": "VariableID:1144:116",
+        "name": "beta/font/letter-spacing",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-letter-spacing)"
+        }
+      },
+      "VariableID:2372:117": {
+        "id": "VariableID:1144:117",
+        "name": "beta/font/family",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-family)"
+        }
+      },
+      "VariableID:2372:118": {
+        "id": "VariableID:1144:118",
+        "name": "beta/font/label-style",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-label-style)"
+        }
+      },
+      "VariableID:2381:2": {
+        "id": "VariableID:1144:119",
+        "name": "beta/size/height-large",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-large)"
+        }
+      },
+      "VariableID:2381:3": {
+        "id": "VariableID:1144:120",
+        "name": "beta/spacing/large",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-large)"
+        }
+      },
+      "VariableID:2381:4": {
+        "id": "VariableID:1144:121",
+        "name": "beta/font/size-large",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-large)"
+        }
+      },
+      "VariableID:2381:5": {
+        "id": "VariableID:1144:122",
+        "name": "beta/font/line-height-large",
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          }
+        },
+        "scopes": [],
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-large)"
+        }
+      }
+    },
+    "styles": {
+      "S:60f7e213c3f663d38be7c2ea5dcc6c10c0858057,": {
+        "id": "S:e3809c14e76be0d5579d733ed8da0e150b6b8e5c,",
+        "name": "beta/label-small",
+        "bound": {
+          "letterSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:116"
+          },
+          "fontSize": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:112"
+          },
+          "fontStyle": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:118"
+          },
+          "fontFamily": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:117"
+          },
+          "lineHeight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:114"
+          }
+        }
+      },
+      "S:fb5a0adf08f65916f60255bcb30c3954cc95d53b,": {
+        "id": "S:90b2d14fb4a8d4b37df2f3ac7392b42e593a07d2,",
+        "name": "beta/label-medium",
+        "bound": {
+          "letterSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:116"
+          },
+          "fontSize": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:113"
+          },
+          "fontStyle": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:118"
+          },
+          "fontFamily": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:117"
+          },
+          "lineHeight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:115"
+          }
+        }
+      },
+      "S:400acac359fc2ce0c7fb3c314389de797384d7e6,": {
+        "id": "S:e4dcb64a0756ae06eca3a8f535069e0caf1c09fa,",
+        "name": "beta/label-large",
+        "bound": {
+          "letterSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:116"
+          },
+          "fontSize": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:121"
+          },
+          "fontStyle": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:118"
+          },
+          "fontFamily": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:117"
+          },
+          "lineHeight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:122"
+          }
+        }
+      }
+    },
+    "variants": {
+      "2340:235": {
+        "id": "1144:127",
+        "name": "Variante=Claro, Tamaño=Small",
+        "width": 59,
+        "height": 20,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:107"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:128",
+        "vector": "I1144:128;8899:40131",
+        "label": "1144:130"
+      },
+      "2340:240": {
+        "id": "1144:131",
+        "name": "Variante=Claro, Tamaño=Medium",
+        "width": 63,
+        "height": 24,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:108"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:132",
+        "vector": "I1144:132;8899:40131",
+        "label": "1144:134"
+      },
+      "2340:245": {
+        "id": "1144:135",
+        "name": "Variante=Claro, Tamaño=Compacto",
+        "width": 20,
+        "height": 20,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "width": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "layout": "FIXED",
+        "icon": "1144:136",
+        "vector": "I1144:136;8899:40131"
+      },
+      "2340:249": {
+        "id": "1144:138",
+        "name": "Variante=Sobre color, Tamaño=Small",
+        "width": 59,
+        "height": 20,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:107"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:139",
+        "vector": "I1144:139;8899:40131",
+        "label": "1144:141"
+      },
+      "2340:254": {
+        "id": "1144:142",
+        "name": "Variante=Sobre color, Tamaño=Medium",
+        "width": 63,
+        "height": 24,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:108"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:143",
+        "vector": "I1144:143;8899:40131",
+        "label": "1144:145"
+      },
+      "2340:259": {
+        "id": "1144:146",
+        "name": "Variante=Sobre color, Tamaño=Compacto",
+        "width": 20,
+        "height": 20,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "width": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "layout": "FIXED",
+        "icon": "1144:147",
+        "vector": "I1144:147;8899:40131"
+      },
+      "2381:117": {
+        "id": "1144:149",
+        "name": "Variante=Claro, Tamaño=Large",
+        "width": 76,
+        "height": 32,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:119"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:150",
+        "vector": "I1144:150;8899:40131",
+        "label": "1144:152"
+      },
+      "2381:121": {
+        "id": "1144:153",
+        "name": "Variante=Sobre color, Tamaño=Large",
+        "width": 76,
+        "height": 32,
+        "bindings": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:119"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "layout": "HUG",
+        "icon": "1144:154",
+        "vector": "I1144:154;8899:40131",
+        "label": "1144:156"
+      }
+    }
+  },
+  "replacement": {
+    "status": "PARTIAL",
+    "error": "Error: Tooltip de la muestra no se pudo resolver",
+    "created": [
+      "1145:277",
+      "1145:282",
+      "1145:288",
+      "1145:292",
+      "1145:296",
+      "1145:300",
+      "1145:304",
+      "1145:308",
+      "1145:314",
+      "1145:319",
+      "1145:324",
+      "1145:329"
+    ],
+    "mutated": [
+      "54:65",
+      "54:8",
+      "54:70",
+      "54:115",
+      "54:112",
+      "54:124",
+      "54:120",
+      "55:10",
+      "55:7",
+      "55:19",
+      "55:15",
+      "55:27",
+      "55:24",
+      "55:32",
+      "55:64",
+      "55:73",
+      "55:82",
+      "55:88"
+    ],
+    "removed": [
+      "54:74",
+      "55:68",
+      "55:77"
+    ],
+    "mapped": [
+      {
+        "menu": "54:8",
+        "instance": "1145:277",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "54:70",
+        "instance": "1145:282",
+        "variant": "Variante=Sobre color, Tamaño=Small",
+        "visible": true,
+        "x": 119,
+        "y": 18,
+        "w": 59,
+        "h": 20
+      },
+      {
+        "menu": "54:112",
+        "instance": "1145:288",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "54:120",
+        "instance": "1145:292",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "55:7",
+        "instance": "1145:296",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "55:15",
+        "instance": "1145:300",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "55:24",
+        "instance": "1145:304",
+        "variant": "Variante=Sobre color, Tamaño=Compacto",
+        "visible": false,
+        "x": 40,
+        "y": 8,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "menu": "55:32",
+        "instance": "1145:308",
+        "variant": "Variante=Claro, Tamaño=Small",
+        "visible": false,
+        "x": 119,
+        "y": 14,
+        "w": 59,
+        "h": 20
+      },
+      {
+        "menu": "55:64",
+        "instance": "1145:314",
+        "variant": "Variante=Sobre color, Tamaño=Small",
+        "visible": true,
+        "x": 119,
+        "y": 18,
+        "w": 59,
+        "h": 20
+      },
+      {
+        "menu": "55:73",
+        "instance": "1145:319",
+        "variant": "Variante=Sobre color, Tamaño=Small",
+        "visible": true,
+        "x": 119,
+        "y": 18,
+        "w": 59,
+        "h": 20
+      },
+      {
+        "menu": "55:82",
+        "instance": "1145:324",
+        "variant": "Variante=Claro, Tamaño=Small",
+        "visible": false,
+        "x": 119,
+        "y": 14,
+        "w": 59,
+        "h": 20
+      },
+      {
+        "menu": "55:88",
+        "instance": "1145:329",
+        "variant": "Variante=Claro, Tamaño=Small",
+        "visible": false,
+        "x": 119,
+        "y": 14,
+        "w": 59,
+        "h": 20
+      }
+    ],
+    "extraKey": "Show beta in navigation#1145:0"
+  },
+  "tooltip": {
+    "status": "PASS",
+    "mutated": [
+      "I61:228;54:65",
+      "54:129"
+    ],
+    "tooltip": {
+      "Title#38:4": {
+        "type": "TEXT",
+        "value": "Title"
+      },
+      "Label#38:0": {
+        "type": "TEXT",
+        "value": "Home · Beta"
+      },
+      "placement": {
+        "value": "right",
+        "type": "VARIANT",
+        "boundVariables": {}
+      },
+      "arrow": {
+        "value": "center",
+        "type": "VARIANT",
+        "boundVariables": {}
+      },
+      "type": {
+        "value": "simple",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "compact": [
+      {
+        "id": "I61:228;1145:277",
+        "visible": true,
+        "props": {
+          "Mostrar ícono#1144:18": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "Etiqueta#1144:0": {
+            "type": "TEXT",
+            "value": "Beta"
+          },
+          "Ícono#1144:9": {
+            "type": "INSTANCE_SWAP",
+            "value": "1145:12",
+            "preferredValues": [
+              {
+                "type": "COMPONENT",
+                "key": "9875f7912201b8e74832d05b617fe3d7bcab867e"
+              },
+              {
+                "type": "COMPONENT",
+                "key": "3414eb9e305b9e7c210ca16b214554b7bf7a9f4b"
+              },
+              {
+                "type": "COMPONENT",
+                "key": "27a1505b305b840d0fc0badc2ee7dc434ad49221"
+              }
+            ]
+          },
+          "Variante": {
+            "value": "Sobre color",
+            "type": "VARIANT",
+            "boundVariables": {}
+          },
+          "Tamaño": {
+            "value": "Compacto",
+            "type": "VARIANT",
+            "boundVariables": {}
+          }
+        }
+      }
+    ]
+  },
+  "readback": {
+    "status": "PASS",
+    "page": "1144:126",
+    "key": "6928c749540d75247ff81b98979f7b9b2f5660ea",
+    "defs": {
+      "Etiqueta#1144:0": {
+        "type": "TEXT",
+        "defaultValue": "Beta"
+      },
+      "Ícono#1144:9": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "1144:7",
+        "preferredValues": [
+          {
+            "type": "COMPONENT",
+            "key": "9875f7912201b8e74832d05b617fe3d7bcab867e"
+          },
+          {
+            "type": "COMPONENT",
+            "key": "3414eb9e305b9e7c210ca16b214554b7bf7a9f4b"
+          },
+          {
+            "type": "COMPONENT",
+            "key": "27a1505b305b840d0fc0badc2ee7dc434ad49221"
+          }
+        ]
+      },
+      "Mostrar ícono#1144:18": {
+        "type": "BOOLEAN",
+        "defaultValue": true
+      },
+      "Variante": {
+        "type": "VARIANT",
+        "defaultValue": "Claro",
+        "variantOptions": [
+          "Claro",
+          "Sobre color"
+        ]
+      },
+      "Tamaño": {
+        "type": "VARIANT",
+        "defaultValue": "Small",
+        "variantOptions": [
+          "Small",
+          "Medium",
+          "Compacto",
+          "Large"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "id": "1144:127",
+        "name": "Variante=Claro, Tamaño=Small",
+        "w": 59,
+        "h": 20,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:107"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "fills": [
+          [
+            [
+              {
+                "r": 0.5137255191802979,
+                "g": 0,
+                "b": 0.9725490212440491,
+                "a": 1
+              },
+              "VariableID:1144:98"
+            ],
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762,
+                "a": 1
+              },
+              "VariableID:1144:99"
+            ]
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:128",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 12,
+            "h": 12,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              }
+            },
+            "refs": {
+              "visible": "Mostrar ícono#1144:18",
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "VariableID:1144:100"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:130",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 27,
+            "h": 20,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:100"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:112"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:114"
+                }
+              ]
+            },
+            "refs": {
+              "characters": "Etiqueta#1144:0"
+            },
+            "style": "S:e3809c14e76be0d5579d733ed8da0e150b6b8e5c,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      },
+      {
+        "id": "1144:131",
+        "name": "Variante=Claro, Tamaño=Medium",
+        "w": 63,
+        "h": 24,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:108"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "fills": [
+          [
+            [
+              {
+                "r": 0.5137255191802979,
+                "g": 0,
+                "b": 0.9725490212440491,
+                "a": 1
+              },
+              "VariableID:1144:98"
+            ],
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762,
+                "a": 1
+              },
+              "VariableID:1144:99"
+            ]
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:132",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              }
+            },
+            "refs": {
+              "visible": "Mostrar ícono#1144:18",
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "VariableID:1144:100"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:134",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 27,
+            "h": 16,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:100"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:113"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:115"
+                }
+              ]
+            },
+            "refs": {
+              "characters": "Etiqueta#1144:0"
+            },
+            "style": "S:90b2d14fb4a8d4b37df2f3ac7392b42e593a07d2,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      },
+      {
+        "id": "1144:135",
+        "name": "Variante=Claro, Tamaño=Compacto",
+        "w": 20,
+        "h": 20,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "width": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "fills": [
+          [
+            [
+              {
+                "r": 0.5137255191802979,
+                "g": 0,
+                "b": 0.9725490212440491,
+                "a": 1
+              },
+              "VariableID:1144:98"
+            ],
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762,
+                "a": 1
+              },
+              "VariableID:1144:99"
+            ]
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:136",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 12,
+            "h": 12,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              }
+            },
+            "refs": {
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "VariableID:1144:100"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1144:138",
+        "name": "Variante=Sobre color, Tamaño=Small",
+        "w": 59,
+        "h": 20,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:107"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "fills": [
+          [
+            {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "VariableID:1144:101"
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:139",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 12,
+            "h": 12,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              }
+            },
+            "refs": {
+              "visible": "Mostrar ícono#1144:18",
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 0.3450980484485626,
+                    "g": 0,
+                    "b": 0.7176470756530762
+                  },
+                  "VariableID:1144:102"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:141",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 27,
+            "h": 20,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:102"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:112"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:114"
+                }
+              ]
+            },
+            "refs": {
+              "characters": "Etiqueta#1144:0"
+            },
+            "style": "S:e3809c14e76be0d5579d733ed8da0e150b6b8e5c,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      },
+      {
+        "id": "1144:142",
+        "name": "Variante=Sobre color, Tamaño=Medium",
+        "w": 63,
+        "h": 24,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:104"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:108"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "fills": [
+          [
+            {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "VariableID:1144:101"
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:143",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              }
+            },
+            "refs": {
+              "visible": "Mostrar ícono#1144:18",
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 0.3450980484485626,
+                    "g": 0,
+                    "b": 0.7176470756530762
+                  },
+                  "VariableID:1144:102"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:145",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 27,
+            "h": 16,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:102"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:113"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:115"
+                }
+              ]
+            },
+            "refs": {
+              "characters": "Etiqueta#1144:0"
+            },
+            "style": "S:90b2d14fb4a8d4b37df2f3ac7392b42e593a07d2,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      },
+      {
+        "id": "1144:146",
+        "name": "Variante=Sobre color, Tamaño=Compacto",
+        "w": 20,
+        "h": 20,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:103"
+          },
+          "width": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:109"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "fills": [
+          [
+            {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "VariableID:1144:101"
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:147",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 12,
+            "h": 12,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:110"
+              }
+            },
+            "refs": {
+              "mainComponent": "Ícono#1144:9"
+            },
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 0.3450980484485626,
+                    "g": 0,
+                    "b": 0.7176470756530762
+                  },
+                  "VariableID:1144:102"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1144:149",
+        "name": "Variante=Claro, Tamaño=Large",
+        "w": 76,
+        "h": 32,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:119"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:98"
+            },
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:99"
+            }
+          ]
+        },
+        "fills": [
+          [
+            [
+              {
+                "r": 0.5137255191802979,
+                "g": 0,
+                "b": 0.9725490212440491,
+                "a": 1
+              },
+              "VariableID:1144:98"
+            ],
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762,
+                "a": 1
+              },
+              "VariableID:1144:99"
+            ]
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:150",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              }
+            },
+            "refs": {},
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "VariableID:1144:100"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:152",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 32,
+            "h": 24,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:100"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:121"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:122"
+                }
+              ]
+            },
+            "refs": {},
+            "style": "S:e4dcb64a0756ae06eca3a8f535069e0caf1c09fa,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      },
+      {
+        "id": "1144:153",
+        "name": "Variante=Sobre color, Tamaño=Large",
+        "w": 76,
+        "h": 32,
+        "bounds": {
+          "itemSpacing": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingLeft": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingTop": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "paddingRight": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:120"
+          },
+          "paddingBottom": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:105"
+          },
+          "height": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:119"
+          },
+          "topLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "topRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomLeftRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "bottomRightRadius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1144:106"
+          },
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1144:101"
+            }
+          ]
+        },
+        "fills": [
+          [
+            {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "VariableID:1144:101"
+          ]
+        ],
+        "children": [
+          {
+            "id": "1144:154",
+            "name": "Ícono",
+            "kind": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "bound": {
+              "width": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              },
+              "height": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:1144:111"
+              }
+            },
+            "refs": {},
+            "main": {
+              "key": "9875f7912201b8e74832d05b617fe3d7bcab867e",
+              "name": "Flask",
+              "remote": true
+            },
+            "glyph": [
+              [
+                [
+                  {
+                    "r": 0.3450980484485626,
+                    "g": 0,
+                    "b": 0.7176470756530762
+                  },
+                  "VariableID:1144:102"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "1144:156",
+            "name": "Etiqueta",
+            "kind": "TEXT",
+            "chars": "Beta",
+            "w": 32,
+            "h": 24,
+            "bound": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:102"
+                }
+              ],
+              "letterSpacing": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:116"
+                }
+              ],
+              "fontSize": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:121"
+                }
+              ],
+              "fontStyle": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:118"
+                }
+              ],
+              "fontFamily": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:117"
+                }
+              ],
+              "lineHeight": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1144:122"
+                }
+              ]
+            },
+            "refs": {},
+            "style": "S:e4dcb64a0756ae06eca3a8f535069e0caf1c09fa,",
+            "main": null,
+            "glyph": []
+          }
+        ]
+      }
+    ],
+    "mounted": [
+      {
+        "menu": "54:8",
+        "variant": "orientation=vertical, type=collapsed, status=default, isActive=true",
+        "id": "1145:277",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "54:70",
+        "variant": "orientation=vertical, type=expanded, status=default, isActive=true",
+        "id": "1145:282",
+        "master": "1144:138",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta#54:20"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": true,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "54:112",
+        "variant": "orientation=vertical, type=collapsed, status=default, isActive=false",
+        "id": "1145:288",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "54:120",
+        "variant": "orientation=vertical, type=collapsed, status=focus, isActive=true",
+        "id": "1145:292",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:7",
+        "variant": "orientation=vertical, type=collapsed, status=focus, isActive=false",
+        "id": "1145:296",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:15",
+        "variant": "orientation=vertical, type=collapsed, status=hover, isActive=true",
+        "id": "1145:300",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:24",
+        "variant": "orientation=vertical, type=collapsed, status=hover, isActive=false",
+        "id": "1145:304",
+        "master": "1144:146",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 20,
+        "h": 20,
+        "pos": "ABSOLUTE",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:32",
+        "variant": "orientation=vertical, type=expanded, status=default, isActive=false",
+        "id": "1145:308",
+        "master": "1144:127",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "VariableID:1144:100"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:64",
+        "variant": "orientation=vertical, type=expanded, status=hover, isActive=true",
+        "id": "1145:314",
+        "master": "1144:138",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta#54:20"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": true,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:73",
+        "variant": "orientation=vertical, type=expanded, status=focus, isActive=true",
+        "id": "1145:319",
+        "master": "1144:138",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta#54:20"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": true,
+        "foreground": [
+          [
+            [
+              {
+                "r": 0.3450980484485626,
+                "g": 0,
+                "b": 0.7176470756530762
+              },
+              "VariableID:1144:102"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:82",
+        "variant": "orientation=vertical, type=expanded, status=hover, isActive=false",
+        "id": "1145:324",
+        "master": "1144:127",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "VariableID:1144:100"
+            ]
+          ]
+        ]
+      },
+      {
+        "menu": "55:88",
+        "variant": "orientation=vertical, type=expanded, status=focus, isActive=false",
+        "id": "1145:329",
+        "master": "1144:127",
+        "set": "1144:157",
+        "props": {
+          "visible": "Show beta in navigation#1145:0"
+        },
+        "w": 59,
+        "h": 20,
+        "pos": "AUTO",
+        "visible": false,
+        "foreground": [
+          [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "VariableID:1144:100"
+            ]
+          ]
+        ]
+      }
+    ],
+    "menuId": "54:129",
+    "sidebarId": "61:426",
+    "slots": [
+      "Collapsed menu items#61:32",
+      "Collapsed lower options#61:33",
+      "Expanded menu items#61:34",
+      "Expanded lower options#61:35"
+    ],
+    "sample": "61:228",
+    "sampleBeta": "I61:228;1145:277",
+    "sampleTooltip": "Home · Beta",
+    "pageNeighborhood": [
+      "Avatars",
+      "Badge",
+      "Beta",
+      "Breadcrumbs",
+      "Buttons"
+    ],
+    "themes": [
+      {
+        "name": "Contable",
+        "modeId": "6:20"
+      },
+      {
+        "name": "Administrativo",
+        "modeId": "6:21"
+      },
+      {
+        "name": "Servicios",
+        "modeId": "6:22"
+      },
+      {
+        "name": "Personas",
+        "modeId": "6:23"
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:1144:98",
+        "name": "beta/color/bg/start",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:210"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:180"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:210"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:180"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-start)"
+        }
+      },
+      {
+        "id": "VariableID:1144:99",
+        "name": "beta/color/bg/end",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-end)"
+        }
+      },
+      {
+        "id": "VariableID:1144:100",
+        "name": "beta/color/text/default",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-color-text-default)"
+        }
+      },
+      {
+        "id": "VariableID:1144:101",
+        "name": "beta/color/bg/on-color",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:192"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-color-bg-on-color)"
+        }
+      },
+      {
+        "id": "VariableID:1144:102",
+        "name": "beta/color/text/on-color",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:211"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:181"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-color-text-on-color)"
+        }
+      },
+      {
+        "id": "VariableID:1144:103",
+        "name": "beta/spacing/none",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:217"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-none)"
+        }
+      },
+      {
+        "id": "VariableID:1144:104",
+        "name": "beta/spacing/inline",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:254"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-inline)"
+        }
+      },
+      {
+        "id": "VariableID:1144:105",
+        "name": "beta/spacing/compact",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:253"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-compact)"
+        }
+      },
+      {
+        "id": "VariableID:1144:106",
+        "name": "beta/radius/container",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:270"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-radius-container)"
+        }
+      },
+      {
+        "id": "VariableID:1144:107",
+        "name": "beta/size/height-small",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-small)"
+        }
+      },
+      {
+        "id": "VariableID:1144:108",
+        "name": "beta/size/height-medium",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:264"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-medium)"
+        }
+      },
+      {
+        "id": "VariableID:1144:109",
+        "name": "beta/size/compact",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:277"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-compact)"
+        }
+      },
+      {
+        "id": "VariableID:1144:110",
+        "name": "beta/size/icon-small",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:245"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-icon-small)"
+        }
+      },
+      {
+        "id": "VariableID:1144:111",
+        "name": "beta/size/icon-regular",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:262"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-icon-regular)"
+        }
+      },
+      {
+        "id": "VariableID:1144:112",
+        "name": "beta/font/size-small",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-small)"
+        }
+      },
+      {
+        "id": "VariableID:1144:113",
+        "name": "beta/font/size-medium",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:225"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-medium)"
+        }
+      },
+      {
+        "id": "VariableID:1144:114",
+        "name": "beta/font/line-height-small",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:235"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-small)"
+        }
+      },
+      {
+        "id": "VariableID:1144:115",
+        "name": "beta/font/line-height-medium",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:234"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-medium)"
+        }
+      },
+      {
+        "id": "VariableID:1144:116",
+        "name": "beta/font/letter-spacing",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:243"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-letter-spacing)"
+        }
+      },
+      {
+        "id": "VariableID:1144:117",
+        "name": "beta/font/family",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:220"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-family)"
+        }
+      },
+      {
+        "id": "VariableID:1144:118",
+        "name": "beta/font/label-style",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:224"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-label-style)"
+        }
+      },
+      {
+        "id": "VariableID:1144:119",
+        "name": "beta/size/height-large",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:265"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-size-height-large)"
+        }
+      },
+      {
+        "id": "VariableID:1144:120",
+        "name": "beta/spacing/large",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:246"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-spacing-large)"
+        }
+      },
+      {
+        "id": "VariableID:1144:121",
+        "name": "beta/font/size-large",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:226"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-size-large)"
+        }
+      },
+      {
+        "id": "VariableID:1144:122",
+        "name": "beta/font/line-height-large",
+        "scopes": [],
+        "values": {
+          "6:20": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:21": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:22": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          },
+          "6:23": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:8:236"
+          }
+        },
+        "codeSyntax": {
+          "WEB": "var(--beta-font-line-height-large)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "nodes": [
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "label": "Table contextual comparison guide",
+      "file_type": "document",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L22",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_entity_identity_schema",
+      "label": "Table compares entities with stable IDs and shared schema",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Column order/width stays aligned even with missing data/actions; position does not become record identity."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_table_in_body_context",
+      "label": "Table is product content within App Shell Body",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Header/Sidebar retain global context; Section Header names collection; Pagination stays outside the scrolling rows."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_native_rows_slot",
+      "label": "Rows includes header and zero-or-more records",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Header accounts for Slot minimum; sample count is no maximum; semantic HTML and scrolling header do not promise sticky heading."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_sticky_last_column_shared_rows",
+      "label": "Sticky fixes only final action column and shares vertical scrolling",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L44",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Figma Rows/Actions must stay aligned by ID/order/height through edits; web must not duplicate rows or controls."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_sticky_official_ghost",
+      "label": "Sticky actions use official Ghost small within Cell surface",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L46",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Declared sufficient width keeps names/focus and states; example136px is not universal and historical actions remain different."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_host_sort_data_focus",
+      "label": "Host owns truthful sort query permissions and focus",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L48",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Real control updates rows and aria-sort together; sorting just current page must not imply global order."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_native_keyboard_not_grid",
+      "label": "Table retains native keyboard without grid inference",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L50",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Scroll viewport is focusable but text cells are not keyboard stops; no positive tabindex, grid arrows or competing whole-row click."
+    },
+    {
+      "id": "specs_components_table_contextual_usage_amendment_v1_0_0_floating_actions_optional_related",
+      "label": "Floating Actions is an optional related family for Table selection patterns",
+      "file_type": "rationale",
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Table contextual dependencies are Table Cell and Pagination. Floating Actions is explicitly related for the bulk-selection pattern, rather than an obligatory dependency of every table; base API does not import it."
+    }
+  ],
+  "edges": [
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_entity_identity_schema",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_table_in_body_context",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_native_rows_slot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_sticky_last_column_shared_rows",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_sticky_official_ghost",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_host_sort_data_focus",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_native_keyboard_not_grid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_cell_contextual_usage_amendment_v1_0_0_guide",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_pagination_contextual_usage_amendment_v1_0_0_guide",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_patterns_tables_pagination_selection_amendment_v1_0_0_guide",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_table_in_body_context",
+      "target": "specs_patterns_tables_pagination_selection_amendment_v1_0_0_pattern_shell",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_entity_identity_schema",
+      "target": "specs_patterns_tables_pagination_selection_amendment_v1_0_0_pattern_comparison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_guide",
+      "target": "specs_components_table_contextual_usage_amendment_v1_0_0_floating_actions_optional_related",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "specs_components_table_contextual_usage_amendment_v1_0_0_floating_actions_optional_related",
+      "target": "specs_components_floating_actions_contextual_usage_amendment_v1_0_0_guide",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/Users/miguel.leo/Desktop/BlueHeart DS 2.0/blueheart-rebuild/specs/components/table.contextual-usage.amendment.v1.0.0.md",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "usage_status": "UNAVAILABLE",
+  "extraction_notes": {
+    "source_delta": "Only dependencies/related_components frontmatter changed. Reconstructed previous bytes match prior graph source digest; semantic body retained and source locations shifted by one line.",
+    "scope": "Single-file optional relation correction, no global rebuild or new source writes."
+  }
+}

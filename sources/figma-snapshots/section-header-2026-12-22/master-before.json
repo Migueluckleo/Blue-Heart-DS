@@ -1,0 +1,2874 @@
+{
+ "fileKey": "yZsIpXywybsPDytjolwcP4",
+ "capturedOn": "2026-12-22",
+ "key": "d074db463169355d02f9d5f928422a9e42d3182a",
+ "variantKeys": [
+  [
+   "96:5",
+   "logo instead title=false",
+   "719eebd9eed6de600a34b8ce57ec9713925ae453"
+  ],
+  [
+   "287:151",
+   "logo instead title=true",
+   "3c145a787d8a027685fba56eb69dbbbbc080ea51"
+  ]
+ ],
+ "definitions": {
+  "Metadata#287:0": {
+   "type": "SLOT",
+   "description": "Estado y fecha editables. Admite cero o más elementos.",
+   "slotSettings": {
+    "stretchChildOnInsert": false,
+    "displayEmptyByDefault": false,
+    "minChildren": null,
+    "maxChildren": null,
+    "allowPreferredValuesOnly": false
+   },
+   "preferredValues": []
+  },
+  "Inputs#287:1": {
+   "type": "SLOT",
+   "description": "Controles de configuración. Admite cero o más elementos.",
+   "slotSettings": {
+    "stretchChildOnInsert": false,
+    "displayEmptyByDefault": false,
+    "minChildren": null,
+    "maxChildren": null,
+    "allowPreferredValuesOnly": false
+   },
+   "preferredValues": []
+  },
+  "General actions#287:2": {
+   "type": "SLOT",
+   "description": "Acciones de la sección. Inserta, retira o reordena controles según lo requiera el software.",
+   "slotSettings": {
+    "stretchChildOnInsert": false,
+    "displayEmptyByDefault": false,
+    "minChildren": null,
+    "maxChildren": null,
+    "allowPreferredValuesOnly": false
+   },
+   "preferredValues": []
+  },
+  "Title#287:3": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet"
+  },
+  "Description#287:4": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat."
+  },
+  "Show breadcrumbs#287:5": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show description#287:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show metadata#287:7": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Show actions#287:8": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "logo instead title": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "false",
+    "true"
+   ]
+  }
+ },
+ "description": "SECTION-HEADER-001 · Usa Section Header para titular y orientar dentro de una sección. Compón Breadcrumb, Metadata, Inputs y General actions según el contenido. Mantén independientes los tres Slots. Ejemplo: comprobantes con estado y filtros. Ficha local: Section Header / SECTION-HEADER-001.",
+ "set": {
+  "id": "287:461",
+  "name": "Section Header",
+  "type": "COMPONENT_SET",
+  "visible": true,
+  "x": 72,
+  "y": 72,
+  "width": 1273,
+  "height": 533,
+  "layoutMode": "NONE",
+  "layoutWrap": "NO_WRAP",
+  "itemSpacing": 0,
+  "counterAxisSpacing": 0,
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "minWidth": null,
+  "maxWidth": null,
+  "strokeBottomWeight": 1,
+  "fills": [],
+  "strokes": [],
+  "refs": null,
+  "bindings": {},
+  "children": [
+   {
+    "id": "96:5",
+    "name": "logo instead title=false",
+    "type": "COMPONENT",
+    "visible": true,
+    "x": 24,
+    "y": 24,
+    "width": 1225,
+    "height": 219,
+    "layoutMode": "VERTICAL",
+    "layoutWrap": "NO_WRAP",
+    "itemSpacing": 16,
+    "counterAxisSpacing": 0,
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "layoutSizingHorizontal": "FIXED",
+    "layoutSizingVertical": "HUG",
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "minWidth": null,
+    "maxWidth": null,
+    "strokeBottomWeight": 1,
+    "fills": [
+     {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+       "r": 0.9450980424880981,
+       "g": 0.9607843160629272,
+       "b": 0.9764705896377563
+      },
+      "boundVariables": {
+       "color": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:13:316"
+       }
+      }
+     }
+    ],
+    "strokes": [],
+    "refs": {},
+    "bindings": {
+     "itemSpacing": "section-header/spacing/section-gap",
+     "paddingLeft": "section-header/spacing/container-padding",
+     "paddingTop": "section-header/spacing/container-padding",
+     "paddingRight": "section-header/spacing/container-padding",
+     "paddingBottom": "section-header/spacing/container-padding",
+     "topLeftRadius": "section-header/radius/container",
+     "topRightRadius": "section-header/radius/container",
+     "bottomLeftRadius": "section-header/radius/container",
+     "bottomRightRadius": "section-header/radius/container",
+     "fills": "section-header/color/bg/default"
+    },
+    "children": [
+     {
+      "id": "96:6",
+      "name": "Content",
+      "type": "FRAME",
+      "visible": true,
+      "x": 24,
+      "y": 24,
+      "width": 1177,
+      "height": 107,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "WRAP",
+      "itemSpacing": 32,
+      "counterAxisSpacing": 32,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "minWidth": 358,
+      "maxWidth": null,
+      "strokeBottomWeight": 1,
+      "fills": [],
+      "strokes": [],
+      "refs": {},
+      "bindings": {
+       "itemSpacing": "section-header/spacing/content-wrap-gap",
+       "counterAxisSpacing": "section-header/spacing/content-wrap-gap",
+       "minWidth": "section-header/size/content-min-width"
+      },
+      "children": [
+       {
+        "id": "96:7",
+        "name": "Heading",
+        "type": "FRAME",
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 851,
+        "height": 107,
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 8,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": 358,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {},
+        "bindings": {
+         "itemSpacing": "section-header/spacing/heading-gap",
+         "minWidth": "section-header/size/content-min-width"
+        },
+        "children": [
+         {
+          "id": "96:8",
+          "name": "Breadcrumb",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 851,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {
+           "visible": "Show breadcrumbs#287:5"
+          },
+          "bindings": {
+           "itemSpacing": "breadcrumb/spacing/back-gap",
+           "paddingLeft": "breadcrumb/spacing/container-none",
+           "paddingTop": "breadcrumb/spacing/container-none",
+           "paddingRight": "breadcrumb/spacing/container-none",
+           "paddingBottom": "breadcrumb/spacing/container-none"
+          },
+          "main": {
+           "id": "50:18",
+           "name": "levels=2",
+           "set": "Breadcrumb"
+          },
+          "props": {
+           "Show back#50:0": true,
+           "levels": "2"
+          }
+         },
+         {
+          "id": "283:7962",
+          "name": "Beni y Navi",
+          "type": "INSTANCE",
+          "visible": false,
+          "x": 0,
+          "y": 28,
+          "width": 87,
+          "height": 32,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {},
+          "main": {
+           "id": "277:2",
+           "name": "product=Beni, Firma=Sin firma",
+           "set": "Beni y Navi"
+          },
+          "props": {
+           "product": "Beni",
+           "Firma": "Sin firma"
+          }
+         },
+         {
+          "id": "96:24",
+          "name": "Title width",
+          "type": "FRAME",
+          "visible": true,
+          "x": 0,
+          "y": 28,
+          "width": 309,
+          "height": 33,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": 554,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "maxWidth": "section-header/size/title-max-width"
+          },
+          "children": [
+           {
+            "id": "96:25",
+            "name": "Title",
+            "type": "TEXT",
+            "visible": true,
+            "x": 0,
+            "y": 0,
+            "width": 309,
+            "height": 33,
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG",
+            "minWidth": null,
+            "maxWidth": null,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.05882352963089943,
+               "g": 0.09019608050584793,
+               "b": 0.16470588743686676
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:13:317"
+               }
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Lorem ipsum dolor sit amet",
+            "refs": {
+             "characters": "Title#287:3"
+            },
+            "bindings": {
+             "fills": "section-header/color/text/primary-default",
+             "letterSpacing": "section-header/font/letter-spacing",
+             "fontSize": "section-header/font/title-size",
+             "fontStyle": "section-header/font/title-style",
+             "fontFamily": "section-header/font/family"
+            }
+           }
+          ]
+         },
+         {
+          "id": "96:26",
+          "name": "Description",
+          "type": "TEXT",
+          "visible": true,
+          "x": 0,
+          "y": 69,
+          "width": 851,
+          "height": 38,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "minWidth": null,
+          "maxWidth": null,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.05882352963089943,
+             "g": 0.09019608050584793,
+             "b": 0.16470588743686676
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:13:317"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+          "refs": {
+           "visible": "Show description#287:6",
+           "characters": "Description#287:4"
+          },
+          "bindings": {
+           "fills": "section-header/color/text/primary-default",
+           "letterSpacing": "section-header/font/letter-spacing",
+           "fontSize": "section-header/font/body-size",
+           "fontStyle": "section-header/font/body-style",
+           "fontFamily": "section-header/font/family"
+          }
+         }
+        ]
+       },
+       {
+        "id": "96:27",
+        "name": "Metadata",
+        "type": "SLOT",
+        "visible": true,
+        "x": 883,
+        "y": 26,
+        "width": 294,
+        "height": 55,
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 16,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MAX",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {
+         "visible": "Show metadata#287:7",
+         "slotContentId": "Metadata#287:0"
+        },
+        "bindings": {
+         "itemSpacing": "section-header/spacing/section-gap",
+         "width": "section-header/size/metadata-width"
+        },
+        "children": [
+         {
+          "id": "96:28",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 240,
+          "y": 0,
+          "width": 54,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 4,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 8,
+          "paddingBottom": 0,
+          "paddingLeft": 8,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.897705078125,
+             "g": 1,
+             "b": 0.897705078125
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:8:341"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "badge/spacing/compact",
+           "paddingLeft": "badge/spacing/inline",
+           "paddingTop": "badge/spacing/none",
+           "paddingRight": "badge/spacing/inline",
+           "paddingBottom": "badge/spacing/none",
+           "topLeftRadius": "badge/radius/container",
+           "topRightRadius": "badge/radius/container",
+           "bottomLeftRadius": "badge/radius/container",
+           "bottomRightRadius": "badge/radius/container",
+           "fills": "badge/color/bg/success"
+          },
+          "main": {
+           "id": "64:72",
+           "name": "type=success, size=small",
+           "set": "Badge"
+          },
+          "props": {
+           "Left icon#64:21": "64:12",
+           "Show right icon#64:14": false,
+           "Show left icon#64:7": false,
+           "Right icon#64:28": "64:12",
+           "Label#64:0": "Status ",
+           "type": "success",
+           "size": "small"
+          }
+         },
+         {
+          "id": "96:36",
+          "name": "Updated",
+          "type": "TEXT",
+          "visible": true,
+          "x": 65,
+          "y": 36,
+          "width": 229,
+          "height": 19,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "minWidth": null,
+          "maxWidth": null,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.3921568691730499,
+             "g": 0.45490196347236633,
+             "b": 0.545098066329956
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:13:318"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Fecha de actualización: 9 Nov, 2026",
+          "refs": {},
+          "bindings": {
+           "fills": "section-header/color/text/metadata-default",
+           "letterSpacing": "section-header/font/letter-spacing",
+           "fontSize": "section-header/font/body-size",
+           "fontStyle": "section-header/font/body-style",
+           "fontFamily": "section-header/font/family"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "96:37",
+      "name": "Main actions",
+      "type": "FRAME",
+      "visible": true,
+      "x": 24,
+      "y": 147,
+      "width": 1177,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 16,
+      "counterAxisSpacing": 0,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "minWidth": null,
+      "maxWidth": null,
+      "strokeBottomWeight": 1,
+      "fills": [],
+      "strokes": [],
+      "refs": {
+       "visible": "Show actions#287:8"
+      },
+      "bindings": {
+       "itemSpacing": "section-header/spacing/section-gap"
+      },
+      "children": [
+       {
+        "id": "96:38",
+        "name": "Inputs",
+        "type": "SLOT",
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 951,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 16,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {
+         "slotContentId": "Inputs#287:1"
+        },
+        "bindings": {
+         "itemSpacing": "section-header/spacing/section-gap"
+        },
+        "children": [
+         {
+          "id": "96:39",
+          "name": "Input 1",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "96:68",
+          "name": "Input 2",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 193.39999389648438,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "96:88",
+          "name": "Input 3",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 386.79998779296875,
+          "y": 0,
+          "width": 177.3999786376953,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "96:108",
+          "name": "Input 4",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 580.199951171875,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "96:128",
+          "name": "Input 5",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 773.5999755859375,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         }
+        ]
+       },
+       {
+        "id": "96:148",
+        "name": "General actions layout",
+        "type": "FRAME",
+        "visible": true,
+        "x": 967,
+        "y": 0,
+        "width": 210,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 0,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {},
+        "bindings": {},
+        "children": [
+         {
+          "id": "96:149",
+          "name": "General actions",
+          "type": "SLOT",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 210,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 16,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {
+           "slotContentId": "General actions#287:2"
+          },
+          "bindings": {
+           "itemSpacing": "section-header/spacing/section-gap"
+          },
+          "children": [
+           {
+            "id": "96:150",
+            "name": "Settings",
+            "type": "INSTANCE",
+            "visible": true,
+            "x": 0,
+            "y": 0,
+            "width": 48,
+            "height": 48,
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "NO_WRAP",
+            "itemSpacing": 0,
+            "counterAxisSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "minWidth": null,
+            "maxWidth": null,
+            "strokeBottomWeight": 1,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 1,
+               "g": 1,
+               "b": 1
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:821"
+               }
+              }
+             }
+            ],
+            "strokes": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.19607843458652496,
+               "g": 0.3333333432674408,
+               "b": 0.9686274528503418
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:822"
+               }
+              }
+             }
+            ],
+            "refs": {},
+            "bindings": {
+             "itemSpacing": "icon-button/spacing/none",
+             "paddingLeft": "icon-button/spacing/none",
+             "paddingTop": "icon-button/spacing/none",
+             "paddingRight": "icon-button/spacing/none",
+             "paddingBottom": "icon-button/spacing/none",
+             "width": "icon-button/size/control-large",
+             "height": "icon-button/size/control-large",
+             "topLeftRadius": "icon-button/radius/control",
+             "topRightRadius": "icon-button/radius/control",
+             "bottomLeftRadius": "icon-button/radius/control",
+             "bottomRightRadius": "icon-button/radius/control",
+             "strokeTopWeight": "icon-button/border/width",
+             "strokeBottomWeight": "icon-button/border/width",
+             "strokeLeftWeight": "icon-button/border/width",
+             "strokeRightWeight": "icon-button/border/width",
+             "fills": "icon-button/color/bg/secondary-default",
+             "strokes": "icon-button/color/stroke/secondary-default"
+            },
+            "main": {
+             "id": "61:443",
+             "name": "size=large, selected=false, state=default",
+             "set": "Icon Button/secondary"
+            },
+            "props": {
+             "Show badge#61:49": false,
+             "Icon#61:42": "96:161",
+             "size": "large",
+             "selected": "false",
+             "state": "default"
+            }
+           },
+           {
+            "id": "96:197",
+            "name": "General action",
+            "type": "INSTANCE",
+            "visible": true,
+            "x": 64,
+            "y": 0,
+            "width": 146,
+            "height": 48,
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "NO_WRAP",
+            "itemSpacing": 8,
+            "counterAxisSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutSizingHorizontal": "HUG",
+            "layoutSizingVertical": "FIXED",
+            "paddingTop": 8,
+            "paddingRight": 16,
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "minWidth": null,
+            "maxWidth": null,
+            "strokeBottomWeight": 1,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.19607843458652496,
+               "g": 0.3333333432674408,
+               "b": 0.9686274528503418
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:407"
+               }
+              }
+             }
+            ],
+            "strokes": [],
+            "refs": {},
+            "bindings": {
+             "itemSpacing": "button/spacing/sm",
+             "paddingLeft": "button/spacing/lg",
+             "paddingTop": "button/spacing/sm",
+             "paddingRight": "button/spacing/lg",
+             "paddingBottom": "button/spacing/sm",
+             "height": "button/size/height-large",
+             "topLeftRadius": "button/radius/container",
+             "topRightRadius": "button/radius/container",
+             "bottomLeftRadius": "button/radius/container",
+             "bottomRightRadius": "button/radius/container",
+             "fills": "button/color/bg/primary-default"
+            },
+            "main": {
+             "id": "23:724",
+             "name": "size=large, state=default",
+             "set": "Button/primary"
+            },
+            "props": {
+             "Show right icon#23:38": false,
+             "Right icon#23:76": "23:684",
+             "Show left icon#23:19": false,
+             "Left icon#23:57": "23:684",
+             "Label#23:0": "General action",
+             "size": "large",
+             "state": "default"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "287:151",
+    "name": "logo instead title=true",
+    "type": "COMPONENT",
+    "visible": true,
+    "x": 24,
+    "y": 291,
+    "width": 1225,
+    "height": 218,
+    "layoutMode": "VERTICAL",
+    "layoutWrap": "NO_WRAP",
+    "itemSpacing": 16,
+    "counterAxisSpacing": 0,
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "layoutSizingHorizontal": "FIXED",
+    "layoutSizingVertical": "HUG",
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "minWidth": null,
+    "maxWidth": null,
+    "strokeBottomWeight": 1,
+    "fills": [
+     {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+       "r": 0.9450980424880981,
+       "g": 0.9607843160629272,
+       "b": 0.9764705896377563
+      },
+      "boundVariables": {
+       "color": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:13:316"
+       }
+      }
+     }
+    ],
+    "strokes": [],
+    "refs": {},
+    "bindings": {
+     "itemSpacing": "section-header/spacing/section-gap",
+     "paddingLeft": "section-header/spacing/container-padding",
+     "paddingTop": "section-header/spacing/container-padding",
+     "paddingRight": "section-header/spacing/container-padding",
+     "paddingBottom": "section-header/spacing/container-padding",
+     "topLeftRadius": "section-header/radius/container",
+     "topRightRadius": "section-header/radius/container",
+     "bottomLeftRadius": "section-header/radius/container",
+     "bottomRightRadius": "section-header/radius/container",
+     "fills": "section-header/color/bg/default"
+    },
+    "children": [
+     {
+      "id": "287:152",
+      "name": "Content",
+      "type": "FRAME",
+      "visible": true,
+      "x": 24,
+      "y": 24,
+      "width": 1177,
+      "height": 106,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "WRAP",
+      "itemSpacing": 32,
+      "counterAxisSpacing": 32,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "minWidth": 358,
+      "maxWidth": null,
+      "strokeBottomWeight": 1,
+      "fills": [],
+      "strokes": [],
+      "refs": {},
+      "bindings": {
+       "itemSpacing": "section-header/spacing/content-wrap-gap",
+       "counterAxisSpacing": "section-header/spacing/content-wrap-gap",
+       "minWidth": "section-header/size/content-min-width"
+      },
+      "children": [
+       {
+        "id": "287:153",
+        "name": "Heading",
+        "type": "FRAME",
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 851,
+        "height": 106,
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 8,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": 358,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {},
+        "bindings": {
+         "itemSpacing": "section-header/spacing/heading-gap",
+         "minWidth": "section-header/size/content-min-width"
+        },
+        "children": [
+         {
+          "id": "287:154",
+          "name": "Breadcrumb",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 851,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {
+           "visible": "Show breadcrumbs#287:5"
+          },
+          "bindings": {
+           "itemSpacing": "breadcrumb/spacing/back-gap",
+           "paddingLeft": "breadcrumb/spacing/container-none",
+           "paddingTop": "breadcrumb/spacing/container-none",
+           "paddingRight": "breadcrumb/spacing/container-none",
+           "paddingBottom": "breadcrumb/spacing/container-none"
+          },
+          "main": {
+           "id": "50:18",
+           "name": "levels=2",
+           "set": "Breadcrumb"
+          },
+          "props": {
+           "Show back#50:0": true,
+           "levels": "2"
+          }
+         },
+         {
+          "id": "287:155",
+          "name": "Beni y Navi",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 28,
+          "width": 87,
+          "height": 32,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {},
+          "main": {
+           "id": "277:2",
+           "name": "product=Beni, Firma=Sin firma",
+           "set": "Beni y Navi"
+          },
+          "props": {
+           "product": "Beni",
+           "Firma": "Sin firma"
+          }
+         },
+         {
+          "id": "287:156",
+          "name": "Title width",
+          "type": "FRAME",
+          "visible": false,
+          "x": 0,
+          "y": 68,
+          "width": 309,
+          "height": 33,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": 554,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "maxWidth": "section-header/size/title-max-width"
+          },
+          "children": [
+           {
+            "id": "287:157",
+            "name": "Title",
+            "type": "TEXT",
+            "visible": true,
+            "x": 0,
+            "y": 0,
+            "width": 309,
+            "height": 33,
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG",
+            "minWidth": null,
+            "maxWidth": null,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.05882352963089943,
+               "g": 0.09019608050584793,
+               "b": 0.16470588743686676
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:13:317"
+               }
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Lorem ipsum dolor sit amet",
+            "refs": {
+             "characters": "Title#287:3"
+            },
+            "bindings": {
+             "fills": "section-header/color/text/primary-default",
+             "letterSpacing": "section-header/font/letter-spacing",
+             "fontSize": "section-header/font/title-size",
+             "fontStyle": "section-header/font/title-style",
+             "fontFamily": "section-header/font/family"
+            }
+           }
+          ]
+         },
+         {
+          "id": "287:158",
+          "name": "Description",
+          "type": "TEXT",
+          "visible": true,
+          "x": 0,
+          "y": 68,
+          "width": 851,
+          "height": 38,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "minWidth": null,
+          "maxWidth": null,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.05882352963089943,
+             "g": 0.09019608050584793,
+             "b": 0.16470588743686676
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:13:317"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+          "refs": {
+           "visible": "Show description#287:6",
+           "characters": "Description#287:4"
+          },
+          "bindings": {
+           "fills": "section-header/color/text/primary-default",
+           "letterSpacing": "section-header/font/letter-spacing",
+           "fontSize": "section-header/font/body-size",
+           "fontStyle": "section-header/font/body-style",
+           "fontFamily": "section-header/font/family"
+          }
+         }
+        ]
+       },
+       {
+        "id": "287:159",
+        "name": "Metadata",
+        "type": "SLOT",
+        "visible": true,
+        "x": 883,
+        "y": 25.5,
+        "width": 294,
+        "height": 55,
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 16,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MAX",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {
+         "visible": "Show metadata#287:7",
+         "slotContentId": "Metadata#287:0"
+        },
+        "bindings": {
+         "itemSpacing": "section-header/spacing/section-gap",
+         "width": "section-header/size/metadata-width"
+        },
+        "children": [
+         {
+          "id": "287:160",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 240,
+          "y": 0,
+          "width": 54,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 4,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 8,
+          "paddingBottom": 0,
+          "paddingLeft": 8,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.897705078125,
+             "g": 1,
+             "b": 0.897705078125
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:8:341"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "badge/spacing/compact",
+           "paddingLeft": "badge/spacing/inline",
+           "paddingTop": "badge/spacing/none",
+           "paddingRight": "badge/spacing/inline",
+           "paddingBottom": "badge/spacing/none",
+           "topLeftRadius": "badge/radius/container",
+           "topRightRadius": "badge/radius/container",
+           "bottomLeftRadius": "badge/radius/container",
+           "bottomRightRadius": "badge/radius/container",
+           "fills": "badge/color/bg/success"
+          },
+          "main": {
+           "id": "64:72",
+           "name": "type=success, size=small",
+           "set": "Badge"
+          },
+          "props": {
+           "Left icon#64:21": "64:12",
+           "Show right icon#64:14": false,
+           "Show left icon#64:7": false,
+           "Right icon#64:28": "64:12",
+           "Label#64:0": "Status ",
+           "type": "success",
+           "size": "small"
+          }
+         },
+         {
+          "id": "287:161",
+          "name": "Updated",
+          "type": "TEXT",
+          "visible": true,
+          "x": 65,
+          "y": 36,
+          "width": 229,
+          "height": 19,
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "minWidth": null,
+          "maxWidth": null,
+          "fills": [
+           {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.3921568691730499,
+             "g": 0.45490196347236633,
+             "b": 0.545098066329956
+            },
+            "boundVariables": {
+             "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:13:318"
+             }
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Fecha de actualización: 9 Nov, 2026",
+          "refs": {},
+          "bindings": {
+           "fills": "section-header/color/text/metadata-default",
+           "letterSpacing": "section-header/font/letter-spacing",
+           "fontSize": "section-header/font/body-size",
+           "fontStyle": "section-header/font/body-style",
+           "fontFamily": "section-header/font/family"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "287:162",
+      "name": "Main actions",
+      "type": "FRAME",
+      "visible": true,
+      "x": 24,
+      "y": 146,
+      "width": 1177,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 16,
+      "counterAxisSpacing": 0,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "minWidth": null,
+      "maxWidth": null,
+      "strokeBottomWeight": 1,
+      "fills": [],
+      "strokes": [],
+      "refs": {
+       "visible": "Show actions#287:8"
+      },
+      "bindings": {
+       "itemSpacing": "section-header/spacing/section-gap"
+      },
+      "children": [
+       {
+        "id": "287:163",
+        "name": "Inputs",
+        "type": "SLOT",
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 951,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 16,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {
+         "slotContentId": "Inputs#287:1"
+        },
+        "bindings": {
+         "itemSpacing": "section-header/spacing/section-gap"
+        },
+        "children": [
+         {
+          "id": "287:164",
+          "name": "Input 1",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "287:165",
+          "name": "Input 2",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 193.39999389648438,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "287:166",
+          "name": "Input 3",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 386.79998779296875,
+          "y": 0,
+          "width": 177.3999786376953,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "287:167",
+          "name": "Input 4",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 580.199951171875,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         },
+         {
+          "id": "287:168",
+          "name": "Input 5",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 773.5999755859375,
+          "y": 0,
+          "width": 177.39999389648438,
+          "height": 48,
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 8,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {},
+          "bindings": {
+           "itemSpacing": "input/spacing/sm",
+           "paddingLeft": "input/spacing/none",
+           "paddingTop": "input/spacing/none",
+           "paddingRight": "input/spacing/none",
+           "paddingBottom": "input/spacing/none"
+          },
+          "main": {
+           "id": "93:8",
+           "name": "size=large, status=default",
+           "set": "Input/empty"
+          },
+          "props": {
+           "Label#93:0": "Label",
+           "Helper text#93:8": "Helper text",
+           "Show badge#93:36": false,
+           "Show placeholder#93:32": true,
+           "Icon#93:40": "54:79",
+           "Show label#93:28": false,
+           "Required#93:20": true,
+           "Show icon#93:24": true,
+           "Show tooltip#93:16": false,
+           "Show helper#93:12": false,
+           "Placeholder#93:4": "Placeholder text",
+           "size": "large",
+           "status": "default"
+          }
+         }
+        ]
+       },
+       {
+        "id": "287:169",
+        "name": "General actions layout",
+        "type": "FRAME",
+        "visible": true,
+        "x": 967,
+        "y": 0,
+        "width": 210,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "itemSpacing": 0,
+        "counterAxisSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutSizingHorizontal": "HUG",
+        "layoutSizingVertical": "HUG",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "minWidth": null,
+        "maxWidth": null,
+        "strokeBottomWeight": 1,
+        "fills": [],
+        "strokes": [],
+        "refs": {},
+        "bindings": {},
+        "children": [
+         {
+          "id": "287:170",
+          "name": "General actions",
+          "type": "SLOT",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 210,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 16,
+          "counterAxisSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "minWidth": null,
+          "maxWidth": null,
+          "strokeBottomWeight": 1,
+          "fills": [],
+          "strokes": [],
+          "refs": {
+           "slotContentId": "General actions#287:2"
+          },
+          "bindings": {
+           "itemSpacing": "section-header/spacing/section-gap"
+          },
+          "children": [
+           {
+            "id": "287:171",
+            "name": "Settings",
+            "type": "INSTANCE",
+            "visible": true,
+            "x": 0,
+            "y": 0,
+            "width": 48,
+            "height": 48,
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "NO_WRAP",
+            "itemSpacing": 0,
+            "counterAxisSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "minWidth": null,
+            "maxWidth": null,
+            "strokeBottomWeight": 1,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 1,
+               "g": 1,
+               "b": 1
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:821"
+               }
+              }
+             }
+            ],
+            "strokes": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.19607843458652496,
+               "g": 0.3333333432674408,
+               "b": 0.9686274528503418
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:822"
+               }
+              }
+             }
+            ],
+            "refs": {},
+            "bindings": {
+             "itemSpacing": "icon-button/spacing/none",
+             "paddingLeft": "icon-button/spacing/none",
+             "paddingTop": "icon-button/spacing/none",
+             "paddingRight": "icon-button/spacing/none",
+             "paddingBottom": "icon-button/spacing/none",
+             "width": "icon-button/size/control-large",
+             "height": "icon-button/size/control-large",
+             "topLeftRadius": "icon-button/radius/control",
+             "topRightRadius": "icon-button/radius/control",
+             "bottomLeftRadius": "icon-button/radius/control",
+             "bottomRightRadius": "icon-button/radius/control",
+             "strokeTopWeight": "icon-button/border/width",
+             "strokeBottomWeight": "icon-button/border/width",
+             "strokeLeftWeight": "icon-button/border/width",
+             "strokeRightWeight": "icon-button/border/width",
+             "fills": "icon-button/color/bg/secondary-default",
+             "strokes": "icon-button/color/stroke/secondary-default"
+            },
+            "main": {
+             "id": "61:443",
+             "name": "size=large, selected=false, state=default",
+             "set": "Icon Button/secondary"
+            },
+            "props": {
+             "Show badge#61:49": false,
+             "Icon#61:42": "96:161",
+             "size": "large",
+             "selected": "false",
+             "state": "default"
+            }
+           },
+           {
+            "id": "287:172",
+            "name": "General action",
+            "type": "INSTANCE",
+            "visible": true,
+            "x": 64,
+            "y": 0,
+            "width": 146,
+            "height": 48,
+            "layoutMode": "HORIZONTAL",
+            "layoutWrap": "NO_WRAP",
+            "itemSpacing": 8,
+            "counterAxisSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutSizingHorizontal": "HUG",
+            "layoutSizingVertical": "FIXED",
+            "paddingTop": 8,
+            "paddingRight": 16,
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "minWidth": null,
+            "maxWidth": null,
+            "strokeBottomWeight": 1,
+            "fills": [
+             {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.19607843458652496,
+               "g": 0.3333333432674408,
+               "b": 0.9686274528503418
+              },
+              "boundVariables": {
+               "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8:407"
+               }
+              }
+             }
+            ],
+            "strokes": [],
+            "refs": {},
+            "bindings": {
+             "itemSpacing": "button/spacing/sm",
+             "paddingLeft": "button/spacing/lg",
+             "paddingTop": "button/spacing/sm",
+             "paddingRight": "button/spacing/lg",
+             "paddingBottom": "button/spacing/sm",
+             "height": "button/size/height-large",
+             "topLeftRadius": "button/radius/container",
+             "topRightRadius": "button/radius/container",
+             "bottomLeftRadius": "button/radius/container",
+             "bottomRightRadius": "button/radius/container",
+             "fills": "button/color/bg/primary-default"
+            },
+            "main": {
+             "id": "23:724",
+             "name": "size=large, state=default",
+             "set": "Button/primary"
+            },
+            "props": {
+             "Show right icon#23:38": false,
+             "Right icon#23:76": "23:684",
+             "Show left icon#23:19": false,
+             "Left icon#23:57": "23:684",
+             "Label#23:0": "General action",
+             "size": "large",
+             "state": "default"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "consumers": [
+  {
+   "id": "105:1693",
+   "main": "96:5",
+   "parent": "105:1692",
+   "width": 1110,
+   "height": 219,
+   "props": {
+    "Show actions#287:8": true,
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": true,
+    "Show description#287:6": true,
+    "Show breadcrumbs#287:5": true,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "false"
+   }
+  },
+  {
+   "id": "105:1344",
+   "main": "96:5",
+   "parent": "105:1343",
+   "width": 1272,
+   "height": 219,
+   "props": {
+    "Show actions#287:8": true,
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": true,
+    "Show description#287:6": true,
+    "Show breadcrumbs#287:5": true,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "false"
+   }
+  },
+  {
+   "id": "105:994",
+   "main": "96:5",
+   "parent": "105:993",
+   "width": 1110,
+   "height": 219,
+   "props": {
+    "Show actions#287:8": true,
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": true,
+    "Show description#287:6": true,
+    "Show breadcrumbs#287:5": true,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "false"
+   }
+  },
+  {
+   "id": "105:426",
+   "main": "96:5",
+   "parent": "105:425",
+   "width": 1272,
+   "height": 219,
+   "props": {
+    "Show actions#287:8": true,
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": true,
+    "Show description#287:6": true,
+    "Show breadcrumbs#287:5": true,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "false"
+   }
+  },
+  {
+   "id": "453:5435",
+   "main": "287:151",
+   "parent": "453:5434",
+   "width": 1110,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "290:11670",
+   "main": "287:151",
+   "parent": "290:11669",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "299:2116",
+   "main": "287:151",
+   "parent": "299:2115",
+   "width": 1110,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "299:1328",
+   "main": "287:151",
+   "parent": "299:1327",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "290:10551",
+   "main": "287:151",
+   "parent": "290:10550",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "283:10153",
+   "main": "287:151",
+   "parent": "283:10152",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "453:5311",
+   "main": "287:151",
+   "parent": "453:5310",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "290:11115",
+   "main": "287:151",
+   "parent": "290:11114",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "283:9814",
+   "main": "287:151",
+   "parent": "283:9813",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  },
+  {
+   "id": "283:9476",
+   "main": "287:151",
+   "parent": "283:9475",
+   "width": 1272,
+   "height": 107,
+   "props": {
+    "Title#287:3": "Lorem ipsum dolor sit amet",
+    "Show metadata#287:7": false,
+    "Show description#287:6": true,
+    "Show actions#287:8": false,
+    "Show breadcrumbs#287:5": false,
+    "Description#287:4": "Lorem ipsum dolor sit amet consectetur. Etiam non ut id enim risus pharetra sollicitudin et. Dolor non convallis eget nibh. Amet neque pretium feugiat feugiat.",
+    "logo instead title": "true"
+   }
+  }
+ ],
+ "variables": [
+  {
+   "id": "VariableID:13:316",
+   "name": "section-header/color/bg/default",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:193"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:193"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:193"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:193"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:317",
+   "name": "section-header/color/text/primary-default",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:200"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:200"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:200"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:200"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:318",
+   "name": "section-header/color/text/metadata-default",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:196"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:196"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:196"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:196"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:319",
+   "name": "section-header/radius/container",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:273"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:273"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:273"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:273"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:320",
+   "name": "section-header/spacing/container-padding",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:256"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:256"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:256"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:256"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:321",
+   "name": "section-header/spacing/section-gap",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:255"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:255"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:255"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:255"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:322",
+   "name": "section-header/spacing/heading-gap",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:254"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:254"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:254"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:254"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:323",
+   "name": "section-header/spacing/content-wrap-gap",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:257"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:257"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:257"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:257"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:324",
+   "name": "section-header/size/metadata-width",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:306"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:306"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:306"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:306"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:325",
+   "name": "section-header/size/content-min-width",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:307"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:307"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:307"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:307"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:326",
+   "name": "section-header/size/title-max-width",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:308"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:308"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:308"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:308"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:327",
+   "name": "section-header/font/family",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:220"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:220"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:220"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:220"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:328",
+   "name": "section-header/font/title-style",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:223"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:223"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:223"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:223"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:329",
+   "name": "section-header/font/body-style",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:221"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:221"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:221"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:221"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:330",
+   "name": "section-header/font/title-size",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:229"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:229"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:229"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:229"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:331",
+   "name": "section-header/font/body-size",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:226"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:226"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:226"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:226"
+    }
+   }
+  },
+  {
+   "id": "VariableID:13:332",
+   "name": "section-header/font/letter-spacing",
+   "scopes": [],
+   "valuesByMode": {
+    "6:20": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:243"
+    },
+    "6:21": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:243"
+    },
+    "6:22": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:243"
+    },
+    "6:23": {
+     "type": "VARIABLE_ALIAS",
+     "id": "VariableID:8:243"
+    }
+   }
+  }
+ ]
+}

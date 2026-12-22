@@ -1,0 +1,1185 @@
+{
+  "id": "SRC-CONTEXTUAL-GUIDES-APPROVAL-2026-12-17",
+  "date": "2026-12-17",
+  "status": "APPROVED",
+  "user_statement": "Aprobado, ve que las Skills estén al día con todo y que sea la versión 1.2.0",
+  "scope": "Guías ampliadas de 36 familias, 76 recetas y seis bloques de patrones compartidos. Actualización local de Autocontenida y Portable.",
+  "skills_version": "1.2.0",
+  "review_revision": "expanded-after-buttons-comparison",
+  "review_manifest_sha256": "86cd66c7eea07789dc1984ea784497e6f2bfa2cbc34652bfdb31957f3ea03093",
+  "review_qa_sha256": "256ec8fc4407a35d9bc3f04db23ee80d166a1ae44b00239f676095b221c5d570",
+  "review_manual": {
+    "path": "../GENERADOS/pdf/blueheart-componentes-pendientes-guia-contextual-propuesta-v0.1.pdf",
+    "sha256": "df9e558d54f7e525193f411ef287f0df98443b07e6081e4ee4b2fa6810870258"
+  },
+  "review_manual_pages": 444,
+  "review_shared_patterns_sha256": "0128077d81d44d94ca0311aa77be3f56729fe71b9e66a683c568301cd7253e8a",
+  "review_sources": {
+    "specs/components/search.contract.v1.0.0.md": "1bb4091cdfe677eb2b2757ab90d3043fbcdf3048b5ef84249838b238e591e90c",
+    "specs/data/search.v1.0.0.json": "e59e8ea78b292287337f50321acfda6984047b5b46bc8d2ba6bb8204e4124271",
+    "specs/patterns/desktop-control-sizing.amendment.v1.0.0.md": "a27932abb21577d87401b5717de3ea7433731163fc44dd9467c1c98edb880e48",
+    "implementations/web/src/components/search.tsx": "1cb49aa36acd3bcfda44bb6442f72d478bb61fb8aede22a0b818289bcb60c464",
+    "specs/components/text-area.contract.v1.0.0.md": "4462e6f71b9e5371383f6ae604e7d1002af36f6743a33e94754a982b38b54d48",
+    "specs/data/text-area.v1.0.0.json": "e75ce8b160269a20e8a855350e54151d09092ceb20740a6ba548ce144c7967b4",
+    "specs/patterns/forms.app-shell.amendment.v1.0.0.md": "b6efd55f9a63e5214b1df7c6481c5a4a2a632dabfc3dce6b2509c296118441e0",
+    "implementations/web/src/components/text-area.tsx": "53099d23193609908e97c26af5e5b1af208bd1aaeeba9930cd4d050d1dc5cbb6",
+    "specs/components/file-upload.contract.v1.0.0.md": "30bc060028616c419b828e453f0743210e8e744ad2c4988be8751b136b6ad5c4",
+    "specs/data/file-upload.v1.0.0.json": "9d13163e041720b6f994fc588d99f2ddc75edb52e1397cfd77806c3c7923e20b",
+    "implementations/web/src/components/file-upload.tsx": "097c0d03d5ed2a45d7cf4cd57ac939b65e1053335097bbc6a6700578a3b9eba4",
+    "specs/components/stepper.contract.v1.0.0.md": "2fce41eecd7c81b815eeebfabe6c468518a70267dd6af16d74363e5d382422b6",
+    "specs/data/stepper.v1.0.0.json": "3e721dcc5d934b44f911560b3987b7901559f452a2d31d80765a8919a1c4c148",
+    "specs/data/stepper.tokens.v1.0.0.json": "3e918c4eab16ad1e267f7e54cc4029c2ddfbf15e716bf5dd42475c632dc49f56",
+    "specs/tokens/component-layer.correction.json": "3bbdc83a5e69674c68e33febc75187c3cffad4498586eeabce5d8bcd3c190c2a",
+    "specs/patterns/tabs.local-navigation.amendment.v1.0.0.md": "46195cdb9d425f2cef773a5b0686c1760d8a6511bb36319b085538608242e7e9",
+    "specs/patterns/buttons.actions.amendment.v1.0.1.md": "8c9a181ffc501cc319e40a34bf67d2a9e658555fbf50adea5b6dd5e67c4d39bb",
+    "implementations/web/src/components/stepper.tsx": "af1f993128afb414a8efa0581e437be09eea588f2108119660ae0c4ec50a7d20",
+    "specs/components/loader.contract.v1.0.0.md": "b6bc0b64db1ebaefef508c2070add1d0f312d2e5b4cc20960b7d859b6bed0d55",
+    "specs/data/loader.v1.0.0.json": "09a7070ebb3dd5b583ce613e61a59c3b8321fd75060da671a13a1b429049abfe",
+    "specs/components/loader.usage.amendment.v1.0.1.md": "1cb971c097f7291c52c300e02403cbb8165a2ea468d68381d55d9d25b1341a45",
+    "specs/patterns/dot-icon-button.signals-actions.amendment.v1.0.0.md": "89f25633def7e97a5d32060781f3e81b006dbd32c2b2ff53bb6efcd34ba53d41",
+    "implementations/web/src/components/loader.tsx": "f776fabeb1d5ee2f6b40f4972ae59eaa51ef91fc019d497f62558c6412243de9",
+    "specs/components/linear-progress.contract.v1.0.0.md": "6fc0673335dd42d7536f5fd4595084773e6df84bbde894d6e0be5b0bab2aa801",
+    "specs/data/linear-progress.v1.0.0.json": "0029fe258213aaf8e40206c821ec0adad9718039513a916fe040aa78feb660d0",
+    "specs/foundations/caution.amendment.v1.0.0.md": "7362d66d778d498eecb200c27f935c93306d2a61bcff0fc568243173e14091a1",
+    "specs/tokens/caution.v1.0.0.json": "73296fcba662f7aacf2e6b6d637a4fe06ffb83e32e238db30cd7478725f3e217",
+    "implementations/web/src/components/linear-progress.tsx": "8e9a45ed5d4f9cc046517eee75db769df24fa7253b7cdffe1d71395a5356eb05",
+    "specs/components/toast.contract.v1.0.0.md": "994611e7a2e681394c478b19841329734bbe45ffe5f6a501b20fab6c03363fd2",
+    "specs/data/toast.v1.0.0.json": "b239b2779f04cc2329afc538ef5f42ed11e17e70faecf01b8418effa229ab323",
+    "specs/tokens/toast.v1.0.0.json": "6268a9149b27d922103370e3984dc344c7d1a59a7203af4d7e84782a54664dbf",
+    "implementations/web/src/components/toast.tsx": "394fcb58bdb7e505bb1541d0ccb34962ac83be1b6c733f1f0563f19eb31ef8a3",
+    "specs/components/tooltip.contract.v1.0.0.md": "55730a20b256c59cd0287afb0f70d3d23836af988ae6ddc6d8e8a5787c91ca9c",
+    "specs/data/tooltip.v1.0.0.json": "cfaf4ad606aea68d40b381693459d2675283b34c5733afda09fd59e6737f3bd0",
+    "implementations/web/src/components/tooltip.tsx": "2174a1f22a3c8114d48dd4edfa95e9aab140abba90b2ddfc94638b2b0023f0f6",
+    "specs/components/app-shell.contract.v1.0.0.md": "2019a24716e5b4225ad9eedd71fdf3736d63118a487fd174668e6e22f05d6894",
+    "specs/data/app-shell.v1.0.0.json": "15c5ff0d45d7f615b58ab2d64daabd3993ba7dd7a6426d2eaff069df70f5ec26",
+    "specs/tokens/header-app-shell.spacing.v1.0.0.json": "0a29d9a66bec9defe8078b8de40394a861b1e45874e81198c780a94c96c8f60d",
+    "specs/data/header-app-shell.spacing.v1.0.0.json": "51274415612e95a6cbd2c33ef3d73f92ccb4c982b07c7cdc022ea2796ca592ce",
+    "specs/components/app-shell.document-preview.amendment.v1.0.0.md": "3d92872a949d48c79d3bfd3fc6da2ce98467a13d786c00c142c52078a785d8b4",
+    "specs/tokens/chat-document-viewer.v1.0.0.json": "5d3792222fde1e9f92b5bace9ad55021c3fc747e9abd45d869e3a68ce576bde4",
+    "specs/components/header-app-shell.spacing.amendment.v1.0.0.md": "2331154245d8898846dd85f9f38daf0bae872d1a175f74dd35964576a5617c9c",
+    "specs/tokens/blueheart-variables.v0.1.2.json": "09a96d3707735fa129e3cfa99de6ccac1a9d94ccf5cc19fa5d282de867629993",
+    "specs/components/header.logo-sizing.amendment.v1.0.0.md": "779482259aec80e0946f50a35d3c854f8a60d76e70669dd34b25fa2fb7c98a5e",
+    "specs/data/header.logo-sizing.v1.0.0.json": "853d58bb242c6a0c9047b8fe4d1cd51fd122cf511065c9b28359479382777d27",
+    "specs/data/header.assets.v1.0.0.json": "c4d895bb75b85efcd457ea489da964d5560d06031e6a7fe7fadbd9a75a3bcae9",
+    "specs/tokens/header.logo-sizing.v1.0.0.json": "cefce080ad7498d161ad95eb5a7c96a1522c26151a310d3835aaed843546ca94",
+    "specs/patterns/tables-pagination-selection.amendment.v1.0.0.md": "e72825cdddb887203fb061fb09c14847a39c08ed2c0ff9f26bcc1b5fe0558326",
+    "specs/patterns/feedback.contextual-temporary.amendment.v1.0.0.md": "cc41018c107b8c934a9057ffabc7405735537c365746d050e0914d5a3d9a4127",
+    "implementations/web/src/components/app-shell.tsx": "06ae92248802548049d29188c47eba83ffe4b563b93668fbf041996f01063168",
+    "specs/components/header.contract.v1.0.0.md": "7bf06bc618167c04ed7063bae5cdc58cfab3790a0fc958d97f9cbf8c187b5692",
+    "specs/data/header.v1.0.0.json": "0fdeba3beb49476684bdc1f35701868cca2936aa8dd5834ff772f16737256bd9",
+    "implementations/web/src/components/header.tsx": "225f245825f75d537ebc27910b1aeb0f568fa7dbf75c6cd5dbcdb2da5bd24073",
+    "specs/components/header-actions.contract.v1.0.0.md": "78401d643bb90f88b3ed67fd73a0c9be2bf8d132da626bc7c773dd886c015ec5",
+    "specs/data/header-actions.v1.0.0.json": "3e82dd48a7972752ee6d662cdf7f63dbe7a3e456d8e5d1a4d89bf764026c4713",
+    "implementations/web/src/components/header-actions.tsx": "5364c69f87997e37fb29f12a71eed717803e9c471e5fb866a2f0df2516079b51",
+    "specs/components/section-header.contract.v1.0.0.md": "3f7aa013f0cac29445386ae0fb9e7d524f5a1308df1ff3ece9bb4ebe144616fe",
+    "specs/data/section-header.v1.0.0.json": "2cd006b86ff91b3d612e8eec8043cad150afd75f84c3ecae40e79f41c6c1fa77",
+    "specs/data/section-header.assets.v1.0.0.json": "8804a24652876a9f04fef0144cd890f433cc5ae505b60ff33a9f658480da6ba3",
+    "implementations/web/src/components/section-header.tsx": "e99ca8fd5e71874d03cd9dfeb81f3539c667c2bc0f5f1827a18dbc58349b727b",
+    "specs/components/top-bar.contract.v1.0.0.md": "5219c7be83a50e7b035eccc8c317528d2821b3e66df1710895e7f53ac1188470",
+    "specs/data/top-bar.v1.0.0.json": "a5354cb90f80ef0b6d803ef760e2c89e68a97aa62017b1487e58b691b1fa9f44",
+    "implementations/web/src/components/top-bar.tsx": "8092d14537abcf380b7b020f33ef1e23cfe19b94ac166f8d45530e992abd3a92",
+    "specs/components/sidebar.contract.v1.0.0.md": "0cfcf88001c7bbba68ad8011197bc3ff049e8dad5ab320dbfa5e149a68cf57f0",
+    "specs/data/sidebar.v1.0.0.json": "e987fe7b0aea2ab8cc2c1bda02f366eaab40caaafd83bc39d372ced7a9050005",
+    "specs/data/sidebar-help.v1.0.0.json": "6799e5d4e526a12353abb53f764b4f8a7bbf1a1ab1e7188f54a5fa37b7d1eb26",
+    "specs/components/sidebar.secondary-control.amendment.v1.0.1.md": "e13a9061edbf11a6c1c20e6f0b756c7572e9d2ff2aff7b15c5d36a16b40862c7",
+    "specs/components/sidebar.beta.amendment.v1.0.0.md": "b736bef827fdfcef72fe4b9b06f7090ef2e9f650f4d59211366a4cf310fe28ef",
+    "implementations/web/src/components/sidebar.tsx": "0677b51d6005adae112d5570c0b1ebb1a737eb66aac1b825cbf3191cab5daccf",
+    "specs/components/menu-item.contract.v1.0.0.md": "99c7968ebc13a059c0482d64c99944fc878da6f518805d41f3528b6080537868",
+    "specs/data/menu-item.v1.0.0.json": "643cab489d2bbee5772fca082edeb7ead17159101978cc7144ba853540cbdf70",
+    "implementations/web/src/components/menu-item.tsx": "e8efb7ab87f1f9439e24ecb4fe3a1e564ef31c99c97536736660f0bcd2cb251b",
+    "specs/components/breadcrumb.contract.v1.0.0.md": "9ebe8c835f06524e6d08da68d49515e613e06c6ec74b41037778118a5eb1ef50",
+    "specs/data/breadcrumb.v1.0.0.json": "e585e2fe985afcdfe5e490f64a6182ac1d22786a2decdf9ff4f297010c002daf",
+    "implementations/web/src/components/breadcrumb.tsx": "e4505b9586ed0f0dedd96ac6044c8ba4364c7435995ba27268155252e3aa6eaf",
+    "specs/components/breadcrumb-item.contract.v1.0.0.md": "8256eb263629bebc8ee7017fc9060e375c5677ccb5b5f759814b3e13c62c8006",
+    "specs/data/breadcrumb-item.v1.0.0.json": "c178d31d39e6b23f4dcfee768e11752e0de7f6754f4cfd41c29ef66f5e77fa51",
+    "implementations/web/src/components/breadcrumb-item.tsx": "33e11a7a15f8b759899e1912c27cc3e4f9a486a1e4560df06142bacbe1c07805",
+    "specs/components/company-selector.contract.v1.0.0.md": "8f25df0524c840e0386cdc279c9afbb05993f18a5f029868f0f4baa9dcd4b2f5",
+    "specs/data/company-selector.v1.0.0.json": "b4204d2fc109df390c288e7617c28b85038a543f5ceb8f61d5a2e0357f2d1f51",
+    "implementations/web/src/components/company-selector.tsx": "4155534ef1b8c21c57e5d0a8e108d1418bf83d393292256d7bad3f01f7eeebff",
+    "specs/components/user-selector.contract.v1.0.0.md": "03032f86629b08c0f51410c729e7494266f1daef35ea5a44c9705db47e0720c5",
+    "specs/data/user-selector.v1.0.0.json": "882964ba8daf03eadcff102ea8e90699672279779cd357addf0e87f757dd1104",
+    "implementations/web/src/components/user-selector.tsx": "0b4094ff35ad0988c83261aa35121587a83a6dc5e31ba8963833e65b041c309d",
+    "specs/components/avatar.contract.v1.0.0.md": "70f70507b073c37ca689301ed3617e0f01248affc4e5a65c462537eb1840a11a",
+    "specs/data/avatar.v1.0.0.json": "a21e14008572c8e45567c034e94b0ed4f4887b329cf08f0df859f5fde7ade1d6",
+    "specs/data/avatar.assets.v1.0.0.json": "0f05935e270a42dfc238defa92b2668edcdcea83492258c99a93e7d61cf5dffc",
+    "implementations/web/src/components/avatar.tsx": "6dc0f7af8e638d30b8d803a05ec7b4f8736e0994bd1952a5c7c16a2340b2464c",
+    "specs/components/avatar-group.contract.v1.0.0.md": "43a8a2744c029bdb9b8044c6f78f5d9dda205076ea0d1e57bd3dc71c7dbf62a2",
+    "specs/data/avatar-group.v1.0.0.json": "c6c6f17677fc1ef546ea608a69f93829af439f021051f5c9d4295d0fcc3675cc",
+    "implementations/web/src/components/avatar-group.tsx": "f7ee39abafdc9ee91e4bde6d8f86b72c2743fe3d77c4ec2b63cdcf48819e25e0",
+    "specs/components/beta.contract.v1.0.0.md": "6597e0b5dd052fe0c9dca2a433d6efcb892706abe5644bf8089f4499c58254b7",
+    "specs/data/beta.v1.0.0.json": "bd6c2e32a827b803cd83dbcc7f6a028f4947a356bd6807dc2a98ff009469a4ab",
+    "specs/tokens/beta.v1.0.0.json": "6678c78b23211068de909e7077e7e6201e1f9b831d0725398c7d8e1103b0b659",
+    "implementations/web/src/components/beta.tsx": "1a24ccd97eb8a37f8ba6baf8b5b1b8232223cb6459bd85d050dcbd12cae0a723",
+    "specs/components/characters.contract.v1.0.0.md": "1c77b3bf880ee220ddfc6d548c091b762c6937bbd7d78c62849b7bb7ff90e8f9",
+    "specs/data/characters.v1.0.0.json": "fd428c0992369ffdf642a0451fd6c2c32ade68931e9da194083ae84759280d61",
+    "specs/tokens/characters.identity.v1.0.0.json": "b2ca64b7c2c2a5823981bec759f1c1c2d406ca363f69b5eb2423929223232422",
+    "implementations/web/src/components/characters.tsx": "20138fb65ad44fe316b92bb69e8abc603c78ccf19a9045667b57a49cece84d04",
+    "specs/components/logos.contract.v1.0.0.md": "de41cf0cd7fa69b7a5d7d0eb86402dc0523bffcf325e57d3a6506be97f0b3559",
+    "specs/data/logos.v1.0.0.json": "ce473f8da38409b61cf6a137a2ba8c7eac14a25f101a78558497f59cb6162563",
+    "specs/components/chat.contract.v1.0.0.md": "8a99302d67324a53be6efff6ce9b33e48ee751876796ac71bce7ca3278bce089",
+    "specs/tokens/chat.v1.0.0.json": "4950488963f3818edf8b0b8201c2d83eab961075bd26e649987b7a998a2a23d7",
+    "implementations/web/src/components/chat.tsx": "6f0f0c850a2cd864e05a218d533a760ddce5894a81aff9a901f1856b64b05fbb",
+    "specs/components/conversation-composer.contract.v1.0.0.md": "4dc2368dc4bd8d4c71f459f897e996d6cba8ec63f87cdf849c6d6af5b79a6f37",
+    "specs/data/conversation-composer.v1.0.0.json": "09d3ceea4314dade00e98a5a178909eb619fcb175a50e951180d07db87540918",
+    "implementations/web/src/components/conversation-composer.tsx": "8af9306e0229146fc106ef7d62369c913ae06cc498eec6620b5242ea8b72a2f8",
+    "specs/components/user-message.contract.v1.0.2.md": "115be41f89513509bbd76e96f8c4237a9512ed0d855b0cf18e59d2eb681f5263",
+    "specs/tokens/user-message.v1.0.2.json": "c833c7aafe9afc6231c7b0e365a9015967a31f5e7df38c1a506318ad7c32d17b",
+    "implementations/web/src/components/user-message.tsx": "137ad89344ede9ec8998da2db26cdaf2fbf5b05b695839d4c00723a748c2cd99",
+    "specs/components/conversation-response.contract.v1.0.0.md": "69e6d5e10cd51bd302459ba53711fc1802fdbbadee8093214c1d105336863c04",
+    "specs/data/conversation-response.v1.0.0.json": "60d61d1039c903b358a492299d72f3726e6273f44c30bc1a620a7e60bc8e4291",
+    "specs/data/conversation-response.preview-layout.v1.0.0.json": "380474480ca64ef1e329121841de5e349dd829154e625a2992f93aa332e4af80",
+    "specs/components/conversation-response.preview-layout.amendment.v1.0.0.md": "f6afc30c9a91ffbd89522cc76180e44500c050dc087fc86a2dd76cf21309569e",
+    "implementations/web/src/components/conversation-response.tsx": "f6752f1e91814af687099394a4ce4ec763a9496dd0dc9ae4abe67dd6ec717a2c",
+    "specs/components/chat-sidebar.contract.v1.0.0.md": "04b36d5084784ff73b59a3ff202c936fa6326844796b2caba32cd1f807da0150",
+    "specs/tokens/chat-sidebar.v1.0.0.json": "b28c5fcdb307ce1feb81401ccdb7397fe30b1598820d4b7fbe566864f9b77d80",
+    "specs/data/chat-sidebar.assets.v1.0.0.json": "072bbe13ebdccb5bb49292a36d211e9a390912081152594cdfa523dc1c7b3cfe",
+    "specs/components/chat-sidebar.rail-item.amendment.v1.0.0.md": "acf87e008e2dbfc8ba420d3e4e7208d2359a0df7865e1fcac186517a7a799b6e",
+    "specs/data/chat-sidebar.rail-content.v1.0.0.json": "81937696ccf2ef94aa674cb6e69e7860827aa34cbf1c273d05cebdad83296176",
+    "specs/components/chat-sidebar.v1-rail-panel.amendment.v1.0.0.md": "54e0d3559ce554defe5594c228a4f29beee8d22321bfe6f2e295e447dc636426",
+    "specs/data/chat-sidebar.v1-rail-panel.v1.0.0.json": "d94507b662f9233cfd1ca54bd53e25c56cd8abccb51e80723b8f73736d50cfe6",
+    "specs/tokens/chat-sidebar.v1-rail-panel.v1.0.0.json": "07a3ae3af98271a1735925cf2e41e85cf6e28b8a3e2869c7db5cfa51678ca11c",
+    "implementations/web/src/components/chat-sidebar.tsx": "fc561cd83b89ca46aa881a2010a6ff782f1d7b6abc1d1df92cb4a24cc3e35eb7",
+    "specs/components/chat-sidebar-section.contract.v1.0.0.md": "43a939b8afab53df9c28d2f1270fee54e148669c370df5eac0e5ebb0c28dde34",
+    "specs/components/chat-rail-item.contract.v1.0.0.md": "60ff3acf2726e9a308f530a649fdd7ef56b303259c51d6d31c5fa4a93b177b4e",
+    "specs/tokens/chat-rail-item.v1.0.0.json": "bbedf30b2a5ffbe286bfb082437a50e8f99a309503a4d5c4f8b7283b05622c70",
+    "implementations/web/src/components/chat-rail-item.tsx": "e2ae8157e0dfb0945d12b5c104a9d8373b3303478828ec3bb8e1af11fed96b63",
+    "specs/components/chat-history-item.contract.v1.0.0.md": "53407d42ee69e4326419540b4369a6343b53a0da86b506a5cf5f397d0de63e84",
+    "specs/data/chat-history-item.notification.v1.0.0.json": "4dd414b3c9f634929eaffdb5a1b9367124ad95575c1fe0e850f992b53ee72fe9",
+    "specs/components/chat-history-item.notification.amendment.v1.0.0.md": "494f2019c13167ee19dfb1f02773d0ff99d3a4a10c7b4354e3cfc3c381790b08",
+    "specs/components/chat-tool-item.contract.v1.0.0.md": "369f4c685c50ed56d80c622700cb45861048ca4eea76e1c1fa9fee561ac04163",
+    "specs/components/chat-plan-usage.contract.v1.0.0.md": "810c9bd6e72f46b3c463bead5e04afde3148b81ff4c2267a0b8a4721a4ebf865",
+    "specs/components/chat-document-viewer.contract.v1.0.0.md": "9c55f655d521dbeaec4e2f88f282d488b290b8b4be8fca99047da95c6cc1679e",
+    "specs/components/chat-document-viewer.actions.amendment.v1.0.0.md": "a5a405c4225fec149becfdf226ccf7e52331be39a161430de9e2dca644735f8a",
+    "implementations/web/src/components/chat-document-viewer.tsx": "8605f8c678c2df36bc3d7b159ae00727fe20f3588e47de0683deca3aeabfc2a5",
+    "specs/components/chart.contract.v1.0.0.md": "d9ed335d89830c40153fa93b8f3a042df7205751d7b096a42a1ee1de8cb505bb",
+    "specs/data/chart.v1.0.0.json": "886a53dad19c693730013c72e8247301d4d5dc86e613073b526e8c2483e68d55",
+    "specs/tokens/chart.v1.0.0.json": "14a15788b6bdf93ed922fa8805bf05e9ef7258c6b12b5dfb13dbcbdcea272efc",
+    "implementations/web/src/components/chart.tsx": "070f10624e5b2d51cd571270a883cbbdebca1102990147674495230697e9737c",
+    "specs/components/logos.corporate-svg.amendment.v1.0.0.md": "7587dd7fa58f2115c86410481bf7ec4686e595bff8fa3bb63b1ae8811879808c",
+    "specs/foundations/chart.contract.v1.0.0.md": "3a4f0b1b302c9ff3d9ab56443c10df8f49004b2f37d2453515f87560c2eda4fb",
+    "implementations/web/src/styles.css": "62eba34a87abf951880cba0d235f9ee5fcf5b9127f99492b4c6752817ca7ba4b",
+    "implementations/web/src/generated/tokens.css": "0059b74962148d030c68103a76ffb1c1495f221dba4d17236ee8023362aeab92",
+    "implementations/web/src/generated/typography.css": "b7205de396755f681c4f79fe14618517795058cc23aafdf52fcfa09119a3c369",
+    "sources/assets/logos/2026-11-24/mi-gestion.svg": "a52c65cb273146ab9610e7a7a035992c6950d8dc15c920b727b9289e4fa40eee",
+    "sources/assets/logos/2026-11-24/mi-contpaqi.svg": "1da301298fc0bed2845f5503379dd991bef4dffed728cae21210213d02b564b2",
+    "sources/assets/logos/2026-11-24/portal-web.svg": "4ad01fd4d86bd50e1b406287231174c3ae32a9c6dadab77b4afa128fbbe8f5e3",
+    "sources/figma-snapshots/root-families-2026-11-11/avatar.3.0.0.md.txt": "bffda9be694eed0326285dba72486e0cd4b07f4ff7c6baef70820f7a2e592d17",
+    "sources/figma-snapshots/root-families-2026-11-11/search.1.0.0.md.txt": "d8a5bda0e9ceba268782da7c45861be49b61d7b14791ad7db1470ef9df61656c",
+    "implementations/web/src/examples.tsx": "e3f62b68b364e8658a1eee806ac7e5b730b80ff6a45735a4399f25575ab76e84",
+    "implementations/web/src/generated/example-map.tsx": "0295baad7b2f64a6f93c879cae594d55c45cb5bea875c6475920510458969ee1",
+    "specs/patterns/inputs-dropdowns.forms.amendment.v1.0.0.md": "7a98cb2a22e9c0ad21e0b2da591a8db866663e638bcee6003911f596b137a6c4",
+    "implementations/web/src/examples/conversation-composer.tsx": "50112045beb06143f0e06fa97b6f330f7da340d91ad2ba9cf59b83df2f00dcf0",
+    "implementations/web/src/examples/chat-tool-item.tsx": "728cf7b318bf44bf6c1e6b9944fefd7cdfbd5966bf2661742f6c48696bd2e3d6",
+    "implementations/web/src/examples/characters.tsx": "8c76af8c0cf09f6b6ebcb69c212268c4784d5c05b9670c59a0b6cc176a656121",
+    "implementations/web/src/examples/chart.tsx": "78be7f299a9cc5d266db85a967c03fcd1691a3e5e1d202acea977e257e55cdef",
+    "implementations/web/src/examples/chat-sidebar-section.tsx": "e204c7ab55c9cb75d8671ca2a88bc32a413f815c6d6e8df8eedacdb337908b27",
+    "implementations/web/src/examples/chat-plan-usage.tsx": "c3363e316fca7a2d6e13165e2a83eb704d34d818ea9cafc5b206b8290c47a66d",
+    "implementations/web/src/examples/chat-document-viewer.tsx": "bd921fe39f2fea7ad5ba82bbf3b653515794d84239e9f31b68adc4645dd313c0",
+    "implementations/web/src/examples/body-playground.tsx": "5973985d0fe8363004b130e0305ad5b633b48faf2caf5aa95321bd0c9754c4c2",
+    "implementations/web/src/examples/chat-history-item.tsx": "ca61daa692ffcafd7e4f4a9e10087e2de85937388849116c158ccc8cf9395f17",
+    "implementations/web/src/examples/user-message.tsx": "e9c853d6db026c77791494bbabf8625b59bd2da2d9ca2c345e8b38002f75fa7f",
+    "implementations/web/src/examples/chat-rail-item.tsx": "06acece2bed9fb92a99909f4ebabe6b4f9159625c5004145fc4a0ad95c7f5443",
+    "implementations/web/src/examples/floating-actions.tsx": "83ddd998971bbeb4306ca8cfaccf30c6d65b79211ba3692fb424b3f9f3dad680",
+    "implementations/web/src/examples/chat.tsx": "c47c35b5c0113d297b9def1372cc28b66e368c2adcb5e603653770a57643f463",
+    "implementations/web/src/examples/toast.tsx": "c2580356195deced412edb92797170372a27afae32628eaf436ede6eaadb31b6",
+    "implementations/web/src/examples/snackbar.tsx": "d12fccfd6127480f3ad9e585a6c98aa31ee2c34bf1e7ac2340c44c4f8bb81a03",
+    "implementations/web/src/examples/app-shell.tsx": "f15c6c1991c7780f2588c1f25465faf6c19cecabe75a281745664d9f3a256d5a",
+    "implementations/web/src/examples/beta.tsx": "8f0234ac77e658338859656699b3f299c9b4773b6374cc4550895b4e32a972f5",
+    "implementations/web/src/examples/conversation-response.tsx": "a6777a706acd0327b9b797c3e98d4406e8074685cfb334f532aa83286d7a6571",
+    "implementations/web/src/examples/chat-sidebar.tsx": "ae46978fe5b948d2ff8ad765795348832424bcb86c3dfbb0413ae5a2751ac3db",
+    "specs/components/buttons.contextual-usage.amendment.v1.0.3.md": "f725a3fac7572cb05d6b5dcaf5401a2abf0546e54e4116ee4343079ceb3f8f21",
+    "specs/tokens/user-message.v1.0.1.json": "2462139c8d42dd1f10c925454417347250d0ce273bbda5feb7d353937e9dc8a5",
+    "specs/tokens/user-message.v1.0.0.json": "751c840291a40808d1c258186f31ad053dd67f7261daa5a2a5ad120b934147b7"
+  },
+  "review_resource_hashes": {
+    "RECURSOS/app-shell.png": "dc09ccaf8cf0c5a0d93fd7941b92bb9f4d0503220aafa8dbe3aa96b353479f45",
+    "RECURSOS/avatar-group.png": "372317a0da751730a82e0e0c4dec41568d88de10501fc39b10ad0fa25e7c25c9",
+    "RECURSOS/avatar.png": "6c8731196e9687079cf92ef32b9b4a3d69446102b4026b8c140e854c9c157d92",
+    "RECURSOS/beta-configuraciones.png": "feb92df62451901b8d492057d10a6e9e4a4285ab3913aac979c98bb23767ed4f",
+    "RECURSOS/beta.png": "823c33d1660a82f585556f3dd85e96c37271de8679f7619a62d7d01efdfadb7b",
+    "RECURSOS/breadcrumb-item.png": "9a339df27437c7133d61c3243055be8a0d012e04f0545c272b83c9aea7f4d82b",
+    "RECURSOS/breadcrumb.png": "c9745a6980801b12c54690254072b8ad1c82d469e54005187097b3ab6263169c",
+    "RECURSOS/characters-configuraciones.png": "8725bb64dd256fdca7852ef6a7a83f8767a081f0d4189af3757c4ae7a944b39e",
+    "RECURSOS/characters.png": "aacc20ddec7a3dc60a16f91597b4e762c4c3ab6411879bc765983a6b50bc5f10",
+    "RECURSOS/chart-area.png": "0c7de7f80244261cd0f0675a22e5bc8da48ef0490d84fed2c2efc7cf60e04b60",
+    "RECURSOS/chart-bar-horizontal.png": "c539e4ca151f77e96508051e1b7791f80f5404dfd1bddb54efce7eb6a6f18f0f",
+    "RECURSOS/chart-bar-stacked.png": "aee1f6534f63b8d163b3b5b3a66b8444c81bc64f8bd7b5be01d42db9e1f620a9",
+    "RECURSOS/chart-bar.png": "b7689b8ccf8283a06cb672b6bff04221765e8e4d91a70a6a15e6415d93c6a9f5",
+    "RECURSOS/chart-composed.png": "36672d2ef2ad1f88594346bc36eac115a82063bfbfb79cf9c17a5780221a48d9",
+    "RECURSOS/chart-donut.png": "cced27926c4eb1ab91e74392c01c457d6a7a2ae2756acdfbef3eccd2ce0000af",
+    "RECURSOS/chart-empty.png": "02404a10239b4b0a868de38ea8a727aacae987df33aea1cad7027b182dd76fe3",
+    "RECURSOS/chart-line.png": "b02c068039d5836f4db3af9ea87eee304a2fd4dbe8e6915af08c74653d5acfd7",
+    "RECURSOS/chart.png": "b7689b8ccf8283a06cb672b6bff04221765e8e4d91a70a6a15e6415d93c6a9f5",
+    "RECURSOS/chat-document-viewer.png": "be1dd4655a764ca457755d44c0e5028a8323e03f1db5655987a23f1591595a50",
+    "RECURSOS/chat-history-item.png": "da38b93ddae5b90cf5c2d7a39f0decd0fa9809c0c2ad3abc84162bc35f8e642e",
+    "RECURSOS/chat-plan-usage.png": "70be45223c5dec059ae3460442f527754477fdfaf2ad1c79a7e6a840995205e1",
+    "RECURSOS/chat-rail-item.png": "1abdde0f9a64b8ce298116d3628e6d1d578752ddad8f1ec17b7a3b3c825cff58",
+    "RECURSOS/chat-sidebar-section.png": "1dd39c06eddd4a7861e79861f32eef5f53f110b3f24a77aaab9fe7c4530a49f9",
+    "RECURSOS/chat-sidebar.png": "05f90f7d2dbf719a34a29eab420a2bbf8be5d7fdccf59ae031c2c22264212bb6",
+    "RECURSOS/chat-tool-item.png": "c973a409273fe829f57a7e874e7ce378f7e02c2ff76733033afc0748ece4d874",
+    "RECURSOS/chat.png": "98b1061fb4865c0b6f0474fd1b8e0dc168ef14053dddfbfd8a7cfa517619b3b6",
+    "RECURSOS/company-selector.png": "7e51797bf0ba0aeed55a888528576e4bde9731a369628c3f2764b41b6d2bced7",
+    "RECURSOS/conversation-composer.png": "0e62c0a60e9064b883dd6c12aae1dcd649e4edc7d203adf6a268701a7fe679d8",
+    "RECURSOS/conversation-response.png": "5f503e32136892c40806a353dd7064b2530f27f5655a66f4b5893deaccf4735d",
+    "RECURSOS/file-upload.png": "e64cc3ca4885b26a0a0de95a890a669adc3ba3e0160e4e22880aad582962eabf",
+    "RECURSOS/header-actions.png": "46d08b06dad4e0082132fd7d7582638f4a69ddc92de19099f613768c9613c7eb",
+    "RECURSOS/header.png": "c7f9d9b23e3c484dcab0ff2ebc451e7a6f67a2b105c222ee2be5ae6d7e12420e",
+    "RECURSOS/lamina-app-shell-conversation-1.png": "774c731c68e28efdf7c020a064cd1fe7b9e87b7fe1d1fa6a7b25e37c0a709fc2",
+    "RECURSOS/lamina-app-shell-conversation-2.png": "5e17a8f3776a487ed6e0bc4fa3b0179ccec0c685029993c7bb684e3beaad2b4c",
+    "RECURSOS/lamina-app-shell-conversation-preview-1.png": "49c4ef8272f6fb4bf7587fea36c7fc4bd16d2e74a4bf9997c6b3f98e4e29a3cf",
+    "RECURSOS/lamina-app-shell-conversation-preview-2.png": "ff29343c10975ce87a3127cca853a7631e2b31ade9ad388c66e1dc8484861242",
+    "RECURSOS/lamina-app-shell-flex-1.png": "8f927d43eb31445e1717eb8016887d73e83202fc5eedffd9ba483f92e34afff0",
+    "RECURSOS/lamina-app-shell-flex-2.png": "aa783cc4816db771bfe65686cd19ef20c17e780637de88145bea8795d4a7daf2",
+    "RECURSOS/lamina-app-shell-grid-1.png": "682beed69ab7fce2e8d5d0cd039f34e88ee0152f0f69e892fd500a344de9a551",
+    "RECURSOS/lamina-app-shell-grid-2.png": "498a5b8e7b05c03df4b90d3727d0e5362e5857ea8322366cbbf090fcacf2f583",
+    "RECURSOS/lamina-avatar-group-main-1.png": "678bd0a35b3884137bc5221324b85b7eaa3d21a6fa59441bc4295d849adc1ba9",
+    "RECURSOS/lamina-avatar-main-1.png": "47b31d7704689cc872315de4ca818c4157fb0e1d7339be8beb701f9201130998",
+    "RECURSOS/lamina-beta-main-1.png": "4822d389886322c25cf8df643e841157970c4ba43e9bd04a484c614fa7d3d059",
+    "RECURSOS/lamina-breadcrumb-item-main-1.png": "c021f94df8c32c42e69ea10e64108fd6bb5a253af0c4c958b708d0dad4eec6fb",
+    "RECURSOS/lamina-breadcrumb-main-1.png": "fbc0580d91f310d013dd500fe8ed2030ef554f042e332d4e4aeb5802d46483fc",
+    "RECURSOS/lamina-characters-main-1.png": "15a00de2a9234efd1f0e84ce732aeb74c57ca101ed9530b7e9e02f0915a5b86d",
+    "RECURSOS/lamina-characters-main-2.png": "fd5417cb642019c06c74e37cc30a3591c587cc99e5f32e4634e01e89eb04b2ba",
+    "RECURSOS/lamina-chat-document-viewer-main-1.png": "2e2f332fb1aeb82fe28b94a6c176c89e762b1ad3b75b5905603baa77cf7ace32",
+    "RECURSOS/lamina-chat-document-viewer-main-2.png": "e5a3dcadc234bf8bb7958171f72906a18c58214a675dc0444ca1711ed00973e1",
+    "RECURSOS/lamina-chat-history-item-main-1.png": "9f71c817909cc54e7ba2f8c98b7f054cb8d03340886bb8f923495fa21b564f6f",
+    "RECURSOS/lamina-chat-main-1.png": "560031474c94ac467a1bf06be60a42086241f0519ef329f363696b0afb6ba75e",
+    "RECURSOS/lamina-chat-main-2.png": "f9234cc7ce44bff243e5ec1a6d90a38e32210decc250d73c27ff1df06bf83c1c",
+    "RECURSOS/lamina-chat-plan-usage-main-1.png": "44c8c267c4934a0f67f5668d1e7218b0cbc9b3e7f9b5471f47b94981658df87a",
+    "RECURSOS/lamina-chat-plan-usage-main-2.png": "ba200eb172d3229199e2227bd813bd0881eb1bc244f1e926cd0929218cad7be2",
+    "RECURSOS/lamina-chat-rail-item-main-1.png": "eedd4028cdfb02c3a10cb2b23313e4bae7bb620681f01417f1508ba0b95627d6",
+    "RECURSOS/lamina-chat-sidebar-section-main-1.png": "f34705675a5f380db58d305c4561481da4d2a434d0a5c0b9dff32f8a23919ea9",
+    "RECURSOS/lamina-chat-sidebar-v1-1.png": "c36591bbc7b9d0e42150263c6763a48216915ddd61c7f8c4f6f0246ab5a477b1",
+    "RECURSOS/lamina-chat-sidebar-v2-panel-1.png": "25528f9e25e7af91281fc729160e9f7bf9bff4f635ff3e00f436dd7ab0ce00f9",
+    "RECURSOS/lamina-chat-sidebar-v2-rail-1.png": "3bd3c2a0c432a782a765341e007690cc499d70aaeaa82c90a9dcb0c317051a14",
+    "RECURSOS/lamina-chat-sidebar-v2-rail-2.png": "f0829fc245fca80af0ffd3e3bbce9045b9478a1ca4c8ed378c56b887f7a29675",
+    "RECURSOS/lamina-chat-sidebar-v2-rail-3.png": "3acf9da45679ba21338947d0cb84bf8fb401a2fd0c57f06ed46a758cc4f1b824",
+    "RECURSOS/lamina-chat-tool-item-main-1.png": "ad045c385ae1a1214e0fd89c3369d142554771d4e99a265a54f116d6291c2d1a",
+    "RECURSOS/lamina-company-selector-main-1.png": "4b2d4cf90fb841e9eed5a5321b26715133467b0aa1bf0c9d595f32f429e7771a",
+    "RECURSOS/lamina-conversation-composer-con-message-1.png": "afa552f12f006d71022afebf28029cc59b5e5f2bf8db56d7e17e661acf8258f0",
+    "RECURSOS/lamina-conversation-composer-con-message-2.png": "8f42b0499c5851aab97b137329d72bd20c937825369f1733e8269667ad411bb2",
+    "RECURSOS/lamina-conversation-composer-sin-message-1.png": "cd48a3b3cdfbe62129890641886ab8c0ae93794fe82f2add7cc41bfd79aa3dbf",
+    "RECURSOS/lamina-conversation-response-main-1.png": "209818d428f996a805175c7d769b8a60d2eee9bf79a929489e12b36b49bad88a",
+    "RECURSOS/lamina-file-upload-main-1.png": "16ef326cfb2308bf286897955f8a060d760cb2eecaa7f185980de34c4f9c0d29",
+    "RECURSOS/lamina-header-actions-main-1.png": "bc01627d21c08500ffd1132a7bfee8c3733259503185595f2a64f6114a3234c1",
+    "RECURSOS/lamina-header-main-1.png": "25d1d467c5c8bf021b223706fde79938d0fafc910535d669a7d9bcc2308ab65e",
+    "RECURSOS/lamina-linear-progress-main-1.png": "88da4c424a93a8c6fa39801b18c7e5d3998749a2d2e9570641f5a063e0fd7034",
+    "RECURSOS/lamina-linear-progress-main-2.png": "dd339814b46c8fc5bedb6e716b1fecd74bf659467a421f6004f666761e43a7b9",
+    "RECURSOS/lamina-loader-main-1.png": "f4cec17b4715669c550aec4fa4455d47d69c5178a5b9f4cec03b7fb8d6ab0e22",
+    "RECURSOS/lamina-loader-main-2.png": "4ac2065c85e3e04e58067569ae0c42c8a4eb41a3b143df30327045458e1c70b1",
+    "RECURSOS/lamina-menu-item-main-1.png": "34bc48bb31b3933c789feeb1d608ad4e47068258b2ac61fcdb03b6170056a97a",
+    "RECURSOS/lamina-search-main-1.png": "ed917a433122e42490fdba7306ab84728de1e2bfbda3febf4c83329110c91e89",
+    "RECURSOS/lamina-search-main-2.png": "961e84ee47b9964301355fa1e9ff58056fc9e1901d1cbcc7a1647dbe2eb144de",
+    "RECURSOS/lamina-section-header-main-1.png": "8c09cc669b5ebd2c2fa0628f242434ef9ed407e7774a84cbc8213e8a00834b8b",
+    "RECURSOS/lamina-sidebar-main-1.png": "f63fc9c2091eb88d1784b2678ec36daa89345f07dab0f4e4e35363767c2eee7c",
+    "RECURSOS/lamina-stepper-horizontal-1.png": "efffe3e73569cd8a30db0918e89077d02628f78e8364cfeca2bbe77cef7a1237",
+    "RECURSOS/lamina-stepper-horizontal-2.png": "3d1674248db4586ce3125a3dcc22492df89370e03059f2dfd5cca77875198ac6",
+    "RECURSOS/lamina-stepper-vertical-1.png": "ed0e59e1d0e757bba02fd363b5692afe07d40d1eaf4a59e1db10c230e3f57b13",
+    "RECURSOS/lamina-stepper-vertical-2.png": "3ae4dc7b8f35031b2fd610aa14ef45a15908309f703594fd12b5ef4f52cd408f",
+    "RECURSOS/lamina-text-area-main-1.png": "6f35c97edff239e3ae298e0fc8e8d8315f7f397af2db27679ed5d1c0bd4a1353",
+    "RECURSOS/lamina-text-area-main-2.png": "f7d473a00ea0f66857b162f0749bec71cd32a3236b290a04ecc7c6dd85a67415",
+    "RECURSOS/lamina-tooltip-rich-1.png": "955281775ff79fd9b3e74f71f6d021f7c51347454a3b60b9ea0ea1ff4d955b82",
+    "RECURSOS/lamina-tooltip-simple-1.png": "7fd5cc283745d64d1fc48c0d9cba41dafdf312553558ce8af2e5fbc6ecc3a48f",
+    "RECURSOS/lamina-top-bar-main-1.png": "dec72f897b189265412f02f78d01943a4a05294059d86b79f0362f06d03e9729",
+    "RECURSOS/lamina-user-message-main-1.png": "ce2d31b75f021fd7f8b4b6969f33c6afe0e57b5321bd023d8939fa8e38a50af0",
+    "RECURSOS/lamina-user-selector-main-1.png": "86a0785bd0f8469ace90681e5bbc141d1534ddd7bf4723dff000ad10655a1702",
+    "RECURSOS/linear-progress.png": "ddef9e193cb6a863d1e1f9575327a2eef05c0955c15b24129e4351a35866bcb1",
+    "RECURSOS/loader-configuraciones.png": "abfb12ceeb9d8d2401eb14a09198342f73e7007cd4580adfa89bf290256079cf",
+    "RECURSOS/loader.png": "9887274f132a215ffbd6ef92461644d8d49faae13c43548ed9a622e73d4ab478",
+    "RECURSOS/logos.png": "cc67dfd47e52502b712f9e3cd43f81200edecf6c151842e99093584c225d4cc2",
+    "RECURSOS/menu-item.png": "3971ed46f9481bba256f7d943a80604968dc7e271bff3760e47f61a878b68fa4",
+    "RECURSOS/search.png": "3b579206ae2b446353ac06e41cd046cfeb8e6b604bcfc6d06e02286e7a9c9761",
+    "RECURSOS/section-header.png": "2de30e0aaf612fc18edf89ac27aad36ce979b0b7b1c0d513de627506321f1e84",
+    "RECURSOS/sidebar.png": "b81c10c561ecdbab6b5f224d70543d1a61983c6f2bcbf2f09a7ec132aea49a39",
+    "RECURSOS/stepper.png": "095264bb5c634b853d3891149dec52a558bd6c2e0e297cbc59645bc6347e1316",
+    "RECURSOS/text-area.png": "3d9879c07bd44d65fc71722e5ece955d6198be1c699b1aa842249bf7ce67efe1",
+    "RECURSOS/toast-error.png": "94796c9c17e03f13aebc5e685b8c3f8e9c72f0f8dbd3b8c720850b77e1187b5e",
+    "RECURSOS/toast-info.png": "8af055e7b0a1e3eed0d97a3e49be668b68e5c1a49af3c105e1824245dba21db9",
+    "RECURSOS/toast-loading.png": "a746827b3acda48be99d4358c050fec838d11cde35eb504daaaf4a7f54f3d770",
+    "RECURSOS/toast-neutral.png": "1cfa339343f3a4c39b4c62edd1d98f788ae341208040e47c2231cb9bfdd260fb",
+    "RECURSOS/toast-success.png": "c0499be605ae133b3a266ccb48470c519dc08aead43f735649cf170457f83c7f",
+    "RECURSOS/toast-warning.png": "63d713dc1d6478374a2d81e6881c546ff855ae81e8cd8e1982a7bc6456fe936f",
+    "RECURSOS/toast.png": "63d713dc1d6478374a2d81e6881c546ff855ae81e8cd8e1982a7bc6456fe936f",
+    "RECURSOS/tooltip.png": "20a73c8030df66f26555d9427c122004727aa3705ec71deb40cf39e7d8954cad",
+    "RECURSOS/top-bar.png": "d90fcbc460b7a602b3a78117906215e65db9ab62a1fc3127abb498daec573f08",
+    "RECURSOS/user-message.png": "5e04f2ef96054168bcdd07efcebc162785b2720e2d55b052a176177ab7d68f2c",
+    "RECURSOS/user-selector.png": "31778356dcc1fd7271d781b19c4e6cf4273d087183954688ffaf3fa2c7379a46"
+  },
+  "families": [
+    {
+      "family": "SEARCH-001",
+      "base": "specs/components/search.contract.v1.0.0.md",
+      "guide": "specs/components/search.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "9ddc0f962bd19e58b32cfdefd8184b62aa83ff92aea2a90ae7bc71b1a27fe53d",
+      "review_path": "MD/search.md",
+      "review_sha256": "165f595c9e312dbbb3ab1553bb9747cfa6f42fde595dcd263d3ed8e5ec5816e3",
+      "patterns": [
+        "SEARCH-001-PATTERN-01",
+        "SEARCH-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        5,
+        17
+      ],
+      "rules": 27,
+      "configuration_decisions": 6
+    },
+    {
+      "family": "TEXT-AREA-001",
+      "base": "specs/components/text-area.contract.v1.0.0.md",
+      "guide": "specs/components/text-area.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "7d9678ac65ae857de623e8026b3da37834ec95709d173669ef22f37c0bf76bf4",
+      "review_path": "MD/text-area.md",
+      "review_sha256": "8ae65823bc7b3c5df1e1d04a7b284ffa3af5909fbd7adf3abaf6f469f88ffbe4",
+      "patterns": [
+        "TEXT-AREA-001-PATTERN-01",
+        "TEXT-AREA-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        18,
+        29
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "FILE-UPLOAD-001",
+      "base": "specs/components/file-upload.contract.v1.0.0.md",
+      "guide": "specs/components/file-upload.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "186bcfc50560a5ff08fc82265bed5d3b40ddaa64a2a455e0e111ea34421a123c",
+      "review_path": "MD/file-upload.md",
+      "review_sha256": "2b97715b91def206c8a759634c10a8edee8c4e0d284fbe082905d7529a6efbfd",
+      "patterns": [
+        "FILE-UPLOAD-001-PATTERN-01",
+        "FILE-UPLOAD-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        30,
+        41
+      ],
+      "rules": 29,
+      "configuration_decisions": 6
+    },
+    {
+      "family": "STEPPER-001",
+      "base": "specs/components/stepper.contract.v1.0.0.md",
+      "guide": "specs/components/stepper.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "6182a89c33cea2aaa65d7e4389fc9ab3a30e073d5e4f1e29ddaea4f7f91f9888",
+      "review_path": "MD/stepper.md",
+      "review_sha256": "8c32b49b7b453ceb3d29f30ecdba74a9bfc6bc38fa417c9fb7b67512d558230c",
+      "patterns": [
+        "STEPPER-001-PATTERN-01",
+        "STEPPER-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        42,
+        55
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "LOADER-001",
+      "base": "specs/components/loader.contract.v1.0.0.md",
+      "guide": "specs/components/loader.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "1c360ed20b583dd69924ed2814c06fbf56460c9458681bb94fad1264707078bc",
+      "review_path": "MD/loader.md",
+      "review_sha256": "0fa3902a8cd578f7415a25f3fd816c375bc2ea148fbe129501a9a3d2192090c9",
+      "patterns": [
+        "LOADER-001-PATTERN-01",
+        "LOADER-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        56,
+        67
+      ],
+      "rules": 29,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "LINEAR-PROGRESS-001",
+      "base": "specs/components/linear-progress.contract.v1.0.0.md",
+      "guide": "specs/components/linear-progress.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "50ada1d9d778cd1e92b0209142830941efc102e753b21587f83e27646d55448e",
+      "review_path": "MD/linear-progress.md",
+      "review_sha256": "4bca61c29dbb94d0781eaf0ce5b30289893eaed5deacda64bc13f94c1b02c8dd",
+      "patterns": [
+        "LINEAR-PROGRESS-001-PATTERN-01",
+        "LINEAR-PROGRESS-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        68,
+        80
+      ],
+      "rules": 31,
+      "configuration_decisions": 9
+    },
+    {
+      "family": "TOAST-001",
+      "base": "specs/components/toast.contract.v1.0.0.md",
+      "guide": "specs/components/toast.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "cfbbad1870ff95dacf7aa01120b46ff92aa1b8d895bb4884522416c1c37dd592",
+      "review_path": "MD/toast.md",
+      "review_sha256": "e30b7266202fdf3bf5ee07cf4635e60fac9fa1bfdc3f1dc4061f9b907f6c4560",
+      "patterns": [
+        "TOAST-001-PATTERN-01",
+        "TOAST-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        81,
+        91
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "TOOLTIP-001",
+      "base": "specs/components/tooltip.contract.v1.0.0.md",
+      "guide": "specs/components/tooltip.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "1ad1495be93a8ee9cffa92b3b2df63dd3c6375a8c871da89ef6192bcfba3908a",
+      "review_path": "MD/tooltip.md",
+      "review_sha256": "304ad2deadd3bdb47e8da719430ca206dbd2794f814a294b056f1d6fc15d8a32",
+      "patterns": [
+        "TOOLTIP-001-PATTERN-01",
+        "TOOLTIP-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        92,
+        103
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "APP-SHELL-001",
+      "base": "specs/components/app-shell.contract.v1.0.0.md",
+      "guide": "specs/components/app-shell.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "f0f31aaaa8a2184fe28e820ea1e21ec66dce364b05a8995a9a2b2efc70ea71b6",
+      "review_path": "MD/app-shell.md",
+      "review_sha256": "64ac29b63469645606b2f7ae1fd1a99aae66783df514b463f8e352f467697d1d",
+      "patterns": [
+        "APP-SHELL-001-PATTERN-01",
+        "APP-SHELL-001-PATTERN-02",
+        "APP-SHELL-001-PATTERN-03"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        104,
+        122
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "HEADER-001",
+      "base": "specs/components/header.contract.v1.0.0.md",
+      "guide": "specs/components/header.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "75b346c99f1c7e70db4de31bd01a2b6d00b2d136af5079a3ea8aceb9264e4d97",
+      "review_path": "MD/header.md",
+      "review_sha256": "c39518161ebc3fee8382e95099cb3426d17ca5126e8e6b130d469e38ca4c7ad2",
+      "patterns": [
+        "HEADER-001-PATTERN-01",
+        "HEADER-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        123,
+        133
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "HEADER-ACTIONS-001",
+      "base": "specs/components/header-actions.contract.v1.0.0.md",
+      "guide": "specs/components/header-actions.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "9897c86271335ac42de191b666078b181f0ea05dd7b6245fff416f0ac9a74871",
+      "review_path": "MD/header-actions.md",
+      "review_sha256": "e5e3c4c9015ecff4cf20408556bfe519a16be051b0d54f26a4631052c64ae242",
+      "patterns": [
+        "HEADER-ACTIONS-001-PATTERN-01",
+        "HEADER-ACTIONS-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        134,
+        144
+      ],
+      "rules": 28,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "SECTION-HEADER-001",
+      "base": "specs/components/section-header.contract.v1.0.0.md",
+      "guide": "specs/components/section-header.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "16bddb980dc40795c817d5b14678df4509ca8adbd57b78db6541f26a2336364e",
+      "review_path": "MD/section-header.md",
+      "review_sha256": "3b2911cf88574e6420db74a2f4f667d4246ad5591383180d8af61b352c1b5040",
+      "patterns": [
+        "SECTION-HEADER-001-PATTERN-01",
+        "SECTION-HEADER-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        145,
+        155
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "TOP-BAR-001",
+      "base": "specs/components/top-bar.contract.v1.0.0.md",
+      "guide": "specs/components/top-bar.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "8aa6a39bd9a8ed271a1b2a775fb04a26bc93d8b05b85dae8a696919240b4d9e3",
+      "review_path": "MD/top-bar.md",
+      "review_sha256": "ce1318e30b2240bd7e9c406f71ab884386ad367904dd68d7947fc2ed5830af83",
+      "patterns": [
+        "TOP-BAR-001-PATTERN-01",
+        "TOP-BAR-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        156,
+        166
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "SIDEBAR-001",
+      "base": "specs/components/sidebar.contract.v1.0.0.md",
+      "guide": "specs/components/sidebar.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "0707af858d3642c8ee9e0148c372d7e23e5ec8049cd4e90cbf1b143799da2ad0",
+      "review_path": "MD/sidebar.md",
+      "review_sha256": "8423aceed776d3e6b0f700e8bd0fe5a430c7f87073898166898d5f92dbfe9cf5",
+      "patterns": [
+        "SIDEBAR-001-PATTERN-01",
+        "SIDEBAR-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        167,
+        178
+      ],
+      "rules": 31,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "MENU-ITEM-001",
+      "base": "specs/components/menu-item.contract.v1.0.0.md",
+      "guide": "specs/components/menu-item.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "f095da08d8bfdd80f67d6a308a2355b3807fa45cd2c26326d36e4510b880d87c",
+      "review_path": "MD/menu-item.md",
+      "review_sha256": "015553f224337e43505fdc99cf9adee4f12e32e5452615030f9b77b05ce3fac6",
+      "patterns": [
+        "MENU-ITEM-001-PATTERN-01",
+        "MENU-ITEM-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        179,
+        189
+      ],
+      "rules": 32,
+      "configuration_decisions": 9
+    },
+    {
+      "family": "BREADCRUMB-001",
+      "base": "specs/components/breadcrumb.contract.v1.0.0.md",
+      "guide": "specs/components/breadcrumb.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "dbc526b2b82fa1c9157fbbf4fd30184f22ec1dbd7b30b223afc9c9ce6a991a0e",
+      "review_path": "MD/breadcrumb.md",
+      "review_sha256": "1236dafa331b4ed00e663a9cd453b36f7c91f1454bd57e6779e0ce78157edcef",
+      "patterns": [
+        "BREADCRUMB-001-PATTERN-01",
+        "BREADCRUMB-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        190,
+        200
+      ],
+      "rules": 30,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "BREADCRUMB-ITEM-001",
+      "base": "specs/components/breadcrumb-item.contract.v1.0.0.md",
+      "guide": "specs/components/breadcrumb-item.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "0a37ef4781e680473de962168c954455c4096036e9a602eac7aa6679f29ea949",
+      "review_path": "MD/breadcrumb-item.md",
+      "review_sha256": "ab7e56946cd7b619a8a22d6bd12c83095baa921d0ef042f81610890e106a4bcc",
+      "patterns": [
+        "BREADCRUMB-ITEM-001-PATTERN-01",
+        "BREADCRUMB-ITEM-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        201,
+        211
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "COMPANY-SELECTOR-001",
+      "base": "specs/components/company-selector.contract.v1.0.0.md",
+      "guide": "specs/components/company-selector.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "e26c274800530e1e72ad72f3d0b875c2548c9aa1cb5c2d9be578b03efd8d8280",
+      "review_path": "MD/company-selector.md",
+      "review_sha256": "c842b0ae5f9705d78a76fdabbfb3b9b1981a6a6123d646cdfab438c78b87c51c",
+      "patterns": [
+        "COMPANY-SELECTOR-001-PATTERN-01",
+        "COMPANY-SELECTOR-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        212,
+        222
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "USER-SELECTOR-001",
+      "base": "specs/components/user-selector.contract.v1.0.0.md",
+      "guide": "specs/components/user-selector.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "04e6f2e7daa3e45621e3d9bdce093acb78dc9c678d0444d80642bbebf76a6303",
+      "review_path": "MD/user-selector.md",
+      "review_sha256": "e253e11f1934d86ad5d3442f264c623211ea9b7f4a4185d189a5f62315d08b78",
+      "patterns": [
+        "USER-SELECTOR-001-PATTERN-01",
+        "USER-SELECTOR-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        223,
+        233
+      ],
+      "rules": 28,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "AVATAR-001",
+      "base": "specs/components/avatar.contract.v1.0.0.md",
+      "guide": "specs/components/avatar.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "f5afbd08ea2b0088de2caea3fbede6b1b9efdf4a81afbb8dd1d951a3e5c2b22a",
+      "review_path": "MD/avatar.md",
+      "review_sha256": "2020db681e3c33b7b647e6f0eeede33e24544712db88c9429948a63d4ef38f49",
+      "patterns": [
+        "AVATAR-001-PATTERN-01",
+        "AVATAR-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        234,
+        244
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "AVATAR-GROUP-001",
+      "base": "specs/components/avatar-group.contract.v1.0.0.md",
+      "guide": "specs/components/avatar-group.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "ac50e370efc70794c38b43d9ec9c52c9352a975d62fbc0f1ab4aaa225759e723",
+      "review_path": "MD/avatar-group.md",
+      "review_sha256": "ba9ec69c7230d6e0246b18e10c733badd0ce41331c9ac2bfd8f3e0759866a636",
+      "patterns": [
+        "AVATAR-GROUP-001-PATTERN-01",
+        "AVATAR-GROUP-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        245,
+        255
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "BETA-001",
+      "base": "specs/components/beta.contract.v1.0.0.md",
+      "guide": "specs/components/beta.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "345f9a349e9263830631e1d4ec7b7e88d76bda38ea94cdbc655a1e041841d56e",
+      "review_path": "MD/beta.md",
+      "review_sha256": "3415d516778175e784874d92b65093411cadf93f9080180501dedead36afd1e8",
+      "patterns": [
+        "BETA-001-PATTERN-01",
+        "BETA-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        256,
+        267
+      ],
+      "rules": 30,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHARACTERS-001",
+      "base": "specs/components/characters.contract.v1.0.0.md",
+      "guide": "specs/components/characters.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "5298b1c21d707cccbc90f94b374fb01c768ef9ba095cd024e660eeea96acc787",
+      "review_path": "MD/characters.md",
+      "review_sha256": "6024655078f638bfd1e3b60aa9c77d29e607cfa90730874a465abeb1b427c38a",
+      "patterns": [
+        "CHARACTERS-001-PATTERN-01",
+        "CHARACTERS-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        268,
+        279
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "LOGOS-001",
+      "base": "specs/components/logos.contract.v1.0.0.md",
+      "guide": "specs/components/logos.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "b043e5ec34464c556cd5f3ceb4190f6ad0a6bb7af9ae5690c38ad8eff06bb2a8",
+      "review_path": "MD/logos.md",
+      "review_sha256": "f7100fc79bec5b43b16834a2c4ab5fdfa292ec8dff898cbab04586eedfac8dd1",
+      "patterns": [
+        "LOGOS-001-PATTERN-01",
+        "LOGOS-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md",
+      "targets": [
+        "figma"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        280,
+        291
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-001",
+      "base": "specs/components/chat.contract.v1.0.0.md",
+      "guide": "specs/components/chat.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "0e76de0e03d56e639ad5a9770b1187647e1266e32e76c8cca2ccdf94fdd516c0",
+      "review_path": "MD/chat.md",
+      "review_sha256": "8b0190195556d03c213cb00b297746c9b156d31e812059b07ea6a07077181d29",
+      "patterns": [
+        "CHAT-001-PATTERN-01",
+        "CHAT-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        292,
+        303
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CONVERSATION-001",
+      "base": "specs/components/conversation-composer.contract.v1.0.0.md",
+      "guide": "specs/components/conversation-composer.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "2a6581452edebe27bf7b46183e1707b7428072b6f2bf8a8a910ae53788a2ffad",
+      "review_path": "MD/conversation-composer.md",
+      "review_sha256": "14f1945ba712e1828124413a846cce9687c8dc816260b9d8c28a93f078b07ff2",
+      "patterns": [
+        "CONVERSATION-001-PATTERN-01",
+        "CONVERSATION-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        304,
+        316
+      ],
+      "rules": 33,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "USER-MESSAGE-001",
+      "base": "specs/components/user-message.contract.v1.0.2.md",
+      "guide": "specs/components/user-message.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "5f3ce21e571f1bc96383e3d9fcaaa5b85e3ecfac9f91c481a04eb175218a810b",
+      "review_path": "MD/user-message.md",
+      "review_sha256": "bdef86936959a1655ca31986405088dfafa582fc4841085d731534fbb30995d9",
+      "patterns": [
+        "USER-MESSAGE-001-PATTERN-01",
+        "USER-MESSAGE-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        317,
+        328
+      ],
+      "rules": 30,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "CONVERSATION-RESPONSE-001",
+      "base": "specs/components/conversation-response.contract.v1.0.0.md",
+      "guide": "specs/components/conversation-response.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "ad98ba89e581e393560964b4c0dc6e020d2a78121b3d226775a8e110f55badf8",
+      "review_path": "MD/conversation-response.md",
+      "review_sha256": "a8c9298ba90aa755c6782ccd13be9d48a9045449f903b357a67a451785106b5c",
+      "patterns": [
+        "CONVERSATION-RESPONSE-001-PATTERN-01",
+        "CONVERSATION-RESPONSE-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        329,
+        339
+      ],
+      "rules": 32,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-SIDEBAR-001",
+      "base": "specs/components/chat-sidebar.contract.v1.0.0.md",
+      "guide": "specs/components/chat-sidebar.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "1319e8acd151f2383d413e29934b60c19428970a33b4b027b8196bfeaeb5bfa5",
+      "review_path": "MD/chat-sidebar.md",
+      "review_sha256": "8bd2e6b8daef6fb313d5c46ea46b728fd9306e109e4f849528bfdf3b3792a650",
+      "patterns": [
+        "CHAT-SIDEBAR-001-PATTERN-01",
+        "CHAT-SIDEBAR-001-PATTERN-02",
+        "CHAT-SIDEBAR-001-PATTERN-03"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        340,
+        355
+      ],
+      "rules": 33,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-SIDEBAR-SECTION-001",
+      "base": "specs/components/chat-sidebar-section.contract.v1.0.0.md",
+      "guide": "specs/components/chat-sidebar-section.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "9e344481913c0579591f9bf340153b754d4055eabd3e19b28876e4e0039f396a",
+      "review_path": "MD/chat-sidebar-section.md",
+      "review_sha256": "3913d0244a7d7965bf7aae82f344e35b79e741aae2ffe5a9ce31c8d113f6773a",
+      "patterns": [
+        "CHAT-SIDEBAR-SECTION-001-PATTERN-01",
+        "CHAT-SIDEBAR-SECTION-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        356,
+        366
+      ],
+      "rules": 29,
+      "configuration_decisions": 7
+    },
+    {
+      "family": "CHAT-RAIL-ITEM-001",
+      "base": "specs/components/chat-rail-item.contract.v1.0.0.md",
+      "guide": "specs/components/chat-rail-item.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "74cc237e24e68b09a82ca9f3da6d6f5d0a039f9b0bf5db3cb11235af1a9da8b3",
+      "review_path": "MD/chat-rail-item.md",
+      "review_sha256": "c9a29722160f95188c4a3b19ac283c6204dd740f0a005119de704f41a7dac960",
+      "patterns": [
+        "CHAT-RAIL-ITEM-001-PATTERN-01",
+        "CHAT-RAIL-ITEM-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        367,
+        377
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-HISTORY-ITEM-001",
+      "base": "specs/components/chat-history-item.contract.v1.0.0.md",
+      "guide": "specs/components/chat-history-item.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "cb40e5f34170dfc6f788370fb5f28c26a3f1bd6b8b30b5de0b5885489b2d1578",
+      "review_path": "MD/chat-history-item.md",
+      "review_sha256": "47168f71599bcd99d61dba533497ff6b0cdec5cb42e7ef11e6e05e3f9b9aa9d9",
+      "patterns": [
+        "CHAT-HISTORY-ITEM-001-PATTERN-01",
+        "CHAT-HISTORY-ITEM-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        378,
+        388
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-TOOL-ITEM-001",
+      "base": "specs/components/chat-tool-item.contract.v1.0.0.md",
+      "guide": "specs/components/chat-tool-item.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "3cddc4ba98b6154d2ca0c7adabe4dbc3e1c7528d510f182b6da8bd1c9a00e293",
+      "review_path": "MD/chat-tool-item.md",
+      "review_sha256": "d0251356e89197b5ef952b08060d458b95d480e6fb3c6c6c50d1c982225d8149",
+      "patterns": [
+        "CHAT-TOOL-ITEM-001-PATTERN-01",
+        "CHAT-TOOL-ITEM-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        389,
+        399
+      ],
+      "rules": 31,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-PLAN-USAGE-001",
+      "base": "specs/components/chat-plan-usage.contract.v1.0.0.md",
+      "guide": "specs/components/chat-plan-usage.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "76c411f420cca029e2431129618ec138a93c381c37cefd20c0fd2d16809d3fe2",
+      "review_path": "MD/chat-plan-usage.md",
+      "review_sha256": "89d555fef987bf5c188b56e580eb12faf21b5640b7d8137af7c422e37e740347",
+      "patterns": [
+        "CHAT-PLAN-USAGE-001-PATTERN-01",
+        "CHAT-PLAN-USAGE-001-PATTERN-02"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        400,
+        411
+      ],
+      "rules": 30,
+      "configuration_decisions": 8
+    },
+    {
+      "family": "CHAT-DOCUMENT-VIEWER-001",
+      "base": "specs/components/chat-document-viewer.contract.v1.0.0.md",
+      "guide": "specs/components/chat-document-viewer.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "7d74b3a07b59de679b98eba8f32cc5eb729bf399e37ee5639d0f24bd59129a79",
+      "review_path": "MD/chat-document-viewer.md",
+      "review_sha256": "2c5f2699e812462833f08c4ea7f78f45aa5cb76418c00aa6b873036180799e59",
+      "patterns": [
+        "CHAT-DOCUMENT-VIEWER-001-PATTERN-01",
+        "CHAT-DOCUMENT-VIEWER-001-PATTERN-02",
+        "CHAT-DOCUMENT-VIEWER-001-PATTERN-03"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "REQUIRED",
+      "manual_pages": [
+        412,
+        424
+      ],
+      "rules": 33,
+      "configuration_decisions": 9
+    },
+    {
+      "family": "CHART-001",
+      "base": "specs/components/chart.contract.v1.0.0.md",
+      "guide": "specs/components/chart.contextual-usage.amendment.v1.0.0.md",
+      "sha256": "988ceba35c38e1db124f83098aa6b6f7c75fbf9611c22fa058d14a982be0d368",
+      "review_path": "MD/chart.md",
+      "review_sha256": "468f5679e4097557d8864ecf9dd14777a03eed705ddd732bffaf4ade5ebcca4f",
+      "patterns": [
+        "CHART-001-PATTERN-01",
+        "CHART-001-PATTERN-02",
+        "CHART-001-PATTERN-03"
+      ],
+      "shared_pattern": "specs/patterns/contextual-use.data-visualization.amendment.v1.0.0.md",
+      "targets": [
+        "figma",
+        "web"
+      ],
+      "slots": "NOT_APPLICABLE",
+      "manual_pages": [
+        425,
+        444
+      ],
+      "rules": 43,
+      "configuration_decisions": 10
+    }
+  ],
+  "shared_patterns": {
+    "specs/patterns/contextual-use.capture-and-flows.amendment.v1.0.0.md": "e88c68362ec94cdcf238546db4fd8bd5217ad68a6e4c77772c25d9221ea7b984",
+    "specs/patterns/contextual-use.feedback-and-help.amendment.v1.0.0.md": "bade873d453c8fd9e20d15951ee69ac12e2c91d19b5ce7d37da4deaaaac6a7a3",
+    "specs/patterns/contextual-use.structure-and-navigation.amendment.v1.0.0.md": "640095deda662ea46500c27ba402839a11a7eb6a25893123607a60a93006c19c",
+    "specs/patterns/contextual-use.identity-and-brand.amendment.v1.0.0.md": "924c0931c7f691e1e2b62a0174ef08f31e59dd327aead21a7939fbe55a7240fb",
+    "specs/patterns/contextual-use.conversation-and-documents.amendment.v1.0.0.md": "2e1b2cf18adf29a8b26455d99c80eb11d7c0e69cc7c674454c9e2e564e6d8904",
+    "specs/patterns/contextual-use.data-visualization.amendment.v1.0.0.md": "6d938c5eaf02a66ef6da508a3ecaafbc1bc0e6fca8a1a053e1125b636a893f5f"
+  },
+  "catalogue_authority": "Las enmiendas adoptan uso contextual. Las bases, enmiendas técnicas y datos delegados conservan su ámbito."
+}

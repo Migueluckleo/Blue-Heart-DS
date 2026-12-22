@@ -6,6 +6,7 @@
 - [Avatar](avatar.md) · AVATAR-001
 - [Avatar group](avatar-group.md) · AVATAR-GROUP-001
 - [Badge](badge.md) · BADGE-001
+- [Beta](beta.md) · BETA-001
 - [Breadcrumb](breadcrumb.md) · BREADCRUMB-001
 - [Breadcrumb item](breadcrumb-item.md) · BREADCRUMB-ITEM-001
 - [Buttons](buttons.md) · BUTTON-001

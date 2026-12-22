@@ -21,7 +21,7 @@ export interface SearchProps {
   onSearch?: (value: string) => void;
 }
 
-export function Search({id, label, showLabel = false, placeholder = 'Search', value, size = 'large',
+export function Search({id, label, showLabel = false, placeholder = 'Search', value, size = 'medium',
   disabled = false, embedded = false, inputProps, onValueChange, onSearch}: SearchProps) {
   const generatedId = useId();
   const inputId = id ?? generatedId;
